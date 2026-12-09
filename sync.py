@@ -56,7 +56,21 @@ def cloud_run(digest=False):
         time.sleep(20)
 
 
+def stale(minutes=90):
+    """True if the cloud has not run for a while (GitHub's scheduler can be late or skip runs)."""
+    out = subprocess.run(["gh", "run", "list", "--workflow", "scan.yml", "--limit", "1", "--json", "createdAt",
+                          "-q", ".[0].createdAt"], cwd=HERE, capture_output=True, text=True, creationflags=NO_WINDOW).stdout.strip()
+    if not out:
+        return False
+    import datetime as dt
+    last = dt.datetime.fromisoformat(out.replace("Z", "+00:00"))
+    return dt.datetime.now(dt.timezone.utc) - last > dt.timedelta(minutes=minutes)
+
+
 if __name__ == "__main__":
     if "--run" in sys.argv or "--digest" in sys.argv:
         cloud_run(digest="--digest" in sys.argv)
+    elif stale():
+        print("No cloud run for 90+ minutes: starting one as a backup.")
+        cloud_run()
     pull()
