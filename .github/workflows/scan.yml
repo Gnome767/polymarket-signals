@@ -1,0 +1,72 @@
+name: scan
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # hourly scan
+    - cron: "0 7 * * *"    # 08:00 Vienna winter time: digest (scan + chart + verdict)
+  workflow_dispatch:
+    inputs:
+      digest:
+        description: "Send the digest too"
+        type: boolean
+        default: false
+
+concurrency:
+  group: state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    if: vars.BOT_ENABLED != 'false'
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Restore state
+        run: |
+          if git fetch -q --depth=1 origin state; then
+            git checkout FETCH_HEAD -- . && git reset -q
+          fi
+          ls -la
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Refresh football data
+        run: python refresh_data.py || true
+
+      - name: Scan, settle and score
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "0 7 * * *" ] || [ "${{ inputs.digest }}" = "true" ]; then
+            python run_digest.py; status=$?; tail -n 40 digest.log
+          else
+            python run.py; status=$?
+          fi
+          tail -n 40 run.log
+          exit $status
+
+      - name: Save state
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/state
+          for f in picks.csv snapshots.csv latest.json others.json wallets.json resolutions.json score.json digest.png run.log digest.log; do
+            [ -f "$f" ] && cp "$f" /tmp/state/
+          done
+          cd /tmp/state
+          git init -q -b state
+          git add -A
+          git -c user.name="signals-bot" -c user.email="signals-bot@users.noreply.github.com" commit -qm "state $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" state

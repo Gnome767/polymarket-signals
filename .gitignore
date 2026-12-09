@@ -1,0 +1,21 @@
+# secrets
+.env
+# state: lives on the 'state' branch, written by GitHub Actions; sync.py copies it here
+picks.csv
+snapshots.csv
+latest.json
+others.json
+wallets.json
+resolutions.json
+score.json
+digest.png
+run.log
+run.log.old
+digest.log
+digest.log.old
+# build output
+PolymarketSignals.exe
+build/
+dist/
+*.spec
+__pycache__/

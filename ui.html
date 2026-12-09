@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Polymarket Signals</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{
+  --bg:#0a0b0d; --side:#0f1114; --s1:#15171b; --s2:#1b1e23; --s3:#23272e; --line:#262a31;
+  --tx:#f4f5f7; --mu:#8a919c; --mu2:#5d636d;
+  --blue:#2d6bff; --blue2:#1b4fd1; --green:#1fc47d; --red:#ff4f5e; --amber:#f2b23a;
+  --gbg:rgba(31,196,125,.12); --rbg:rgba(255,79,94,.12); --bbg:rgba(45,107,255,.14); --abg:rgba(242,178,58,.13);
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--bg);color:var(--tx);font-family:"Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;font-size:14px;-webkit-font-smoothing:antialiased}
+body{display:flex;overflow:hidden}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:#262a31;border-radius:10px;border:3px solid var(--bg)}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+input,select{font:inherit;color:var(--tx);background:var(--s2);border:1px solid var(--line);border-radius:12px;padding:9px 12px;outline:none}
+input:focus,select:focus{border-color:var(--blue)}
+.num{font-variant-numeric:tabular-nums}
+
+/* sidebar */
+aside{width:232px;flex:none;background:var(--side);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:22px 14px}
+.brand{display:flex;align-items:center;gap:10px;padding:0 10px 26px}
+.logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#2d6bff,#7a5cff);display:grid;place-items:center;font-weight:800}
+.brand b{font-size:15px;letter-spacing:.2px}.brand small{display:block;color:var(--mu);font-size:11px}
+nav a{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:12px;color:var(--mu);text-decoration:none;font-weight:600;margin-bottom:2px;transition:.15s}
+nav a:hover{background:var(--s1);color:var(--tx)}
+nav a.on{background:var(--s2);color:var(--tx)}
+nav svg{width:19px;height:19px;flex:none}
+.side-foot{margin-top:auto;padding:12px;border-radius:14px;background:var(--s1);font-size:12px;color:var(--mu);line-height:1.55}
+.side-foot b{color:var(--tx);font-weight:600}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:6px;box-shadow:0 0 0 3px var(--gbg)}
+
+main{flex:1;overflow-y:auto;padding:30px 38px 60px}
+.page{display:none;max-width:1240px;margin:0 auto;animation:fade .25s}
+.page.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+h1{font-size:26px;font-weight:700;letter-spacing:-.3px}
+h2{font-size:17px;font-weight:700;margin:34px 0 14px}
+.sub{color:var(--mu);margin-top:6px;line-height:1.5;max-width:820px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.row{display:flex;gap:14px;align-items:center}
+.grow{flex:1;min-width:0}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap}
+.pill.g{background:var(--gbg);color:var(--green)}.pill.r{background:var(--rbg);color:var(--red)}
+.pill.b{background:var(--bbg);color:#7ea3ff}.pill.a{background:var(--abg);color:var(--amber)}.pill.m{background:var(--s3);color:var(--mu)}
+.g{color:var(--green)}.r{color:var(--red)}.mu{color:var(--mu)}
+.av{width:40px;height:40px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;font-size:13px;color:#fff}
+.btn{padding:10px 16px;border-radius:999px;background:var(--s2);border:1px solid var(--line);font-weight:600;transition:.15s;display:inline-flex;gap:8px;align-items:center}
+.btn:hover{background:var(--s3)}.btn.pri{background:var(--blue);border-color:var(--blue)}.btn.pri:hover{background:var(--blue2)}
+.btn:disabled{opacity:.45;cursor:default}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:8px 14px;border-radius:999px;background:var(--s1);border:1px solid var(--line);color:var(--mu);font-weight:600}
+.chip.on{background:var(--tx);color:#000;border-color:var(--tx)}
+.empty{padding:40px;text-align:center;color:var(--mu)}
+
+/* home (portfolio) */
+.hero-l{color:var(--mu);font-weight:600}
+.hero-v{font-size:54px;font-weight:700;letter-spacing:-1.5px;margin:6px 0 4px}
+.hero-v small{font-size:26px;color:var(--mu);font-weight:600}
+.delta{font-weight:700;font-size:15px}
+.chartbox{position:relative;margin:22px 0 8px}
+.tip{position:absolute;pointer-events:none;background:var(--s3);border:1px solid #333944;border-radius:10px;padding:8px 10px;font-size:12px;white-space:nowrap;display:none;z-index:5;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.stat .l{color:var(--mu);font-size:12px;font-weight:600}.stat .v{font-size:22px;font-weight:700;margin-top:6px}.stat .s{color:var(--mu);font-size:12px;margin-top:3px}
+.verdict{display:flex;gap:16px;align-items:flex-start;margin-top:22px}
+.vicon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:none;font-size:20px}
+.vt{font-size:18px;font-weight:700}
+.list .it{display:flex;align-items:center;gap:14px;padding:13px 6px;border-bottom:1px solid var(--line);cursor:pointer;border-radius:10px}
+.list .it:last-child{border-bottom:0}.list .it:hover{background:var(--s2)}
+.it .t{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.it .d{color:var(--mu);font-size:12px;margin-top:3px}
+.it .rt{text-align:right}.it .rt .v{font-weight:700}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.console{margin-top:14px;display:none}
+.console pre{background:#07080a;border:1px solid var(--line);border-radius:14px;padding:14px;max-height:260px;overflow:auto;font:12px/1.5 Consolas,monospace;color:#c9ced6;white-space:pre-wrap}
+.spin{width:14px;height:14px;border:2px solid rgba(255,255,255,.25);border-top-color:#fff;border-radius:50%;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+
+/* market cards (Polymarket style) */
+.toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:22px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.mk{background:var(--s1);border:1px solid var(--line);border-radius:var(--r);padding:16px;cursor:pointer;transition:.15s;display:flex;flex-direction:column;gap:14px}
+.mk:hover{border-color:#3a404b;transform:translateY(-2px);background:#171a1f}
+.mk .hd{display:flex;gap:12px;align-items:center}
+.mk .ttl{font-weight:700;line-height:1.3}.mk .when{color:var(--mu);font-size:12px;margin-top:2px}
+.mk .pick{font-size:15px;font-weight:700}
+.prices{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.pbox{background:var(--s2);border-radius:12px;padding:10px 12px}
+.pbox .l{color:var(--mu);font-size:11px;font-weight:600}.pbox .v{font-size:20px;font-weight:700;margin-top:3px}
+.bar{height:8px;border-radius:99px;background:var(--rbg);overflow:hidden;display:flex}
+.bar i{display:block;height:100%;background:var(--green);border-radius:99px}
+.barlbl{display:flex;justify-content:space-between;font-size:12px;color:var(--mu);margin-top:7px}
+.chance{font-size:30px;font-weight:800;letter-spacing:-.5px}
+
+/* drawer */
+.shade{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;z-index:20}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(560px,92vw);background:var(--s1);border-left:1px solid var(--line);z-index:21;transform:translateX(100%);transition:transform .25s ease;overflow-y:auto;padding:26px}
+.drawer.on{transform:none}.shade.on{display:block}
+.x{position:absolute;top:18px;right:18px;width:34px;height:34px;border-radius:50%;background:var(--s2);font-size:18px}
+.wl .it{cursor:default}
+table{width:100%;border-collapse:collapse}
+th{color:var(--mu);font-size:12px;font-weight:600;text-align:left;padding:10px 12px;border-bottom:1px solid var(--line)}
+td{padding:13px 12px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.rule{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:20px}
+.rule h3{font-size:15px;margin-bottom:10px}.rule p,.rule li{color:#c4c9d1;line-height:1.6}.rule ul{padding-left:18px}
+.kv{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.kv div{background:var(--s2);border-radius:12px;padding:10px 12px}.kv .l{color:var(--mu);font-size:11px}.kv .v{font-weight:700;margin-top:3px}
+.wbar{height:6px;background:var(--s3);border-radius:9px;margin-top:8px;overflow:hidden}.wbar i{display:block;height:100%;background:var(--blue);border-radius:9px}
+pre.log{background:#07080a;border:1px solid var(--line);border-radius:16px;padding:16px;font:12px/1.55 Consolas,monospace;color:#c9ced6;white-space:pre-wrap;max-height:calc(100vh - 190px);overflow:auto;margin-top:20px}
+</style>
+</head>
+<body>
+<aside>
+  <div class="brand"><div class="logo">P</div><div><b>Polymarket Signals</b><small>paper mode · never trades</small></div></div>
+  <nav id="nav"></nav>
+  <div class="side-foot" id="sched"><span class="dot"></span>Loading…</div>
+</aside>
+<main>
+  <!-- HOME -->
+  <section class="page" id="p-home">
+    <div class="hero-l">Paper portfolio</div>
+    <div class="hero-v num" id="bal">–</div>
+    <div class="delta num" id="delta"></div>
+    <div class="chartbox" id="eq"></div>
+    <div class="stats" id="stats"></div>
+    <div class="card verdict" id="verdict"></div>
+    <h2>Closest to a pick</h2>
+    <div class="card list" id="closest"></div>
+    <h2>Actions</h2>
+    <div class="actions" id="actions"></div>
+    <div class="console" id="console"><pre id="out"></pre></div>
+  </section>
+
+  <!-- SIGNALS -->
+  <section class="page" id="p-signals">
+    <h1>Today's signals</h1>
+    <div class="sub">Every market where vetted wallets hold money in the last scan. <b>Edge</b> is the bookmaker's margin-free chance minus the Polymarket cost after fee. A pick needs a positive edge; STRONG also needs the wallets.</div>
+    <div class="toolbar">
+      <div class="chips" id="sigchips"></div>
+      <input id="sigq" placeholder="Search team or pick" style="width:240px">
+      <select id="sigsort"><option value="edge">Sort: edge</option><option value="wallets">Sort: wallets for</option><option value="money">Sort: money for</option><option value="kick">Sort: kickoff</option></select>
+    </div>
+    <div class="grid" id="sigs"></div>
+  </section>
+
+  <!-- BETS -->
+  <section class="page" id="p-bets">
+    <h1>Paper bets</h1>
+    <div class="sub">Every pick the bot sent, with its fractional-Kelly stake from the 25 bankroll and the result once Polymarket settles. A tier needs a few hundred settled bets before its return means much.</div>
+    <div class="tiers" id="tiers"></div>
+    <h2>Evidence from every snapshot</h2>
+    <div class="sub" style="margin-top:-6px;margin-bottom:14px">Picks are rare, so every hourly price is also graded. <b>CLV</b> (closing-line value) = the bookmaker's chance at kickoff minus what you would have paid. Positive on average means the prices were beating the close, the earliest sign of a real edge. Graded results need the game to finish.</div>
+    <div id="evidence"></div>
+    <h2>History</h2>
+    <div class="card" id="bets" style="padding:6px 8px"></div>
+  </section>
+
+  <!-- HISTORY -->
+  <section class="page" id="p-history">
+    <h1>Price history</h1>
+    <div class="sub">Polymarket price against the bookmaker's chance on every hourly scan. When the blue line sits under the green one by more than the fee, the price is good.</div>
+    <div class="toolbar"><select id="hmatch" style="min-width:340px"></select></div>
+    <div class="chips" id="hout"></div>
+    <div class="card" style="margin-top:16px"><div class="chartbox" id="hchart" style="margin:0"></div></div>
+    <div class="card" style="margin-top:14px"><div class="mu" style="font-weight:600;font-size:12px;margin-bottom:6px">Vetted wallets on this outcome</div><div class="chartbox" id="hwal" style="margin:0"></div></div>
+  </section>
+
+  <!-- WALLETS -->
+  <section class="page" id="p-wallets">
+    <h1>Wallets</h1>
+    <div class="sub">The vetted wallets with money in today's tracked games. A wallet counts only with $10k+ all-time profit, profit of at least 1% of its volume and a positive last month. Every public holder of each market is checked, not just the leaderboard.</div>
+    <div class="card list" id="wl" style="margin-top:22px"></div>
+  </section>
+
+  <!-- OTHERS -->
+  <section class="page" id="p-others">
+    <h1>Crypto & politics</h1>
+    <div class="sub">Markets outside sports where 3 or more vetted wallets hold the same side. There is no independent price to check these against, so they are watch-only and never become picks.</div>
+    <div class="grid" id="oth" style="margin-top:22px"></div>
+  </section>
+
+  <!-- RULES -->
+  <section class="page" id="p-rules">
+    <h1>Rules</h1>
+    <div class="sub">How the bot decides, sizes and where its data comes from.</div>
+    <div class="rule">
+      <div class="card"><h3>Signal levels</h3><ul>
+        <li><span class="pill g">STRONG</span> price at least 2 points under the bookmaker's chance after fee, and 5+ vetted wallets agree (65%+, more money for than against, no wallet over half the money).</li>
+        <li style="margin-top:8px"><span class="pill a">MODERATE</span> price at least 4 points under the bookmaker's chance. Wallets not needed.</li>
+        <li style="margin-top:8px"><span class="pill b">LONGSHOT</span> a goals model fitted to bookmaker prices gives 1.3x+ the price on an exact score, spread or total priced 4–30¢.</li></ul></div>
+      <div class="card"><h3>Staking</h3><p>Kelly fraction <b>f = (chance − cost) / (1 − cost)</b>. Stake = balance × share × f.</p>
+        <ul style="margin-top:8px"><li>Shares: STRONG 25%, MODERATE 15%, LONGSHOT 5% of Kelly</li><li>Max 8% of the balance per bet, 30% open at once</li><li>No stake under 0.25. Stakes never grow to chase losses.</li></ul></div>
+      <div class="card"><h3>Data sources</h3><ul><li>Bookmaker odds: ESPN public API (soccer, NBA, NHL, NFL)</li><li>Prices, holders, wallet records: Polymarket Gamma and Data APIs</li><li>Match history: football-data.co.uk, refreshed each morning</li></ul></div>
+      <div class="card"><h3>What a signal means</h3><p>STRONG means two separate checks agree. It does not mean the bet will win, and it is information, not advice. Results are tracked on paper per tier, so the evidence builds over time.</p></div>
+    </div>
+    <h2>Live settings</h2>
+    <div class="kv" id="kv"><div><div class="l">Loading</div><div class="v">…</div></div></div>
+  </section>
+
+  <!-- LOG -->
+  <section class="page" id="p-log">
+    <h1>Run log</h1>
+    <div class="sub">Output of the hourly scans.</div>
+    <pre class="log" id="log"></pre>
+  </section>
+</main>
+<div class="shade" id="shade"></div>
+<div class="drawer" id="drawer"><button class="x" id="dx">×</button><div id="dbody"></div></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const ICON = {
+  home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+  signals:'<path d="M3 17l5-5 4 4 8-8"/><path d="M14 8h6v6"/>',
+  bets:'<rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+  history:'<path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/>',
+  wallets:'<rect x="3" y="6" width="18" height="14" rx="3"/><path d="M16 13h2M3 10h18"/>',
+  others:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+  rules:'<circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/>',
+  log:'<path d="M5 6l5 6-5 6M12 18h7"/>'};
+const PAGES = [['home','Home'],['signals','Signals'],['bets','Paper bets'],['history','Price history'],['wallets','Wallets'],['others','Crypto & politics'],['rules','Rules'],['log','Run log']];
+let S = null, sigFilter = 'all', page = 'home';
+
+// ---------- helpers
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const usd = v => { const a = Math.abs(v); return (v<0?'-':'') + '$' + (a>=1e6 ? (a/1e6).toFixed(1)+'M' : a>=1e3 ? (a/1e3).toFixed(a>=1e5?0:1)+'k' : a.toFixed(0)); };
+const money = v => '$' + v.toFixed(2);
+const cents = p => (p*100).toFixed(0) + '¢';
+const pct = p => (p*100).toFixed(1) + '%';
+const when = iso => { if(!iso) return ''; const d = new Date(iso); if(isNaN(d)) return iso;
+  return d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'}) + ' · ' + d.toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'}); };
+const ago = iso => { const m = Math.round((Date.now() - new Date(iso))/60000); return m<1?'just now':m<60?m+' min ago':Math.round(m/60)+' h ago'; };
+const HUES = [212,265,160,20,330,190,45,290];
+const av = (name, size) => { const w = String(name).replace(/^(NO on |the )/,'').split(/[\s-]+/).filter(Boolean);
+  const ini = (w[0]?.[0]||'?') + (w[1]?.[0]||''); let h=0; for (const c of String(name)) h=(h*31+c.charCodeAt(0))%997;
+  const hue = HUES[h%HUES.length]; return `<div class="av" style="${size?`width:${size}px;height:${size}px;`:''}background:linear-gradient(135deg,hsl(${hue} 70% 45%),hsl(${hue+40} 70% 35%))">${esc(ini.toUpperCase())}</div>`; };
+const edgePill = e => `<span class="pill ${e>=0.02?'g':e>=0?'a':'r'} num">${e>=0?'+':''}${(e*100).toFixed(1)} pts</span>`;
+const sigPill = t => t==='wallets' ? '<span class="pill g">STRONG</span>' : t==='price' ? '<span class="pill a">MODERATE</span>' : t==='longshot' ? '<span class="pill b">LONGSHOT</span>' : '<span class="pill m">No pick</span>';
+
+// ---------- chart (SVG, hover tooltip)
+function chart(el, series, o={}) {
+  const W = el.clientWidth || 800, H = o.h || 260, pl = o.axis===false?6:52, pr = 10, pt = 12, pb = o.axis===false?6:28;
+  const n = Math.max(...series.map(s => s.pts.length), 0);
+  if (n < 2) { el.innerHTML = `<div class="empty" style="height:${H}px;display:grid;place-items:center">${o.empty||'Not enough data yet'}</div>`; return; }
+  let ys = series.flatMap(s => s.pts.map(p => p.v)); if (o.ref!=null) ys.push(o.ref);
+  let lo = Math.min(...ys), hi = Math.max(...ys); if (hi-lo < 1e-9) { lo -= 1; hi += 1; } const sp = hi-lo; lo -= sp*.1; hi += sp*.1;
+  const X = i => pl + (W-pl-pr) * i/(n-1), Y = v => pt + (H-pt-pb) * (hi-v)/(hi-lo);
+  const f = o.fmt || (v => v.toFixed(2));
+  let g = '';
+  if (o.axis!==false) for (let k=0;k<5;k++){ const v = lo+(hi-lo)*k/4; g += `<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="#1f2329"/><text x="${pl-8}" y="${Y(v)+4}" fill="#5d636d" font-size="11" text-anchor="end">${f(v)}</text>`; }
+  if (o.ref!=null) g += `<line x1="${pl}" x2="${W-pr}" y1="${Y(o.ref)}" y2="${Y(o.ref)}" stroke="#4a505a" stroke-dasharray="3 5"/>`;
+  if (o.axis!==false) { const t0 = series[0].pts; for (const i of [...new Set([0, Math.floor((n-1)/2), n-1])]) if (t0[i]) g += `<text x="${X(i)}" y="${H-8}" fill="#5d636d" font-size="11" text-anchor="${i===0?'start':i===n-1?'end':'middle'}">${esc(o.xl ? o.xl(t0[i].t) : t0[i].t)}</text>`; }
+  let defs = '';
+  series.forEach((s, j) => {
+    const d = s.pts.map((p,i) => `${i?'L':'M'}${X(i).toFixed(1)},${Y(p.v).toFixed(1)}`).join('');
+    if (s.area) { defs += `<linearGradient id="g${j}${el.id}" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="${s.color}" stop-opacity=".28"/><stop offset="1" stop-color="${s.color}" stop-opacity="0"/></linearGradient>`;
+      g += `<path d="${d}L${X(s.pts.length-1)},${H-pb}L${X(0)},${H-pb}Z" fill="url(#g${j}${el.id})"/>`; }
+    g += `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="${s.w||2.2}" stroke-linejoin="round" stroke-linecap="round"/>`;
+  });
+  el.innerHTML = `<svg width="${W}" height="${H}" style="display:block"><defs>${defs}</defs>${g}<line id="gl" y1="${pt}" y2="${H-pb}" stroke="#596070" stroke-width="1" style="display:none"/>${series.map((s,j)=>`<circle class="hd" r="4.5" fill="${s.color}" stroke="#0a0b0d" stroke-width="2" style="display:none"/>`).join('')}<rect x="${pl}" y="0" width="${W-pl-pr}" height="${H}" fill="transparent"/></svg><div class="tip"></div>`;
+  const svg = el.querySelector('svg'), tip = el.querySelector('.tip'), gl = svg.querySelector('#gl'), dots = svg.querySelectorAll('.hd');
+  svg.addEventListener('mousemove', e => {
+    const r = svg.getBoundingClientRect(), i = Math.max(0, Math.min(n-1, Math.round((e.clientX-r.left-pl)/(W-pl-pr)*(n-1))));
+    gl.setAttribute('x1', X(i)); gl.setAttribute('x2', X(i)); gl.style.display = '';
+    let h = `<div class="mu" style="margin-bottom:4px">${esc(o.xl ? o.xl(series[0].pts[i]?.t) : series[0].pts[i]?.t)}</div>`;
+    series.forEach((s,j) => { const p = s.pts[i]; if (!p) return; dots[j].setAttribute('cx', X(i)); dots[j].setAttribute('cy', Y(p.v)); dots[j].style.display='';
+      h += `<div><span style="color:${s.color}">●</span> ${esc(s.name)} <b class="num">${f(p.v)}</b></div>`; });
+    tip.innerHTML = h; tip.style.display = 'block';
+    const x = X(i) + 14; tip.style.left = (x + tip.offsetWidth > W ? X(i) - tip.offsetWidth - 14 : x) + 'px'; tip.style.top = '10px';
+  });
+  svg.addEventListener('mouseleave', () => { tip.style.display='none'; gl.style.display='none'; dots.forEach(d=>d.style.display='none'); });
+}
+
+// ---------- nav
+function buildNav() {
+  $('#nav').innerHTML = PAGES.map(([k,l]) => `<a href="#${k}" data-p="${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg>${l}</a>`).join('');
+}
+function go() {
+  page = (location.hash || '#home').slice(1); if (!PAGES.some(p => p[0]===page)) page = 'home';
+  document.querySelectorAll('.page').forEach(p => p.classList.toggle('on', p.id === 'p-'+page));
+  document.querySelectorAll('#nav a').forEach(a => a.classList.toggle('on', a.dataset.p === page));
+  render();
+}
+window.addEventListener('hashchange', go);
+window.addEventListener('resize', () => render());
+
+// ---------- render
+function render() {
+  if (!S) return;
+  ({home:rHome, signals:rSignals, bets:rBets, history:rHistory, wallets:rWallets, others:rOthers, rules:()=>{}, log:rLog}[page])();
+}
+
+function rHome() {
+  const b = S.bank, d = b.balance - b.start;
+  const [whole, dec] = b.balance.toFixed(2).split('.');
+  $('#bal').innerHTML = `$${whole}<small>.${dec}</small>`;
+  $('#delta').innerHTML = `<span class="${d>=0?'g':'r'}">${d>=0?'▲':'▼'} ${money(Math.abs(d))} (${(d/b.start*100).toFixed(2)}%)</span> <span class="mu" style="font-weight:500">since the start of paper trading</span>`;
+  chart($('#eq'), [{name:'Bankroll', color: d>=0 ? '#1fc47d' : '#ff4f5e', area:true, pts: b.curve.map(p => ({t:p.t, v:p.v}))}],
+        {h:240, ref:b.start, fmt:v=>'$'+v.toFixed(2), xl:t=>t==='Start'?'Start':when(t), empty:'The chart starts once the first paper bet settles. Balance: $'+b.balance.toFixed(2)});
+  $('#stats').innerHTML = [
+    ['In open bets', money(b.open), b.waiting + ' waiting to settle'],
+    ['Won / settled', `${b.won} / ${b.settled}`, b.settled ? (b.won/b.settled*100).toFixed(0)+'% hit rate' : 'nothing settled yet'],
+    ['Last scan', S.scanned ? ago(S.scanned) : '–', S.scanned ? when(S.scanned) : ''],
+    ['Coverage', `${S.games} games`, `${S.holders} holders checked, ${S.vetted} vetted`]
+  ].map(([l,v,s]) => `<div class="card stat"><div class="l">${l}</div><div class="v num">${v}</div><div class="s">${s}</div></div>`).join('');
+  const v = S.verdict;
+  const look = {strong:['var(--gbg)','var(--green)','✓','STRONG signal'], moderate:['var(--abg)','var(--amber)','!','MODERATE signal'], none:['var(--s3)','var(--mu)','–','No bet right now']}[v.level];
+  $('#verdict').innerHTML = `<div class="vicon" style="background:${look[0]};color:${look[1]}">${look[2]}</div><div class="grow">
+    <div class="vt">${look[3]}${v.pick ? ': ' + esc(v.pick) : ''}</div>
+    <div class="mu" style="margin-top:4px">${v.match ? esc(v.match) + ' · ' : ''}${esc(v.text)}</div>
+    <div class="mu" style="margin-top:8px;font-size:12px;color:var(--mu2)">${v.level==='none' ? 'Nothing clears both checks. Waiting is the default.' : 'Strong means two checks agree, not that it will win. Paper-tracked; information, not advice.'}</div></div>`;
+  const near = S.signals.filter(r => r.for.length >= 3).sort((a,b) => b.edge - a.edge).slice(0, 6);
+  $('#closest').innerHTML = near.length ? near.map((r,i) => `<div class="it" onclick="openSignal(${S.signals.indexOf(r)})">${av(r.pick)}
+     <div class="grow"><div class="t">${esc(r.pick)}</div><div class="d">${esc(r.match)} · ${when(r.kick)} · ${r.for.length} wallets for, ${r.against.length} against</div></div>
+     <div class="rt"><div class="v num">${cents(r.price)}</div><div style="margin-top:4px">${edgePill(r.edge)}</div></div></div>`).join('')
+     : '<div class="empty">No market with 3+ vetted wallets in the last scan.</div>';
+  const A = [['scan','Run scan now',true],['settle','Settle bets'],['digest','Send digest to Telegram'],['data','Refresh football data'],['others','Scan crypto & politics']];
+  $('#actions').innerHTML = A.map(([k,l,p]) => `<button class="btn ${p?'pri':''}" data-a="${k}" ${S.job.busy?'disabled':''}>${S.job.busy && S.job.label===k ? '<span class="spin"></span>' : ''}${l}</button>`).join('')
+    + `<button class="btn" onclick="fetch('/api/folder')">Open bot folder</button>`;
+  document.querySelectorAll('[data-a]').forEach(btn => btn.onclick = () => runAction(btn.dataset.a, btn.textContent));
+}
+
+function rSignals() {
+  const counts = {all:S.signals.length, strong:S.signals.filter(r=>r.tier==='wallets').length, moderate:S.signals.filter(r=>r.tier==='price').length,
+                  close:S.signals.filter(r=>r.for.length>=3 && r.edge>-0.02).length};
+  $('#sigchips').innerHTML = [['all','All'],['strong','Strong'],['moderate','Moderate'],['close','Close calls']].map(([k,l]) =>
+    `<button class="chip ${sigFilter===k?'on':''}" data-f="${k}">${l} <span style="opacity:.6">${counts[k]}</span></button>`).join('');
+  document.querySelectorAll('[data-f]').forEach(c => c.onclick = () => { sigFilter = c.dataset.f; rSignals(); });
+  const q = $('#sigq').value.toLowerCase(), sort = $('#sigsort').value;
+  let rows = S.signals.map((r,i) => ({...r, i})).filter(r =>
+    (sigFilter==='all' || (sigFilter==='strong'&&r.tier==='wallets') || (sigFilter==='moderate'&&r.tier==='price') || (sigFilter==='close'&&r.for.length>=3&&r.edge>-0.02))
+    && (!q || (r.match + ' ' + r.pick).toLowerCase().includes(q)));
+  rows.sort({edge:(a,b)=>b.edge-a.edge, wallets:(a,b)=>b.for.length-a.for.length, money:(a,b)=>b.usd_for-a.usd_for, kick:(a,b)=>a.kick.localeCompare(b.kick)}[sort]);
+  $('#sigs').innerHTML = rows.length ? rows.map(r => { const tot = r.usd_for + r.usd_against || 1;
+    return `<div class="mk" onclick="openSignal(${r.i})">
+      <div class="hd">${av(r.match)}<div class="grow"><div class="ttl">${esc(r.match)}</div><div class="when">${when(r.kick)}</div></div>${sigPill(r.tier)}</div>
+      <div class="pick">${esc(r.pick)}</div>
+      <div class="prices"><div class="pbox"><div class="l">Polymarket</div><div class="v num">${cents(r.price)}</div></div>
+        <div class="pbox"><div class="l">Bookmaker</div><div class="v num">${pct(r.fair)}</div></div>
+        <div class="pbox"><div class="l">Edge</div><div class="v num ${r.edge>=0?'g':'r'}">${r.edge>=0?'+':''}${(r.edge*100).toFixed(1)}</div></div></div>
+      <div><div class="bar"><i style="width:${(r.usd_for/tot*100).toFixed(1)}%"></i></div>
+        <div class="barlbl"><span class="g">${r.for.length} for · ${usd(r.usd_for)}</span><span class="r">${usd(r.usd_against)} · ${r.against.length} against</span></div></div>
+    </div>`; }).join('') : '<div class="empty card">Nothing matches this filter.</div>';
+}
+$('#sigq').oninput = () => rSignals(); $('#sigsort').onchange = () => rSignals();
+
+function walletRows(list, side) {
+  if (!list.length) return `<div class="empty" style="padding:16px">None</div>`;
+  return list.map(w => `<div class="it">${av(w.name, 34)}<div class="grow"><div class="t">${esc(w.name.length>26 ? w.name.slice(0,10)+'…'+w.name.slice(-6) : w.name)}</div>
+    <div class="d">all-time ${usd(w.profit)} · this month <span class="${w.month>=0?'g':'r'}">${usd(w.month)}</span></div></div>
+    <div class="rt"><div class="v num ${side}">${usd(w.usd)}</div><div class="d">held</div></div></div>`).join('');
+}
+function openSignal(i) {
+  const r = S.signals[i], tot = r.usd_for + r.usd_against || 1;
+  $('#dbody').innerHTML = `<div class="row" style="margin-bottom:18px">${av(r.match,48)}<div><div class="mu" style="font-size:12px">${when(r.kick)}</div><h1 style="font-size:21px">${esc(r.match)}</h1></div></div>
+    <div class="row" style="justify-content:space-between"><div style="font-size:17px;font-weight:700">${esc(r.pick)}</div>${sigPill(r.tier)}</div>
+    <div class="prices" style="margin-top:14px"><div class="pbox"><div class="l">Polymarket</div><div class="v num">${(r.price*100).toFixed(1)}¢</div></div>
+      <div class="pbox"><div class="l">With fee</div><div class="v num">${(r.cost*100).toFixed(1)}¢</div></div>
+      <div class="pbox"><div class="l">Bookmaker</div><div class="v num">${pct(r.fair)}</div></div></div>
+    <div class="card" style="margin-top:12px;background:var(--s2);border:0">${r.edge>=0
+      ? `The price is <b class="g">${(r.edge*100).toFixed(1)} points cheaper</b> than the bookmaker's chance after the fee.`
+      : `The price is <b class="r">${(-r.edge*100).toFixed(1)} points more expensive</b> than the bookmaker's chance after the fee, so the wallets' view is already priced in.`}</div>
+    <div style="margin-top:18px"><div class="bar"><i style="width:${(r.usd_for/tot*100).toFixed(1)}%"></i></div>
+      <div class="barlbl"><span class="g">${usd(r.usd_for)} for</span><span class="r">${usd(r.usd_against)} against</span></div></div>
+    <h2 style="margin-top:24px">For · ${r.for.length}</h2><div class="list wl">${walletRows(r.for,'g')}</div>
+    <h2>Against · ${r.against.length}</h2><div class="list wl">${walletRows(r.against,'r')}</div>
+    <div style="margin-top:22px"><button class="btn pri" onclick="showHistory('${esc(r.match).replace(/'/g,"\\'")}')">See price history</button></div>`;
+  $('#drawer').classList.add('on'); $('#shade').classList.add('on');
+}
+function closeDrawer(){ $('#drawer').classList.remove('on'); $('#shade').classList.remove('on'); }
+$('#shade').onclick = closeDrawer; $('#dx').onclick = closeDrawer;
+document.addEventListener('keydown', e => { if (e.key==='Escape') closeDrawer(); });
+
+function rBets() {
+  const name = {wallets:['STRONG','g'], price:['MODERATE','a'], longshot:['LONGSHOT','b']};
+  $('#tiers').innerHTML = S.tiers.map(t => `<div class="card stat"><span class="pill ${name[t.tier][1]}">${name[t.tier][0]}</span>
+    <div class="v num" style="margin-top:12px">${t.ret==null ? '–' : (t.ret>=0?'+':'') + (t.ret*100).toFixed(1)+'%'}</div>
+    <div class="s">${t.n ? `return per $1 · ${t.won} of ${t.n} won (prices implied ${t.expected.toFixed(1)})` : 'no settled bets yet'}</div></div>`).join('');
+  rEvidence();
+  const rows = [...S.bets].sort((a,b) => b.logged.localeCompare(a.logged));
+  $('#bets').innerHTML = rows.length ? `<table><tr><th>Pick</th><th>Kickoff</th><th>Signal</th><th>Price</th><th>Bookmaker</th><th>Stake</th><th>Result</th><th style="text-align:right">P/L</th></tr>${rows.map(r =>
+    `<tr><td><div style="font-weight:600">${esc(r.pick)}</div><div class="mu" style="font-size:12px;margin-top:2px">${esc(r.match)}</div></td><td class="mu">${when(r.kick)}</td><td>${sigPill(r.tier)}</td>
+     <td class="num">${cents(r.price)}</td><td class="num">${pct(r.fair)}</td><td class="num">${r.stake ? money(r.stake) : '–'}</td>
+     <td>${r.result==='won' ? '<span class="pill g">Won</span>' : r.result==='lost' ? '<span class="pill r">Lost</span>' : '<span class="pill m">Open</span>'}</td>
+     <td class="num ${r.pl>0?'g':r.pl<0?'r':''}" style="text-align:right;font-weight:700">${r.pl==null ? '' : (r.pl>=0?'+':'')+money(r.pl)}</td></tr>`).join('')}</table>`
+    : '<div class="empty">No paper bets yet. The bot only logs a bet when a signal clears the bar.</div>';
+}
+
+function rEvidence() {
+  const sc = S.score;
+  if (!sc) { $('#evidence').innerHTML = '<div class="card empty">Scoring runs after each hourly scan.</div>'; return; }
+  const pts = v => `<span class="num ${v>=0?'g':'r'}" style="font-weight:700">${v>=0?'+':''}${(v*100).toFixed(2)} pts</span>`;
+  const ret = v => `<span class="num ${v>=0?'g':'r'}" style="font-weight:700">${v>=0?'+':''}${(v*100).toFixed(1)}%</span>`;
+  const block = (kind, label) => {
+    const g = sc[kind] || {n:0}, c = (sc.clv||{})[kind] || [];
+    let h = `<div class="card"><div class="row" style="justify-content:space-between"><b>${label}</b><span class="pill m">${g.n} graded</span></div>`;
+    if (g.n) h += `<div class="mu" style="margin-top:8px">Forecast error (Brier, lower wins): Polymarket <b class="num">${g.brier_poly.toFixed(4)}</b> · ${kind==='main'?'bookmaker':'goals model'} <b class="num">${g.brier_book.toFixed(4)}</b></div>
+      <table style="margin-top:8px"><tr><th>Gap after fee</th><th>Markets</th><th>Won</th><th>Price implied</th><th style="text-align:right">Return per $1</th></tr>${g.by_gap.map(b =>
+      `<tr><td>${b.gap}</td><td class="num">${b.n}</td><td class="num">${b.won}</td><td class="num">${b.expected_poly.toFixed(1)}</td><td style="text-align:right">${ret(b.ret)}</td></tr>`).join('')}</table>`
+      + (g.wallets3 ? `<div class="mu" style="margin-top:8px">3+ vetted wallets: ${g.wallets3.won} of ${g.wallets3.n} won (implied ${g.wallets3.expected.toFixed(1)}), return ${ret(g.wallets3.ret)}</div>` : '');
+    else h += `<div class="mu" style="margin-top:8px">No finished games graded yet.</div>`;
+    h += c.length ? `<table style="margin-top:10px"><tr><th>Gap when seen</th><th>Snapshots</th><th>Markets</th><th style="text-align:right">Avg CLV</th></tr>${c.map(b =>
+      `<tr><td>${b.gap}</td><td class="num">${b.n}</td><td class="num">${b.markets}</td><td style="text-align:right">${pts(b.clv)}</td></tr>`).join('')}</table>`
+      : `<div class="mu" style="margin-top:8px">No closing lines yet.</div>`;
+    return h + '</div>';
+  };
+  const pk = (sc.clv||{}).picks || [];
+  $('#evidence').innerHTML = `<div class="rule" style="margin-top:0">${block('main','Match results (win / draw / win)')}${block('longshot','Longshots (scores, spreads, totals)')}</div>
+    <div class="mu" style="margin-top:10px;font-size:12px">Updated ${when(sc.updated_utc)} · ${sc.markets_seen} markets seen · ${sc.waiting} waiting for a result · ${sc.not_started} not played yet${pk.length ? ` · CLV on ${pk.length} picks: ${pts(pk.reduce((a,p)=>a+p.clv,0)/pk.length)}` : ''}</div>`;
+}
+
+let hist = {}, hMatch = null, hOut = null;
+function showHistory(m) { closeDrawer(); hMatch = m; location.hash = '#history'; }
+async function rHistory() {
+  const sel = $('#hmatch');
+  if (sel.options.length !== S.matches.length) sel.innerHTML = S.matches.map(m => `<option>${esc(m)}</option>`).join('');
+  if (!hMatch || !S.matches.includes(hMatch)) hMatch = S.matches[0];
+  if (!hMatch) { $('#hchart').innerHTML = '<div class="empty">No scans saved yet.</div>'; return; }
+  sel.value = hMatch;
+  if (!hist[hMatch]) hist[hMatch] = await (await fetch('/api/history?match=' + encodeURIComponent(hMatch))).json();
+  const H = hist[hMatch], outs = Object.keys(H).sort((a,b) => H[b].length - H[a].length);
+  if (!outs.includes(hOut)) hOut = outs[0];
+  $('#hout').innerHTML = outs.slice(0, 14).map(o => `<button class="chip ${o===hOut?'on':''}" data-o="${esc(o)}">${esc(o)}</button>`).join('');
+  document.querySelectorAll('[data-o]').forEach(c => c.onclick = () => { hOut = c.dataset.o; rHistory(); });
+  const pts = H[hOut] || [];
+  chart($('#hchart'), [{name:'Polymarket price', color:'#2d6bff', w:2.4, pts:pts.map(p=>({t:p.t, v:p.poly*100}))},
+                       {name:'Bookmaker chance', color:'#1fc47d', pts:pts.map(p=>({t:p.t, v:p.book*100}))}],
+        {h:300, fmt:v=>v.toFixed(1)+'%', xl:when, empty:'Only one scan so far for this outcome.'});
+  chart($('#hwal'), [{name:'Wallets for', color:'#1fc47d', pts:pts.map(p=>({t:p.t, v:p.wf}))},
+                     {name:'Wallets against', color:'#ff4f5e', pts:pts.map(p=>({t:p.t, v:p.wa}))}],
+        {h:150, fmt:v=>v.toFixed(0), xl:when});
+}
+$('#hmatch').onchange = e => { hMatch = e.target.value; hOut = null; rHistory(); };
+
+function rWallets() {
+  const top = S.wallets[0]?.usd || 1;
+  $('#wl').innerHTML = S.wallets.length ? S.wallets.map((w,i) => `<div class="it" style="cursor:default;align-items:flex-start">
+    <div class="mu num" style="width:22px;padding-top:10px">${i+1}</div>${av(w.name)}
+    <div class="grow"><div class="t">${esc(w.name.length>34 ? w.name.slice(0,12)+'…'+w.name.slice(-6) : w.name)}</div>
+      <div class="d">${w.bets.map(b => `<span class="${b.side==='for'?'':'mu'}">${esc(b.pick)} · ${esc(b.match)} (${usd(b.usd)})</span>`).slice(0,3).join('<br>')}${w.bets.length>3?`<br>+${w.bets.length-3} more`:''}</div>
+      <div class="wbar"><i style="width:${(w.usd/top*100).toFixed(1)}%"></i></div></div>
+    <div class="rt" style="min-width:170px"><div class="v num">${usd(w.usd)} held</div><div class="d">all-time ${usd(w.profit)}</div><div class="d">month <span class="${w.month>=0?'g':'r'}">${usd(w.month)}</span></div></div></div>`).join('')
+    : '<div class="empty">No vetted wallets in the last scan.</div>';
+}
+
+function rOthers() {
+  const rows = S.others.rows || [];
+  $('#oth').innerHTML = rows.length ? rows.map(e => `<div class="mk" style="cursor:default">
+    <div class="hd">${av(e.title)}<div class="grow"><div class="ttl">${esc(e.title)}</div><div class="when">ends ${esc((e.end||'').slice(0,10))}</div></div></div>
+    <div class="row" style="justify-content:space-between;align-items:flex-end"><div><div class="mu" style="font-size:12px;font-weight:600">${esc(e.outcome)}</div><div class="chance num">${(e.price*100).toFixed(0)}%</div></div>
+      <div style="text-align:right"><div style="font-weight:700">${e.n} wallets</div><div class="mu">${usd(e.usd)} held</div></div></div>
+    <div class="bar" style="background:var(--s3)"><i style="width:${(e.price*100).toFixed(0)}%;background:var(--blue)"></i></div>
+    <div class="list">${e.wallets.map(([n,u]) => `<div class="d" style="display:flex;justify-content:space-between;padding:3px 0;color:var(--mu);font-size:12px"><span>${esc(n.length>28?n.slice(0,10)+'…'+n.slice(-6):n)}</span><span class="num">${usd(u)}</span></div>`).join('')}</div>
+    <span class="pill m" style="align-self:flex-start">Watch only · no price check</span></div>`).join('')
+    : '<div class="empty card">Run “Scan crypto & politics” on the Home page.</div>';
+}
+
+function rLog() { const el = $('#log'); el.textContent = S.log || 'No run log yet.'; el.scrollTop = el.scrollHeight; }
+
+// ---------- actions
+async function runAction(a, label) {
+  if (a==='digest' && !confirm('Send the digest to your Telegram now?')) return;
+  const r = await (await fetch('/api/run?a=' + a, {method:'POST'})).json();
+  if (!r.started) return;
+  $('#console').style.display = 'block'; $('#out').textContent = label + '…\n';
+  S.job = {busy:true, label:a}; rHome();
+  const t = setInterval(async () => {
+    const j = await (await fetch('/api/job')).json();
+    const out = $('#out'); out.textContent = j.text || (label + '…'); out.scrollTop = out.scrollHeight;
+    if (!j.busy) { clearInterval(t); out.textContent += '\n' + (j.code===0 ? 'Done.' : 'Finished with an error (code ' + j.code + ').'); hist = {}; load(); }
+  }, 1000);
+}
+
+// ---------- load
+async function load() {
+  try { S = await (await fetch('/api/state')).json(); render(); } catch (e) {}
+}
+async function loadSettings() {
+  const s = await (await fetch('/api/settings')).json();
+  $('#sched').innerHTML = `<span class="dot"></span><b>Running hourly</b><br>Next scan: ${esc(s.scan || 'not scheduled')}<br>Next digest: ${esc(s.digest || 'not scheduled')}`;
+  const c = s.settings.scan || {};
+  const items = [['Min edge (STRONG)', (c.min_edge*100)+' pts'], ['Min edge (MODERATE)', (c.price_only_edge*100)+' pts'], ['Min wallets', c.min_wallets],
+    ['Min agreement', (c.min_agreement*100)+'%'], ['Max one wallet', (c.max_one_wallet*100)+'%'], ['Min position', '$'+c.min_position_usd],
+    ['Price range', (c.min_price*100)+'–'+(c.max_price*100)+'¢'], ['Max spread', (c.max_spread*100)+'¢'], ['Wallet profit min', '$'+(c.min_alltime_pnl||0).toLocaleString()],
+    ['Profit / volume min', (c.min_pnl_per_volume*100)+'%'], ['Days ahead', c.days_ahead], ['Longshot ratio', c.long_min_ratio+'x'],
+    ['Kelly shares', Object.entries(s.settings.kelly||{}).map(([k,v])=>({wallets:'S',price:'M',longshot:'L'}[k]+' '+Math.round(v*100)+'%')).join(' · ')],
+    ['Max per bet', (s.settings.max_bet*100)+'%'], ['Max open', (s.settings.max_open*100)+'%'], ['Min stake', '$'+s.settings.min_stake]];
+  if (c.min_edge != null) $('#kv').innerHTML = items.map(([l,v]) => `<div><div class="l">${l}</div><div class="v num">${esc(v)}</div></div>`).join('');
+}
+buildNav(); go(); load(); loadSettings();
+setInterval(load, 30000); setInterval(() => fetch('/api/ping').catch(()=>{}), 5000); setInterval(loadSettings, 600000);
+</script>
+</body>
+</html>
