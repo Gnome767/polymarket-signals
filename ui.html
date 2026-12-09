@@ -319,7 +319,7 @@ function rHome() {
      <div class="grow"><div class="t">${esc(r.pick)}</div><div class="d">${esc(r.match)} · ${when(r.kick)} · ${r.for.length} wallets for, ${r.against.length} against</div></div>
      <div class="rt"><div class="v num">${cents(r.price)}</div><div style="margin-top:4px">${edgePill(r.edge)}</div></div></div>`).join('')
      : '<div class="empty">No market with 3+ vetted wallets in the last scan.</div>';
-  const A = [['scan','Run scan now',true],['settle','Settle bets'],['digest','Send digest to Telegram'],['data','Refresh football data'],['others','Scan crypto & politics']];
+  const A = [['scan','Run cloud scan now',true],['sync','Sync from cloud'],['digest','Send digest to Telegram']];
   $('#actions').innerHTML = A.map(([k,l,p]) => `<button class="btn ${p?'pri':''}" data-a="${k}" ${S.job.busy?'disabled':''}>${S.job.busy && S.job.label===k ? '<span class="spin"></span>' : ''}${l}</button>`).join('')
     + `<button class="btn" onclick="fetch('/api/folder')">Open bot folder</button>`;
   document.querySelectorAll('[data-a]').forEach(btn => btn.onclick = () => runAction(btn.dataset.a, btn.textContent));
@@ -482,7 +482,7 @@ async function load() {
 }
 async function loadSettings() {
   const s = await (await fetch('/api/settings')).json();
-  $('#sched').innerHTML = `<span class="dot"></span><b>Running hourly</b><br>Next scan: ${esc(s.scan || 'not scheduled')}<br>Next digest: ${esc(s.digest || 'not scheduled')}`;
+  $('#sched').innerHTML = `<span class="dot"></span><b>Running in the cloud</b><br>Scan: hourly at :23<br>Digest: daily 08:00<br>Laptop sync: ${esc(s.sync || 'not scheduled')}`;
   const c = s.settings.scan || {};
   const items = [['Min edge (STRONG)', (c.min_edge*100)+' pts'], ['Min edge (MODERATE)', (c.price_only_edge*100)+' pts'], ['Min wallets', c.min_wallets],
     ['Min agreement', (c.min_agreement*100)+'%'], ['Max one wallet', (c.max_one_wallet*100)+'%'], ['Min position', '$'+c.min_position_usd],

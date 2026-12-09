@@ -17,8 +17,7 @@ START = 25.0
 NO_WINDOW = 0x08000000
 P = lambda name: os.path.join(BASE, name)  # noqa: E731
 
-ACTIONS = {"scan": ["run.py"], "digest": ["bot.py", "--digest"], "settle": ["bot.py", "--settle"],
-           "data": ["refresh_data.py"], "others": ["others.py"]}
+ACTIONS = {"scan": ["sync.py", "--run"], "digest": ["sync.py", "--digest"], "sync": ["sync.py"]}
 job = {"busy": False, "label": "", "text": "", "code": None}
 last_ping = [time.time()]
 _cache = {}
@@ -216,7 +215,7 @@ class Handler(BaseHTTPRequestHandler):
         elif u.path == "/api/history":
             self.send(history(q.get("match", [""])[0]))
         elif u.path == "/api/settings":
-            self.send({"settings": settings(), "scan": next_run("PolymarketSignals"), "digest": next_run("PolymarketDigest")})
+            self.send({"settings": settings(), "sync": next_run("PolymarketSync")})
         elif u.path == "/api/job":
             self.send(job)
         elif u.path == "/api/ping":
