@@ -8,6 +8,8 @@ others.json
 wallets.json
 resolutions.json
 score.json
+strat_bets.csv
+strategies.json
 digest.png
 run.log
 run.log.old

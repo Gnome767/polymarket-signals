@@ -160,6 +160,14 @@ pre.log{background:#07080a;border:1px solid var(--line);border-radius:16px;paddi
     <div class="card" id="bets" style="padding:6px 8px"></div>
   </section>
 
+  <!-- LAB -->
+  <section class="page" id="p-lab">
+    <h1>Strategy lab</h1>
+    <div class="sub">13 fixed rule sets paper-bet side by side with flat stakes of $0.50 on every scan, including random controls that bet with no information. A strategy only counts once it beats its control over <b>200+ settled bets</b> with positive <b>CLV</b>. With this many strategies one will look good by luck, so early leaders mean little.</div>
+    <div class="card" style="margin-top:22px"><div class="mu" style="font-weight:600;font-size:12px;margin-bottom:6px">Cumulative paper profit per strategy (flat $0.50 stakes)</div><div class="chartbox" id="labchart" style="margin:0"></div></div>
+    <div class="grid" id="lab" style="margin-top:14px"></div>
+  </section>
+
   <!-- HISTORY -->
   <section class="page" id="p-history">
     <h1>Price history</h1>
@@ -222,8 +230,9 @@ const ICON = {
   wallets:'<rect x="3" y="6" width="18" height="14" rx="3"/><path d="M16 13h2M3 10h18"/>',
   others:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
   rules:'<circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/>',
-  log:'<path d="M5 6l5 6-5 6M12 18h7"/>'};
-const PAGES = [['home','Home'],['signals','Signals'],['bets','Paper bets'],['history','Price history'],['wallets','Wallets'],['others','Crypto & politics'],['rules','Rules'],['log','Run log']];
+  log:'<path d="M5 6l5 6-5 6M12 18h7"/>',
+  lab:'<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7.5 15h9"/>'};
+const PAGES = [['home','Home'],['signals','Signals'],['bets','Paper bets'],['lab','Strategy lab'],['history','Price history'],['wallets','Wallets'],['others','Crypto & politics'],['rules','Rules'],['log','Run log']];
 let S = null, sigFilter = 'all', page = 'home';
 
 // ---------- helpers
@@ -292,7 +301,7 @@ window.addEventListener('resize', () => render());
 // ---------- render
 function render() {
   if (!S) return;
-  ({home:rHome, signals:rSignals, bets:rBets, history:rHistory, wallets:rWallets, others:rOthers, rules:()=>{}, log:rLog}[page])();
+  ({home:rHome, signals:rSignals, bets:rBets, lab:rLab, history:rHistory, wallets:rWallets, others:rOthers, rules:()=>{}, log:rLog}[page])();
 }
 
 function rHome() {
@@ -412,6 +421,36 @@ function rEvidence() {
   const pk = (sc.clv||{}).picks || [];
   $('#evidence').innerHTML = `<div class="rule" style="margin-top:0">${block('main','Match results (win / draw / win)')}${block('longshot','Longshots (scores, spreads, totals)')}</div>
     <div class="mu" style="margin-top:10px;font-size:12px">Updated ${when(sc.updated_utc)} · ${sc.markets_seen} markets seen · ${sc.waiting} waiting for a result · ${sc.not_started} not played yet${pk.length ? ` · CLV on ${pk.length} picks: ${pts(pk.reduce((a,p)=>a+p.clv,0)/pk.length)}` : ''}</div>`;
+}
+
+const LABC = ['#2d6bff','#1fc47d','#f2b23a','#ff4f5e','#a970ff','#22c3e6','#ff8a3d','#e85dc0','#9aa0a6','#6ee7b7','#fde047','#93c5fd','#fca5a5'];
+function labVerdict(s, ctl) {
+  if (s.settled < 100) return ['m', `Too early · ${s.settled}/200`];
+  if (s.t != null && s.t >= 2 && (ctl == null || s.ret > ctl)) return ['g', 'Promising'];
+  if (s.t != null && s.t <= -2) return ['r', 'Losing'];
+  return ['a', 'No clear edge'];
+}
+function rLab() {
+  const L = S.lab;
+  if (!L) { $('#lab').innerHTML = '<div class="empty card">The lab starts on the next cloud scan.</div>'; $('#labchart').innerHTML=''; return; }
+  const ss = L.strategies, ctl = {main: ss.find(s=>s.name==='random_control'), long: ss.find(s=>s.name==='longshot_control')};
+  const withCurve = ss.filter(s => s.curve.length);
+  const names = ss.map(s => s.name);
+  chart($('#labchart'), withCurve.map(s => ({name:s.name.replace(/_/g,' '), color:LABC[names.indexOf(s.name)%LABC.length], pts:[{t:'start',v:0}, ...s.curve]})),
+        {h:260, ref:0, fmt:v=>(v>=0?'+$':'-$')+Math.abs(v).toFixed(2), xl:t=>t==='start'?'start':when(t), empty:'Curves appear once the first lab bets settle (about 4 hours after each game).'});
+  const order = [...ss].sort((a,b) => (b.settled?1:0)-(a.settled?1:0) || (b.ret??-9)-(a.ret??-9) || b.bets-a.bets);
+  $('#lab').innerHTML = order.map(s => { const c = ctl[s.kind]; const [cls, lbl] = labVerdict(s, c && c !== s ? c.ret : null);
+    const col = LABC[names.indexOf(s.name)%LABC.length];
+    return `<div class="mk" style="cursor:default">
+      <div class="hd"><div class="av" style="background:${col}22;color:${col}">${s.kind==='long'?'L':'M'}</div><div class="grow"><div class="ttl">${s.name.replace(/_/g,' ')}</div><div class="when">${esc(s.desc)}</div></div></div>
+      <div class="row" style="justify-content:space-between"><span class="pill ${cls}">${lbl}</span>${s.name.includes('control')?'<span class="pill m">benchmark</span>':''}</div>
+      <div class="prices">
+        <div class="pbox"><div class="l">Return / $1</div><div class="v num ${s.ret==null?'':s.ret>=0?'g':'r'}">${s.ret==null?'–':(s.ret>=0?'+':'')+(s.ret*100).toFixed(1)+'%'}</div></div>
+        <div class="pbox"><div class="l">Avg CLV</div><div class="v num ${s.clv==null?'':s.clv>=0?'g':'r'}">${s.clv==null?'–':(s.clv>=0?'+':'')+(s.clv*100).toFixed(2)}</div></div>
+        <div class="pbox"><div class="l">P/L</div><div class="v num ${s.pnl>0?'g':s.pnl<0?'r':''}">${(s.pnl>=0?'+$':'-$')+Math.abs(s.pnl).toFixed(2)}</div></div></div>
+      <div class="barlbl" style="margin-top:0"><span>${s.bets} bets · ${s.open} open · ${s.settled} settled</span><span>${s.settled?`${s.won} won (price implied ${s.implied.toFixed(1)})`:''}</span></div>
+      <div class="barlbl" style="margin-top:0"><span>avg edge at entry ${s.avg_edge==null?'–':(s.avg_edge*100).toFixed(1)+' pts'}</span><span>${s.t==null?'':'t = '+s.t.toFixed(2)}</span></div>
+    </div>`; }).join('');
 }
 
 let hist = {}, hMatch = null, hOut = null;

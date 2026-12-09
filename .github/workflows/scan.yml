@@ -62,7 +62,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p /tmp/state
-          for f in picks.csv snapshots.csv latest.json others.json wallets.json resolutions.json score.json digest.png run.log digest.log; do
+          for f in picks.csv snapshots.csv latest.json others.json wallets.json resolutions.json score.json digest.png run.log digest.log strat_bets.csv strategies.json; do
             [ -f "$f" ] && cp "$f" /tmp/state/
           done
           cd /tmp/state

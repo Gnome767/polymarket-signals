@@ -151,7 +151,7 @@ def state():
                      "won": sum(r["result"] == "won" for r in done), "waiting": sum(1 for r in picks if not r.get("result"))},
             "verdict": verdict, "signals": signals, "bets": bets, "tiers": tiers,
             "wallets": sorted(wallets.values(), key=lambda w: -w["usd"]), "others": others,
-            "score": cached("score.json", read_json),
+            "score": cached("score.json", read_json), "lab": cached("strategies.json", read_json),
             "matches": sorted(matches, key=lambda m: -matches[m]), "log": log,
             "job": {k: job[k] for k in ("busy", "label", "code")}}
 

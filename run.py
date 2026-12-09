@@ -17,6 +17,8 @@ with open(LOG, "a", encoding="utf-8") as f, contextlib.redirect_stdout(f), conte
         try:
             import score
             score.run()
+            import strategies
+            strategies.run()
         except (OSError, TimeoutError) as e:
             print("Scoring skipped (network):", e)
     except (OSError, TimeoutError) as e:  # URLError is an OSError: network was down, try again next hour

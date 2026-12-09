@@ -8,7 +8,7 @@ import os, subprocess, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FILES = ["picks.csv", "snapshots.csv", "latest.json", "others.json", "wallets.json", "resolutions.json", "score.json",
-         "digest.png", "run.log", "digest.log"]
+         "digest.png", "run.log", "digest.log", "strat_bets.csv", "strategies.json"]
 NO_WINDOW = 0x08000000 if os.name == "nt" else 0
 
 

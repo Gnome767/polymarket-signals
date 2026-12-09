@@ -647,6 +647,8 @@ def scan(dry=False):
     if not dry:
         snapshot(long_rows)
         write_log(log)
+        import strategies  # here, not at the top: strategies imports bot
+        strategies.record(rows, long_rows)
 
     print("\nClosest to passing (information only):")
     near = [r for r in rows if r["for"] and not is_pick(r)]
