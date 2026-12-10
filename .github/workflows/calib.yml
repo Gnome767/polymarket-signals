@@ -1,0 +1,33 @@
+name: calib
+
+on:
+  workflow_dispatch:
+    inputs:
+      per_category:
+        description: "Resolved markets per category"
+        default: "1500"
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Calibration test
+        env:
+          CALIB_PER_CATEGORY: ${{ inputs.per_category }}
+        run: python calib.py | tee calib.txt
+      - name: Save results to the research branch
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/r && cp calib.json calib.txt /tmp/r/ 2>/dev/null || true
+          cd /tmp/r && git init -q -b research && git add -A
+          git -c user.name="signals-bot" -c user.email="signals-bot@users.noreply.github.com" commit -qm "calibration $(date -u +%FT%TZ)"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" research

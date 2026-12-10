@@ -29,3 +29,5 @@ my_seen.json.enc
 my_seen.json
 mywallet.log
 mywallet.log.old
+calib.json
+calib.txt
