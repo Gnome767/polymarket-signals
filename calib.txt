@@ -1,0 +1,137 @@
+
+=== sports: 926 resolved markets, 774 with price history
+  24h before close
+       0-3c n=   49 price   0.7% happened   0.0% gap  -0.7 pts z= -0.6  $1 YES -100.0%  $1 NO  +0.8%
+      7-12c n=   26 price   9.5% happened   7.7% gap  -1.9 pts z= -0.3  $1 YES -18.5%  $1 NO  +2.0%
+     12-20c n=   62 price  16.5% happened  17.7% gap  +1.2 pts z= +0.3  $1 YES  +5.8%  $1 NO  -1.6%
+     20-35c n=  175 price  27.7% happened  28.6% gap  +0.9 pts z= +0.3  $1 YES  +4.5%  $1 NO  -1.0%
+     35-50c n=  160 price  43.2% happened  45.0% gap  +1.8 pts z= +0.5  $1 YES  +3.7%  $1 NO  -3.4%
+     50-65c n=  129 price  55.5% happened  48.8% gap  -6.6 pts z= -1.5  $1 YES -12.6%  $1 NO +14.3%
+     65-80c n=   60 price  72.7% happened  78.3% gap  +5.6 pts z= +1.0  $1 YES  +8.3%  $1 NO -17.4%
+  7d before close
+       0-3c n=   44 price   0.8% happened   0.0% gap  -0.8 pts z= -0.6  $1 YES -100.0%  $1 NO  +0.8%
+     12-20c n=   36 price  16.1% happened  22.2% gap  +6.1 pts z= +1.0  $1 YES +28.8%  $1 NO  -7.7%
+     20-35c n=  128 price  27.5% happened  23.4% gap  -4.0 pts z= -1.0  $1 YES -13.7%  $1 NO  +5.7%
+     35-50c n=  216 price  45.1% happened  40.3% gap  -4.8 pts z= -1.4  $1 YES -10.8%  $1 NO  +8.9%
+     50-65c n=  227 price  53.1% happened  47.6% gap  -5.5 pts z= -1.7  $1 YES -11.4%  $1 NO +10.5%
+     65-80c n=   45 price  71.4% happened  80.0% gap  +8.6 pts z= +1.3  $1 YES +12.4%  $1 NO -28.7%
+
+=== politics: 1244 resolved markets, 1103 with price history
+  24h before close
+       0-3c n=  469 price   0.9% happened   0.2% gap  -0.6 pts z= -1.5  $1 YES -87.1%  $1 NO  +0.6%
+       3-7c n=   83 price   4.6% happened   4.8% gap  +0.2 pts z= +0.1  $1 YES +10.8%  $1 NO  -0.2%
+      7-12c n=   37 price   9.4% happened  10.8% gap  +1.4 pts z= +0.3  $1 YES +18.2%  $1 NO  -1.5%
+     12-20c n=   37 price  15.7% happened  13.5% gap  -2.2 pts z= -0.4  $1 YES -15.9%  $1 NO  +2.5%
+     20-35c n=   40 price  27.9% happened  27.5% gap  -0.4 pts z= -0.1  $1 YES  -9.7%  $1 NO  -0.9%
+     35-50c n=   27 price  41.7% happened  40.7% gap  -1.0 pts z= -0.1  $1 YES  +0.1%  $1 NO  +2.8%
+     50-65c n=   23 price  58.3% happened  56.5% gap  -1.8 pts z= -0.2  $1 YES  -2.8%  $1 NO  +4.5%
+     65-80c n=   37 price  71.5% happened  83.8% gap +12.3 pts z= +1.7  $1 YES +16.4%  $1 NO -47.5%
+     80-88c n=   28 price  85.0% happened  85.7% gap  +0.8 pts z= +0.1  $1 YES  +0.6%  $1 NO -12.0%
+     88-93c n=   27 price  91.1% happened 100.0% gap  +8.9 pts z= +1.6  $1 YES  +9.7%  $1 NO -100.0%
+     93-97c n=   63 price  95.4% happened 100.0% gap  +4.6 pts z= +1.7  $1 YES  +4.8%  $1 NO -100.0%
+    97-100c n=  202 price  98.4% happened  99.5% gap  +1.1 pts z= +1.2  $1 YES  +1.1%  $1 NO -73.5%
+  7d before close
+       0-3c n=  383 price   1.2% happened   0.3% gap  -0.9 pts z= -1.7  $1 YES -85.6%  $1 NO  +0.9%
+       3-7c n=  129 price   4.4% happened   3.9% gap  -0.5 pts z= -0.3  $1 YES -22.6%  $1 NO  +0.5%
+      7-12c n=   47 price   9.4% happened   4.3% gap  -5.2 pts z= -1.2  $1 YES -61.8%  $1 NO  +5.5%
+     12-20c n=   48 price  15.4% happened  20.8% gap  +5.4 pts z= +1.0  $1 YES +30.9%  $1 NO  -6.7%
+     20-35c n=   61 price  26.3% happened  23.0% gap  -3.3 pts z= -0.6  $1 YES -11.8%  $1 NO  +4.5%
+     35-50c n=   34 price  41.8% happened  55.9% gap +14.1 pts z= +1.7  $1 YES +35.5%  $1 NO -23.6%
+     50-65c n=   30 price  57.3% happened  56.7% gap  -0.7 pts z= -0.1  $1 YES  +0.1%  $1 NO  +3.0%
+     65-80c n=   44 price  72.7% happened  72.7% gap  +0.1 pts z= +0.0  $1 YES  -0.5%  $1 NO  -3.6%
+     80-88c n=   24 price  84.2% happened  91.7% gap  +7.4 pts z= +1.0  $1 YES  +8.8%  $1 NO -45.8%
+     88-93c n=   24 price  90.6% happened  95.8% gap  +5.2 pts z= +0.9  $1 YES  +5.6%  $1 NO -64.1%
+     93-97c n=  136 price  95.6% happened 100.0% gap  +4.4 pts z= +2.5  $1 YES  +4.6%  $1 NO -100.0%
+    97-100c n=  112 price  98.0% happened  99.1% gap  +1.1 pts z= +0.8  $1 YES  +1.1%  $1 NO -69.0%
+
+=== crypto: 3367 resolved markets, 492 with price history
+  24h before close
+       0-3c n=   62 price   0.6% happened   1.6% gap  +1.0 pts z= +0.9  $1 YES -45.3%  $1 NO  -1.1%
+     35-50c n=   28 price  45.7% happened  42.9% gap  -2.8 pts z= -0.3  $1 YES -16.7%  $1 NO  -4.4%
+     50-65c n=  352 price  50.1% happened  46.9% gap  -3.2 pts z= -1.2  $1 YES -16.7%  $1 NO  -5.0%
+  7d before close
+
+=== geopolitics: 706 resolved markets, 501 with price history
+  24h before close
+       0-3c n=  240 price   0.8% happened   0.0% gap  -0.8 pts z= -1.4  $1 YES -100.0%  $1 NO  +0.8%
+       3-7c n=   61 price   4.6% happened   3.3% gap  -1.3 pts z= -0.5  $1 YES -37.7%  $1 NO  +1.3%
+      7-12c n=   31 price   9.1% happened   0.0% gap  -9.1 pts z= -1.8  $1 YES -100.0%  $1 NO +10.0%
+     12-20c n=   23 price  15.5% happened  17.4% gap  +1.9 pts z= +0.3  $1 YES +12.2%  $1 NO  -2.3%
+     20-35c n=   22 price  28.9% happened  18.2% gap -10.7 pts z= -1.1  $1 YES -36.3%  $1 NO +15.3%
+  7d before close
+       0-3c n=  152 price   1.2% happened   1.3% gap  +0.2 pts z= +0.2  $1 YES -21.4%  $1 NO  -0.2%
+       3-7c n=   68 price   4.8% happened   1.5% gap  -3.3 pts z= -1.3  $1 YES -74.4%  $1 NO  +3.5%
+      7-12c n=   43 price   9.5% happened  11.6% gap  +2.1 pts z= +0.5  $1 YES  +8.7%  $1 NO  -2.5%
+     12-20c n=   45 price  15.5% happened  17.8% gap  +2.3 pts z= +0.4  $1 YES +18.6%  $1 NO  -2.7%
+     20-35c n=   41 price  26.5% happened  24.4% gap  -2.1 pts z= -0.3  $1 YES  -5.2%  $1 NO  +3.3%
+     35-50c n=   29 price  41.8% happened  51.7% gap  +9.9 pts z= +1.1  $1 YES +25.3%  $1 NO -16.5%
+
+=== pop-culture: 792 resolved markets, 612 with price history
+  24h before close
+       0-3c n=  240 price   0.6% happened   1.2% gap  +0.7 pts z= +1.4  $1 YES -29.5%  $1 NO  -0.7%
+       3-7c n=   50 price   4.5% happened   6.0% gap  +1.5 pts z= +0.5  $1 YES +19.3%  $1 NO  -1.7%
+      7-12c n=   23 price   9.1% happened   8.7% gap  -0.4 pts z= -0.1  $1 YES  +6.9%  $1 NO  +0.4%
+     12-20c n=   24 price  15.4% happened  37.5% gap +22.1 pts z= +3.0  $1 YES +143.0%  $1 NO -26.2%
+     20-35c n=   33 price  25.8% happened  27.3% gap  +1.5 pts z= +0.2  $1 YES  +1.2%  $1 NO  -2.8%
+     35-50c n=   33 price  43.7% happened  39.4% gap  -4.3 pts z= -0.5  $1 YES -11.0%  $1 NO  +6.9%
+     50-65c n=   23 price  56.8% happened  69.6% gap +12.7 pts z= +1.2  $1 YES +23.2%  $1 NO -28.4%
+     65-80c n=   30 price  73.0% happened  73.3% gap  +0.4 pts z= +0.0  $1 YES  +1.5%  $1 NO  +7.2%
+     93-97c n=   32 price  95.2% happened  93.8% gap  -1.4 pts z= -0.4  $1 YES  -1.6%  $1 NO  +2.7%
+    97-100c n=   55 price  98.8% happened 100.0% gap  +1.2 pts z= +0.8  $1 YES  +1.2%  $1 NO -100.0%
+  7d before close
+       0-3c n=  116 price   0.9% happened   0.0% gap  -0.9 pts z= -1.0  $1 YES -100.0%  $1 NO  +0.9%
+       3-7c n=   28 price   4.6% happened   3.6% gap  -1.1 pts z= -0.3  $1 YES +12.3%  $1 NO  +1.1%
+     12-20c n=   21 price  15.0% happened   9.5% gap  -5.4 pts z= -0.7  $1 YES -23.4%  $1 NO  +6.6%
+     20-35c n=   25 price  26.1% happened  28.0% gap  +1.9 pts z= +0.2  $1 YES  +6.4%  $1 NO  -2.8%
+     35-50c n=   27 price  43.8% happened  37.0% gap  -6.8 pts z= -0.7  $1 YES -14.0%  $1 NO +13.0%
+
+=== business: 160 resolved markets, 133 with price history
+  24h before close
+       0-3c n=   61 price   0.7% happened   0.0% gap  -0.7 pts z= -0.7  $1 YES -100.0%  $1 NO  +0.7%
+  7d before close
+       0-3c n=   44 price   0.6% happened   0.0% gap  -0.6 pts z= -0.5  $1 YES -100.0%  $1 NO  +0.5%
+
+=== science: 127 resolved markets, 110 with price history
+  24h before close
+       0-3c n=   48 price   0.7% happened   4.2% gap  +3.4 pts z= +2.8  $1 YES +166.4%  $1 NO  -3.5%
+  7d before close
+       0-3c n=   25 price   1.2% happened   8.0% gap  +6.8 pts z= +3.1  $1 YES +294.9%  $1 NO  -6.9%  <==
+
+=== tech: 613 resolved markets, 529 with price history
+  24h before close
+       0-3c n=  209 price   0.8% happened   1.4% gap  +0.6 pts z= +1.0  $1 YES +858.3%  $1 NO  -0.7%
+       3-7c n=   36 price   4.3% happened   0.0% gap  -4.3 pts z= -1.3  $1 YES -100.0%  $1 NO  +4.3%
+     20-35c n=   26 price  25.9% happened  46.2% gap +20.3 pts z= +2.4  $1 YES +71.9%  $1 NO -28.4%
+     93-97c n=   42 price  95.0% happened  97.6% gap  +2.7 pts z= +0.8  $1 YES  +2.6%  $1 NO -60.4%
+    97-100c n=   64 price  98.5% happened 100.0% gap  +1.5 pts z= +1.0  $1 YES  +1.5%  $1 NO -100.0%
+  7d before close
+       0-3c n=  146 price   0.8% happened   1.4% gap  +0.5 pts z= +0.7  $1 YES +140.7%  $1 NO  -0.6%
+       3-7c n=   39 price   4.3% happened   0.0% gap  -4.3 pts z= -1.3  $1 YES -100.0%  $1 NO  +4.4%
+      7-12c n=   23 price   9.4% happened  13.0% gap  +3.7 pts z= +0.6  $1 YES +40.1%  $1 NO  -4.4%
+     12-20c n=   31 price  15.7% happened   9.7% gap  -6.1 pts z= -0.9  $1 YES -45.3%  $1 NO  +6.4%
+     20-35c n=   39 price  27.0% happened  30.8% gap  +3.8 pts z= +0.5  $1 YES +17.3%  $1 NO  -5.5%
+     35-50c n=   34 price  44.1% happened  61.8% gap +17.6 pts z= +2.1  $1 YES +37.4%  $1 NO -33.0%
+     50-65c n=   22 price  57.0% happened  72.7% gap +15.8 pts z= +1.5  $1 YES +25.7%  $1 NO -38.0%
+     65-80c n=   28 price  72.4% happened  71.4% gap  -1.0 pts z= -0.1  $1 YES  -2.3%  $1 NO  +1.7%
+     88-93c n=   31 price  90.4% happened  93.5% gap  +3.1 pts z= +0.6  $1 YES  +2.9%  $1 NO -43.6%
+     93-97c n=   23 price  94.9% happened 100.0% gap  +5.1 pts z= +1.1  $1 YES  +5.1%  $1 NO -100.0%
+
+=== economy: 484 resolved markets, 446 with price history
+  24h before close
+       0-3c n=  175 price   0.6% happened   0.0% gap  -0.6 pts z= -1.0  $1 YES -100.0%  $1 NO  +0.6%
+       3-7c n=   35 price   4.8% happened   8.6% gap  +3.8 pts z= +1.1  $1 YES +97.0%  $1 NO  -4.0%
+      7-12c n=   20 price   9.1% happened  15.0% gap  +5.9 pts z= +0.9  $1 YES +61.3%  $1 NO  -6.6%
+     12-20c n=   37 price  15.4% happened  18.9% gap  +3.5 pts z= +0.6  $1 YES +12.1%  $1 NO  -4.6%
+     20-35c n=   45 price  27.4% happened  35.6% gap  +8.1 pts z= +1.2  $1 YES +27.9%  $1 NO -11.5%
+     35-50c n=   20 price  42.5% happened  65.0% gap +22.5 pts z= +2.0  $1 YES +51.9%  $1 NO -39.9%
+     50-65c n=   20 price  56.3% happened  60.0% gap  +3.7 pts z= +0.3  $1 YES  +5.4%  $1 NO -10.9%
+     65-80c n=   21 price  71.8% happened  66.7% gap  -5.2 pts z= -0.5  $1 YES  -7.8%  $1 NO +17.0%
+    97-100c n=   28 price  98.8% happened 100.0% gap  +1.2 pts z= +0.6  $1 YES  +1.3%  $1 NO -100.0%
+  7d before close
+       0-3c n=  142 price   0.8% happened   0.7% gap  -0.1 pts z= -0.1  $1 YES -50.2%  $1 NO  +0.1%
+       3-7c n=   35 price   5.1% happened   2.9% gap  -2.2 pts z= -0.6  $1 YES -50.3%  $1 NO  +2.3%
+      7-12c n=   24 price   9.7% happened  20.8% gap +11.1 pts z= +1.8  $1 YES +118.2%  $1 NO -12.4%
+     12-20c n=   45 price  16.3% happened  24.4% gap  +8.1 pts z= +1.5  $1 YES +46.0%  $1 NO  -9.9%
+     20-35c n=   56 price  27.4% happened  25.0% gap  -2.4 pts z= -0.4  $1 YES  -9.9%  $1 NO  +3.0%
+     35-50c n=   42 price  42.3% happened  40.5% gap  -1.8 pts z= -0.2  $1 YES  -3.2%  $1 NO  +4.0%
+     65-80c n=   22 price  70.8% happened  77.3% gap  +6.5 pts z= +0.7  $1 YES +10.0%  $1 NO -13.3%
