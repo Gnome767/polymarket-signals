@@ -2,13 +2,18 @@
 
 Takes resolved markets (last ~9 months, volume >= $5k) in each category, looks up the YES price 24 hours and 7 days
 before the market closed (CLOB price history), and compares it with how often YES actually happened.
+Timing is anchored to the market's SCHEDULED end date, never to when it actually closed: markets that resolve YES
+often close early, right after the event, so measuring "24h before close" would pick the moment just before the
+surprise and make YES look underpriced. Only one market per event is used (ladders of related markets in one event
+are not independent).
+
 If a price bucket wins clearly less often than its price says (for example 5c that happens 2% of the time), buying
 the other side there has had positive expected value. Fees and the bid/ask spread are counted roughly (the history is
 mid/last prices, so real returns are a bit worse than shown).
 
 Writes calib.json and prints a table per category and horizon. Run in the cloud (workflow calib.yml).
 """
-import concurrent.futures, datetime as dt, json, math, os, sys, urllib.parse
+import concurrent.futures, datetime as dt, hashlib, json, math, os, sys, urllib.parse
 
 import bot
 
@@ -43,17 +48,24 @@ def resolved_markets(tag):
                     continue
                 if len(prices) != 2 or len(tokens) != 2 or max(prices) < 0.99 or float(m.get("volumeNum") or 0) < MIN_VOLUME:
                     continue
-                close = m.get("closedTime") or m.get("endDate")
+                close = m.get("endDate")            # scheduled end, known in advance
+                closed = m.get("closedTime") or close  # actual resolution time
                 if not close:
                     continue
                 seen.add(m["conditionId"])
                 rate = (m.get("feeSchedule") or {}).get("rate", 0) if m.get("feesEnabled") else 0
                 out.append({"q": m.get("question"), "token": tokens[0], "yes_won": prices[0] > 0.99, "close": close,
+                            "closed": closed, "event": ev.get("id"),
                             "outcome0": outs[0] if outs else "Yes", "fee": rate, "volume": float(m.get("volumeNum") or 0)})
         cursor = page.get("next_cursor")
         if not cursor or len(out) >= PER_CATEGORY:
             break
-    return out[:PER_CATEGORY]
+    one = {}
+    for m in out:  # one market per event, picked by a hash so the choice does not depend on price or outcome
+        k = m["event"]
+        if k not in one or hashlib.md5(m["token"].encode()).hexdigest() < hashlib.md5(one[k]["token"].encode()).hexdigest():
+            one[k] = m
+    return list(one.values())[:PER_CATEGORY]
 
 
 def parse_time(s):
@@ -66,7 +78,7 @@ def parse_time(s):
 def prices_before(m):
     """YES price at each horizon before close, from the CLOB price history (hourly)."""
     try:
-        close = parse_time(m["close"])
+        close, closed = parse_time(m["close"]), parse_time(m["closed"])
     except ValueError:
         return m, None
     t1 = int(close.timestamp())
@@ -78,6 +90,8 @@ def prices_before(m):
     out = {}
     for name, h in HORIZONS.items():
         target = t1 - h * 3600
+        if target >= closed.timestamp() - 3600:  # market had already resolved (or was about to): no fair snapshot
+            continue
         pts = [p for p in hist if p["t"] <= target]
         if pts and target - pts[-1]["t"] <= 6 * 3600:
             out[name] = float(pts[-1]["p"])
