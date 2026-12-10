@@ -8,7 +8,7 @@ import os, subprocess, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FILES = ["picks.csv", "snapshots.csv", "latest.json", "others.json", "wallets.json", "resolutions.json", "score.json",
-         "digest.png", "run.log", "digest.log", "strat_bets.csv", "strategies.json", "me.json"]
+         "digest.png", "run.log", "digest.log", "strat_bets.csv", "strategies.json", "me.json.enc"]
 NO_WINDOW = 0x08000000 if os.name == "nt" else 0
 
 
@@ -30,6 +30,11 @@ def pull():
                 fh.write(blob.stdout)
             os.replace(tmp, os.path.join(HERE, f))
             n += 1
+    try:
+        import crypt
+        crypt.dec("me.json")  # your wallet view, decrypted with me_key.txt
+    except Exception as e:
+        print("Could not decrypt the wallet view:", type(e).__name__)
     when = git("log", "-1", "--format=%cd", "--date=local", "FETCH_HEAD").stdout.decode().strip()
     print(f"Synced {n} files from the cloud run of {when}")
     return True

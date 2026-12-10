@@ -66,10 +66,19 @@ jobs:
         if: always()
         env:
           MY_WALLET: ${{ secrets.MY_WALLET }}
+          ME_KEY: ${{ secrets.ME_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          if [ -n "$MY_WALLET" ]; then python mywallet.py --save; else echo "MY_WALLET secret not set"; fi
+          # private data is encrypted before it reaches the public state branch, and nothing about it is printed
+          if [ -n "$MY_WALLET" ] && [ -n "$ME_KEY" ]; then
+            python crypt.py dec my_seen.json
+            python mywallet.py --save > /dev/null 2>&1 && echo "wallet view saved" || echo "wallet step failed"
+            python crypt.py enc me.json my_seen.json
+          else
+            echo "MY_WALLET or ME_KEY secret not set"
+          fi
+          rm -f me.json my_seen.json
 
       - name: Save state
         if: always()
@@ -77,7 +86,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p /tmp/state
-          for f in picks.csv snapshots.csv latest.json others.json wallets.json resolutions.json score.json digest.png run.log digest.log strat_bets.csv strategies.json me.json my_seen.json; do
+          for f in picks.csv snapshots.csv latest.json others.json wallets.json resolutions.json score.json digest.png run.log digest.log strat_bets.csv strategies.json me.json.enc my_seen.json.enc; do
             [ -f "$f" ] && cp "$f" /tmp/state/
           done
           cd /tmp/state

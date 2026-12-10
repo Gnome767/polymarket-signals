@@ -22,6 +22,10 @@ dist/
 *.spec
 __pycache__/
 my_wallet.txt
+me_key.txt
+me.json
+me.json.enc
+my_seen.json.enc
 my_seen.json
 mywallet.log
 mywallet.log.old
