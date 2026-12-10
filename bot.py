@@ -16,6 +16,7 @@ import history  # noqa: E402
 import longshots  # noqa: E402
 import critic  # noqa: E402
 import bankroll  # noqa: E402
+import oddsapi  # noqa: E402
 
 CFG = {
     "days_ahead": 6,
@@ -71,6 +72,8 @@ def implied(ml):
 
 
 def fixtures():
+    if oddsapi.enabled():  # The Odds API (Pinnacle); ESPN only until a key is set
+        return oddsapi.fixtures(list(LEAGUES))
     now = dt.datetime.now(dt.timezone.utc)
     out = []
     for league in LEAGUES:
@@ -88,6 +91,8 @@ def fixtures():
 
 
 def us_fixtures():
+    if oddsapi.enabled():
+        return oddsapi.fixtures(list(US_SPORTS))
     now = dt.datetime.now(dt.timezone.utc)
     out = []
     for path in US_SPORTS:
@@ -109,6 +114,9 @@ def us_fixtures():
 
 def us_book(fx):
     """Moneyline win probabilities (home, away) with the margin removed."""
+    if "odds" in fx:
+        got = oddsapi.us_book(fx)
+        return got[0] if got else None
     s = get(f"https://site.api.espn.com/apis/site/v2/sports/{fx['league']}/summary?event={fx['id']}")
     try:
         o = s["pickcenter"][0]
@@ -149,6 +157,9 @@ def us_game(fx, events):
 
 
 def book_probs(fx):
+    if "odds" in fx:
+        got = oddsapi.book_probs(fx)
+        return (got[0], got[1]) if got else None
     s = get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{fx['league']}/summary?event={fx['id']}")
     try:
         o = s["pickcenter"][0]

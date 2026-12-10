@@ -23,7 +23,7 @@ PM_MOVE = 0.03           # Polymarket moved this much away from our side while t
 STEADY_BOOK = 0.01
 MIN_LIQUIDITY = 2000     # dollars resting in the book
 LAB_MIN_SETTLED = 30
-STAR_STATUSES = ("Out", "Doubtful", "Questionable", "Day-To-Day")
+ODDS_STALE_H = 6         # bookmaker odds older than this may miss team news
 
 
 def _f(x):
@@ -60,23 +60,6 @@ def lab_record(tier):
         return 0, None
     s = next((s for s in lab.get("strategies", []) if s["name"] == "live_rules"), None)
     return (s["settled"], s["clv"]) if s else (0, None)
-
-
-def injuries(game, get):
-    """Players listed Out/Doubtful/Questionable for a US game, from the ESPN summary. Empty for soccer."""
-    if not game.get("twoway") or not game.get("id"):
-        return []
-    try:
-        s = get(f"https://site.api.espn.com/apis/site/v2/sports/{game['league']}/summary?event={game['id']}")
-    except Exception:
-        return []
-    out = []
-    for t in s.get("injuries", []):
-        team = t.get("team", {}).get("displayName", "")
-        for i in t.get("injuries", []):
-            if i.get("status") in STAR_STATUSES:
-                out.append((team, i["athlete"]["displayName"], i["status"], i.get("date", "")[:16]))
-    return out
 
 
 def review(r, get=None, now=None):
@@ -120,12 +103,13 @@ def review(r, get=None, now=None):
         add("caution", f"Vetted wallets hold more on the other side (${money_against:,.0f} vs ${money_for:,.0f}).")
     elif r["against"]:
         add("note", f"{len(r['against'])} vetted wallets disagree (${money_against:,.0f}).")
-    # 6. team news (US sports, from ESPN)
-    if get:
-        inj = injuries(g, get)
-        if inj:
-            listed = "; ".join(f"{p} ({t.split()[-1]}, {s})" for t, p, s, _ in inj[:6])
-            add("note", f"Injury report: {listed}. Check the line was set after these.")
+    # 6. how old is the bookmaker price
+    if g.get("odds_utc"):
+        age = (now - dt.datetime.fromisoformat(g["odds_utc"])).total_seconds() / 3600
+        if age > ODDS_STALE_H:
+            add("caution", f"The bookmaker odds are {age:.0f} hours old: team news since then is not in them.")
+        elif age > 2:
+            add("note", f"Bookmaker odds are {age:.0f} hours old.")
     # 7. does the rule have a record yet
     settled, clv = lab_record(None)
     if settled >= LAB_MIN_SETTLED and clv is not None and clv < 0:

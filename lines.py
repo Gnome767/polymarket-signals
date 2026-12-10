@@ -1,4 +1,4 @@
-"""Spreads and totals: Polymarket ladder vs the bookmaker line (DraftKings via ESPN), for NBA and NHL.
+"""Spreads and totals: Polymarket ladder vs the bookmaker line (Pinnacle via The Odds API), for NBA and NHL.
 
 For each game, find the Polymarket market at exactly the bookmaker's spread and total line, remove the bookmaker
 margin from its two prices, and compare with what it costs to buy each side on Polymarket now (best ask + fee).
@@ -10,19 +10,10 @@ Usage: python lines.py [YYYYMMDD]
 import datetime as dt, json, re, sys, urllib.parse
 
 import bot
+import oddsapi
 
 LEAGUES = {"basketball/nba": "nba", "hockey/nhl": "nhl"}
 FEE = 0.05
-
-
-def american(o):
-    o = float(o)
-    return 100 / (o + 100) if o > 0 else -o / (-o + 100)
-
-
-def fair_pair(a, b):
-    pa, pb = american(a), american(b)
-    return pa / (pa + pb), pb / (pa + pb)
 
 
 def cost(ask):
@@ -57,50 +48,76 @@ def sides(m):
     return outs, [ask, 1 - bid], ask - bid, float(m.get("liquidityNum") or 0)
 
 
+def book_lines(event):
+    """Pinnacle (else first book) spreads and totals: {('total', point): {'Over': p, 'Under': p},
+    ('spread', fav_full_name, point): {fav: p, dog: p}} with the margin removed."""
+    books = sorted(event.get("bookmakers", []), key=lambda b: b["key"] != oddsapi.SHARP)
+    out = {}
+    for b in books:
+        for m in b.get("markets", []):
+            if m["key"] == "totals":
+                by = {}
+                for o in m["outcomes"]:
+                    by.setdefault(o["point"], {})[o["name"]] = o["price"]
+                for pt, d in by.items():
+                    if {"Over", "Under"} <= d.keys():
+                        po, pu = oddsapi._devig([d["Over"], d["Under"]])
+                        out.setdefault(("total", float(pt)), {"Over": po, "Under": pu, "book": b["key"]})
+            elif m["key"] == "spreads" and len(m["outcomes"]) == 2:
+                fav = min(m["outcomes"], key=lambda o: o["point"])
+                dog = max(m["outcomes"], key=lambda o: o["point"])
+                pf, pd = oddsapi._devig([fav["price"], dog["price"]])
+                out.setdefault(("spread", fav["name"], abs(float(fav["point"]))),
+                               {fav["name"]: pf, dog["name"]: pd, "book": b["key"]})
+    return out
+
+
 def scan(day):
+    """Spreads/totals from The Odds API (2 credits per league) against the Polymarket ladder."""
     rows, props = [], []
     for path, tag in LEAGUES.items():
         events = pm_events(tag, day)
-        sb = bot.get(f"https://site.api.espn.com/apis/site/v2/sports/{path}/scoreboard?dates={day}")
-        for ev in sb["events"]:
-            comp = ev["competitions"][0]
-            teams = {c["homeAway"]: c["team"]["shortDisplayName"] for c in comp["competitors"]}
-            pe = next((e for e in events if teams["home"] in e["title"] and teams["away"] in e["title"]
-                       and " vs. " in e["title"]), None)
+        data, left = oddsapi._get(f"/sports/{oddsapi.SPORTS[path]}/odds", regions=oddsapi.REGION,
+                                  markets="spreads,totals", oddsFormat="decimal")
+        print(f"{tag}: {len(data)} games with odds, {left} credits left")
+        for ev in data:
+            home, away = ev["home_team"], ev["away_team"]
+            pe = next((e for e in events if " vs. " in e["title"]
+                       and all(bot.tokens(n) & bot.tokens(e["title"]) for n in (home, away))), None)
             if not pe:
                 continue
-            s = bot.get(f"https://site.api.espn.com/apis/site/v2/sports/{path}/summary?event={ev['id']}")
-            pc = (s.get("pickcenter") or [None])[0]
-            if not pc:
-                continue
-            game = f"{teams['away']} @ {teams['home']}"
+            game = f"{away} @ {home}"
             ms = pe.get("markets", [])
-            # total
-            if pc.get("overUnder") and pc.get("overOdds") and pc.get("underOdds"):
-                fo, fu = fair_pair(pc["overOdds"], pc["underOdds"])
-                line = float(pc["overUnder"])
-                m = next((m for m in ms if re.search(rf"O/U {line:g}$", m["question"]) and ":" in m["question"]
-                          and m["question"].split(":")[0].strip() == pe["title"].strip()), None)
-                sd = m and sides(m)
-                if sd:
-                    outs, asks, spr, liq = sd
-                    for name, a in zip(outs, asks):
-                        f = fo if name.lower().startswith("over") else fu
-                        rows.append((game, f"{name} {line:g}", a, f, f - cost(a), spr, liq))
-            # spread
-            ao, ho = pc.get("awayTeamOdds", {}), pc.get("homeTeamOdds", {})
-            if pc.get("spread") is not None and ao.get("spreadOdds") and ho.get("spreadOdds"):
-                fav, dog = ("away", "home") if ao.get("favorite") else ("home", "away")
-                ff, fd = fair_pair(*( (ao["spreadOdds"], ho["spreadOdds"]) if fav == "away" else (ho["spreadOdds"], ao["spreadOdds"]) ))
-                line = abs(float(pc["spread"]))
-                m = next((m for m in ms if m["question"].startswith(f"Spread: {teams[fav]} (-{line:g})")), None)
-                sd = m and sides(m)
-                if sd:
-                    outs, asks, spr, liq = sd
-                    for name, a in zip(outs, asks):
-                        f = ff if name == teams[fav] else fd
-                        label = f"{name} {'-' if name == teams[fav] else '+'}{line:g}"
-                        rows.append((game, label, a, f, f - cost(a), spr, liq))
+            for k, fair_p in book_lines(ev).items():
+                if k[0] == "total":
+                    line = k[1]
+                    m = next((m for m in ms if re.search(rf"O/U {line:g}$", m["question"]) and ":" in m["question"]
+                              and m["question"].split(":")[0].strip() == pe["title"].strip()), None)
+                    sd = m and sides(m)
+                    if sd:
+                        outs, asks, spr, liq = sd
+                        for name, a in zip(outs, asks):
+                            f = fair_p["Over"] if name.lower().startswith("over") else fair_p["Under"]
+                            rows.append((game, f"{name} {line:g}", a, f, f - cost(a), spr, liq))
+                else:
+                    _, fav, line = k
+                    for m in ms:
+                        q = m["question"]
+                        if not q.startswith("Spread: ") or not q.endswith(f"(-{line:g})"):
+                            continue
+                        short = q[len("Spread: "):q.rindex(" (")]
+                        if short not in fav:
+                            continue
+                        sd = sides(m)
+                        if not sd:
+                            break
+                        outs, asks, spr, liq = sd
+                        dog = next(n for n in fair_p if n not in (fav, "book"))
+                        for name, a in zip(outs, asks):
+                            f = fair_p[fav] if name in fav else fair_p[dog]
+                            label = f"{name} {'-' if name in fav else '+'}{line:g}"
+                            rows.append((game, label, a, f, f - cost(a), spr, liq))
+                        break
             for m in ms:
                 if re.search(r": (Points|Rebounds|Assists|3-Pointers Made|Shots|Saves|Goals) O/U", m["question"]):
                     sd = sides(m)
