@@ -93,7 +93,7 @@ def grade(trades, snaps):
             flags.append("New bet within 30 minutes of selling at a loss.")
         if len(stakes) >= 4 and stake > 3 * statistics.median(stakes):
             flags.append(f"Big stake: ${stake:.2f} is over 3x your usual ${statistics.median(stakes):.2f}.")
-        good = ref is not None and ref["edge"] >= 0 and not flags
+        good = ref is not None and ref["edge"] > -0.01 and not flags  # within 1 pt of fair counts as fair
         bad = any(f.startswith(("Lottery", "Adding", "New bet")) for f in flags) or (ref is not None and ref["edge"] <= -0.03)
         t["check"] = {"stake": stake, "cost": cost, "ref": ref, "flags": flags,
                       "verdict": "good" if good else "bad" if bad else "caution" if flags else "unknown"}
