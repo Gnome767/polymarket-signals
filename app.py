@@ -167,6 +167,26 @@ def history(match):
     return out
 
 
+_me = {"t": 0, "data": None}
+
+
+def me(force=False):
+    """Live view of the user's own wallet, straight from Polymarket (cached for 60 seconds)."""
+    if force or time.time() - _me["t"] > 60 or _me["data"] is None:
+        try:
+            out = subprocess.run([python_exe(), "mywallet.py", "--json"], cwd=BASE, capture_output=True, text=True,
+                                 encoding="utf-8", timeout=120, creationflags=NO_WINDOW).stdout
+            data = json.loads(out.strip().splitlines()[-1])
+        except Exception as e:
+            data = {"error": f"Could not read the wallet: {type(e).__name__}"}
+        if "error" not in data or _me["data"] is None:
+            _me["data"] = data
+        else:
+            _me["data"] = {**_me["data"], "stale": data["error"]}
+        _me["t"] = time.time()
+    return _me["data"]
+
+
 def run_action(name):
     if job["busy"] or name not in ACTIONS:
         return False
@@ -216,6 +236,8 @@ class Handler(BaseHTTPRequestHandler):
             self.send(history(q.get("match", [""])[0]))
         elif u.path == "/api/settings":
             self.send({"settings": settings(), "sync": next_run("PolymarketSync")})
+        elif u.path == "/api/me":
+            self.send(me(force="force" in q))
         elif u.path == "/api/job":
             self.send(job)
         elif u.path == "/api/ping":

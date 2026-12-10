@@ -136,6 +136,24 @@ pre.log{background:#07080a;border:1px solid var(--line);border-radius:16px;paddi
     <div class="console" id="console"><pre id="out"></pre></div>
   </section>
 
+  <!-- MY WALLET -->
+  <section class="page" id="p-me">
+    <div class="row" style="justify-content:space-between;align-items:flex-start">
+      <div><div class="hero-l">My Polymarket · all-time profit</div><div class="hero-v num" id="mepnl">–</div><div class="delta" id="mesub"></div></div>
+      <button class="btn" id="meref">Refresh now</button>
+    </div>
+    <div class="chartbox" id="mechart"></div>
+    <div class="stats" id="mestats"></div>
+    <div id="mewarn"></div>
+    <h2>Open positions</h2>
+    <div class="grid" id="meopen"></div>
+    <h2>Every trade, checked</h2>
+    <div class="sub" style="margin-top:-6px;margin-bottom:14px">Each buy is compared with the bookmaker's chance the bot saw just before it, and flagged for the habits that cost money: lottery tickets, adding to losers, betting right after a loss, bad prices, going against the wallets, oversized stakes. New buys also get a Telegram check within about 5 minutes.</div>
+    <div class="card list" id="metrades" style="padding:6px 10px"></div>
+    <h2>Closed positions</h2>
+    <div class="card list" id="meclosed" style="padding:6px 10px"></div>
+  </section>
+
   <!-- SIGNALS -->
   <section class="page" id="p-signals">
     <h1>Today's signals</h1>
@@ -231,8 +249,9 @@ const ICON = {
   others:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
   rules:'<circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/>',
   log:'<path d="M5 6l5 6-5 6M12 18h7"/>',
+  me:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
   lab:'<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7.5 15h9"/>'};
-const PAGES = [['home','Home'],['signals','Signals'],['bets','Paper bets'],['lab','Strategy lab'],['history','Price history'],['wallets','Wallets'],['others','Crypto & politics'],['rules','Rules'],['log','Run log']];
+const PAGES = [['home','Home'],['me','My wallet'],['signals','Signals'],['bets','Paper bets'],['lab','Strategy lab'],['history','Price history'],['wallets','Wallets'],['others','Crypto & politics'],['rules','Rules'],['log','Run log']];
 let S = null, sigFilter = 'all', page = 'home';
 
 // ---------- helpers
@@ -301,7 +320,7 @@ window.addEventListener('resize', () => render());
 // ---------- render
 function render() {
   if (!S) return;
-  ({home:rHome, signals:rSignals, bets:rBets, lab:rLab, history:rHistory, wallets:rWallets, others:rOthers, rules:()=>{}, log:rLog}[page])();
+  ({home:rHome, me:rMe, signals:rSignals, bets:rBets, lab:rLab, history:rHistory, wallets:rWallets, others:rOthers, rules:()=>{}, log:rLog}[page])();
 }
 
 function rHome() {
@@ -451,6 +470,53 @@ function rLab() {
       <div class="barlbl" style="margin-top:0"><span>${s.bets} bets · ${s.open} open · ${s.settled} settled</span><span>${s.settled?`${s.won} won (price implied ${s.implied.toFixed(1)})`:''}</span></div>
       <div class="barlbl" style="margin-top:0"><span>avg edge at entry ${s.avg_edge==null?'–':(s.avg_edge*100).toFixed(1)+' pts'}</span><span>${s.t==null?'':'t = '+s.t.toFixed(2)}</span></div>
     </div>`; }).join('');
+}
+
+let ME = null, meBusy = false;
+async function loadMe(force) {
+  if (meBusy) return; meBusy = true;
+  try { ME = await (await fetch('/api/me' + (force ? '?force=1' : ''))).json(); } catch (e) {}
+  meBusy = false; if (page === 'me') rMe(true);
+}
+$('#meref').onclick = () => { $('#meref').innerHTML = '<span class="spin"></span>Refreshing'; loadMe(true); };
+function rMe(fromLoad) {
+  if (!fromLoad && (!ME || Date.now() - (ME._at || 0) > 60000)) loadMe();
+  $('#meref').textContent = 'Refresh now';
+  if (!ME) { $('#mepnl').textContent = 'Loading…'; return; }
+  ME._at = ME._at || Date.now();
+  if (ME.error) { $('#mepnl').textContent = '–'; $('#mesub').innerHTML = `<span class="mu">${esc(ME.error)}</span>`; return; }
+  const st = ME.stats, pnl = st.pnl || 0;
+  $('#mepnl').innerHTML = `<span class="${pnl>=0?'g':'r'}">${pnl>=0?'+':'-'}$${Math.abs(pnl).toFixed(2)}</span>`;
+  $('#mesub').innerHTML = `<span class="mu" style="font-weight:500">${esc(ME.address.slice(0,6)+'…'+ME.address.slice(-4))} · live from Polymarket · updated ${when(ME.updated_utc)}${ME.stale ? ' · <span class="r">'+esc(ME.stale)+'</span>' : ''}</span>`;
+  chart($('#mechart'), [{name:'Profit', color: pnl>=0?'#1fc47d':'#ff4f5e', area:true, pts: ME.curve.map(p=>({t:p.t, v:p.v}))}],
+        {h:200, ref:0, fmt:v=>(v>=0?'+$':'-$')+Math.abs(v).toFixed(2), xl:when, empty:'Profit history appears after a few hours of trading.'});
+  const buys = ME.trades.filter(t => t.side==='BUY' && t.check), bad = buys.filter(t=>t.check.verdict==='bad').length, good = buys.filter(t=>t.check.verdict==='good').length;
+  $('#mestats').innerHTML = [
+    ['Fees paid', '$'+Math.abs(st.fees||0).toFixed(2), 'taker fees on every buy'],
+    ['Trades', st.trades ?? ME.trades.length, `${buys.length} buys checked`],
+    ['Checks', `${good} ✓ · ${bad} ✕`, 'good price vs warning'],
+    ['Biggest win', '$'+(st.biggest_win||0).toFixed(2), '']
+  ].map(([l,v,s]) => `<div class="card stat"><div class="l">${l}</div><div class="v num">${v}</div><div class="s">${s}</div></div>`).join('');
+  const counts = {}; buys.forEach(t => t.check.flags.forEach(f => { const k = f.split(':')[0]; counts[k] = (counts[k]||0) + 1; }));
+  const top = Object.entries(counts).sort((a,b)=>b[1]-a[1]);
+  $('#mewarn').innerHTML = top.length ? `<div class="card" style="margin-top:14px"><b>Your habits so far</b><div class="chips" style="margin-top:10px">${top.map(([k,n]) => `<span class="pill ${/Lottery|Adding|New bet/.test(k)?'r':'a'}">${esc(k)} × ${n}</span>`).join('')}</div></div>` : '';
+  $('#meopen').innerHTML = ME.open.length ? ME.open.map(p => `<div class="mk" style="cursor:default">
+      <div class="hd">${av(p.title)}<div class="grow"><div class="ttl">${esc(p.title)}</div><div class="when">${esc(p.outcome||'')}${p.status==='REDEEMABLE'?' · settled':''}</div></div></div>
+      <div class="prices"><div class="pbox"><div class="l">Bought at</div><div class="v num">${(p.avg*100).toFixed(1)}¢</div></div>
+        <div class="pbox"><div class="l">Now</div><div class="v num">${(p.price*100).toFixed(1)}¢</div></div>
+        <div class="pbox"><div class="l">P/L</div><div class="v num ${p.pnl>=0?'g':'r'}">${p.pnl>=0?'+':'-'}$${Math.abs(p.pnl).toFixed(2)}</div></div></div>
+      <div class="barlbl" style="margin-top:0"><span>${p.size.toFixed(2)} shares · cost $${p.cost.toFixed(2)}</span><span>value $${p.value.toFixed(2)}</span></div></div>`).join('')
+    : '<div class="empty card">No open positions.</div>';
+  const vp = {good:['g','Good price'], caution:['a','Caution'], bad:['r','Warning'], unknown:['m','No reference']};
+  $('#metrades').innerHTML = ME.trades.length ? ME.trades.map(t => { const c = t.check;
+    const pill = t.side==='SELL' ? '<span class="pill m">Sold</span>' : `<span class="pill ${vp[c.verdict][0]}">${vp[c.verdict][1]}</span>`;
+    return `<div class="it" style="cursor:default;align-items:flex-start">${av(t.title,36)}<div class="grow">
+      <div class="t">${t.side==='BUY'?'Bought':'Sold'} ${esc(t.outcome)} · ${esc(t.title)}</div>
+      <div class="d">${when(t.when)} · ${(t.size*t.price).toFixed(2)} USDC at ${(t.price*100).toFixed(1)}¢${c && c.ref ? ` · bookmaker ${(c.ref.fair*100).toFixed(1)}% → edge <b class="${c.ref.edge>=0?'g':'r'}">${c.ref.edge>=0?'+':''}${(c.ref.edge*100).toFixed(1)} pts</b> · wallets ${c.ref.wallets_for}/${c.ref.wallets_against}` : ''}</div>
+      ${c && c.flags.length ? `<div class="d" style="margin-top:6px;color:#e6b04a">${c.flags.map(esc).join('<br>')}</div>` : ''}</div>
+      <div class="rt">${pill}</div></div>`; }).join('') : '<div class="empty">No trades yet.</div>';
+  $('#meclosed').innerHTML = ME.closed.length ? ME.closed.map(p => `<div class="it" style="cursor:default">${av(p.title,34)}<div class="grow"><div class="t">${esc(p.title)}</div><div class="d">${esc(p.outcome||'')}</div></div>
+      <div class="rt"><div class="v num ${p.pnl>=0?'g':'r'}">${p.pnl>=0?'+':'-'}$${Math.abs(p.pnl).toFixed(2)}</div></div></div>`).join('') : '<div class="empty">None yet.</div>';
 }
 
 let hist = {}, hMatch = null, hOut = null;

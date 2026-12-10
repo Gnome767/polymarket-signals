@@ -21,3 +21,7 @@ build/
 dist/
 *.spec
 __pycache__/
+my_wallet.txt
+my_seen.json
+mywallet.log
+mywallet.log.old
