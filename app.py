@@ -17,7 +17,8 @@ START = 25.0
 NO_WINDOW = 0x08000000
 P = lambda name: os.path.join(BASE, name)  # noqa: E731
 
-ACTIONS = {"scan": ["sync.py", "--run"], "digest": ["sync.py", "--digest"], "sync": ["sync.py"]}
+ACTIONS = {"scan": ["sync.py", "--run"], "digest": ["sync.py", "--digest"], "sync": ["sync.py"],
+           "wallet": ["sync.py", "--wallet"]}
 job = {"busy": False, "label": "", "text": "", "code": None}
 last_ping = [time.time()]
 _cache = {}
@@ -179,10 +180,11 @@ def me(force=False):
             data = json.loads(out.strip().splitlines()[-1])
         except Exception as e:
             data = {"error": f"Could not read the wallet: {type(e).__name__}"}
-        if "error" not in data or _me["data"] is None:
-            _me["data"] = data
-        else:
-            _me["data"] = {**_me["data"], "stale": data["error"]}
+        if "error" in data:  # this connection is blocked: fall back to the copy the cloud run saved
+            cloud = cached("me.json", read_json)
+            if cloud:
+                data = {**cloud, "source": "cloud", "stale": data["error"]}
+        _me["data"] = data
         _me["t"] = time.time()
     return _me["data"]
 

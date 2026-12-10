@@ -8,7 +8,7 @@ import os, subprocess, sys, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FILES = ["picks.csv", "snapshots.csv", "latest.json", "others.json", "wallets.json", "resolutions.json", "score.json",
-         "digest.png", "run.log", "digest.log", "strat_bets.csv", "strategies.json"]
+         "digest.png", "run.log", "digest.log", "strat_bets.csv", "strategies.json", "me.json"]
 NO_WINDOW = 0x08000000 if os.name == "nt" else 0
 
 
@@ -35,8 +35,8 @@ def pull():
     return True
 
 
-def cloud_run(digest=False):
-    args = ["gh", "workflow", "run", "scan.yml"] + (["-f", "digest=true"] if digest else [])
+def cloud_run(digest=False, wallet=False):
+    args = ["gh", "workflow", "run", "scan.yml"] + (["-f", "digest=true"] if digest else []) + (["-f", "wallet_only=true"] if wallet else [])
     r = subprocess.run(args, cwd=HERE, capture_output=True, text=True, creationflags=NO_WINDOW)
     if r.returncode:
         print("Could not start the cloud run:", r.stderr.strip())
@@ -68,7 +68,9 @@ def stale(minutes=90):
 
 
 if __name__ == "__main__":
-    if "--run" in sys.argv or "--digest" in sys.argv:
+    if "--wallet" in sys.argv:
+        cloud_run(wallet=True)
+    elif "--run" in sys.argv or "--digest" in sys.argv:
         cloud_run(digest="--digest" in sys.argv)
     elif stale():
         print("No cloud run for 90+ minutes: starting one as a backup.")

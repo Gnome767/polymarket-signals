@@ -19,7 +19,12 @@ FEE = 0.05
 ALERT_HOURS = 24  # trades older than this are never alerted (e.g. after the laptop was off for days)
 
 
+ME_FILE = os.path.join(bot.HERE, "me.json")
+
+
 def address():
+    if os.environ.get("MY_WALLET"):  # GitHub Actions secret
+        return os.environ["MY_WALLET"].strip().lower()
     try:
         with open(ADDR_FILE, encoding="utf-8") as f:
             return f.read().strip().lower()
@@ -182,7 +187,14 @@ if __name__ == "__main__":
     else:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     try:
-        if "--json" in sys.argv:
+        if "--save" in sys.argv:  # cloud: save the view for the laptop app, then send any new trade checks
+            v = view()
+            v["source"] = "cloud"
+            with open(ME_FILE, "w", encoding="utf-8") as f:
+                json.dump(v, f, default=str)
+            print(f"Saved wallet view: {len(v['trades'])} trades, {len(v['open'])} open positions")
+            check()
+        elif "--json" in sys.argv:
             print(json.dumps(view(), default=str))
         elif "--list" in sys.argv:
             for t in grade(fetch(address())[0], snapshots()):

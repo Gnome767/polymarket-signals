@@ -478,7 +478,16 @@ async function loadMe(force) {
   try { ME = await (await fetch('/api/me' + (force ? '?force=1' : ''))).json(); } catch (e) {}
   meBusy = false; if (page === 'me') rMe(true);
 }
-$('#meref').onclick = () => { $('#meref').innerHTML = '<span class="spin"></span>Refreshing'; loadMe(true); };
+$('#meref').onclick = async () => {
+  $('#meref').innerHTML = '<span class="spin"></span>Refreshing';
+  await loadMe(true);
+  if (ME && ME.source === 'cloud') {  // laptop is blocked: ask the cloud for a fresh copy (about a minute)
+    $('#meref').innerHTML = '<span class="spin"></span>Refreshing via cloud';
+    await fetch('/api/run?a=wallet', {method:'POST'});
+    const t = setInterval(async () => { const j = await (await fetch('/api/job')).json();
+      if (!j.busy) { clearInterval(t); await loadMe(true); } }, 3000);
+  }
+};
 function rMe(fromLoad) {
   if (!fromLoad && (!ME || Date.now() - (ME._at || 0) > 60000)) loadMe();
   $('#meref').textContent = 'Refresh now';
@@ -487,7 +496,7 @@ function rMe(fromLoad) {
   if (ME.error) { $('#mepnl').textContent = '–'; $('#mesub').innerHTML = `<span class="mu">${esc(ME.error)}</span>`; return; }
   const st = ME.stats, pnl = st.pnl || 0;
   $('#mepnl').innerHTML = `<span class="${pnl>=0?'g':'r'}">${pnl>=0?'+':'-'}$${Math.abs(pnl).toFixed(2)}</span>`;
-  $('#mesub').innerHTML = `<span class="mu" style="font-weight:500">${esc(ME.address.slice(0,6)+'…'+ME.address.slice(-4))} · live from Polymarket · updated ${when(ME.updated_utc)}${ME.stale ? ' · <span class="r">'+esc(ME.stale)+'</span>' : ''}</span>`;
+  $('#mesub').innerHTML = `<span class="mu" style="font-weight:500">${esc(ME.address.slice(0,6)+'…'+ME.address.slice(-4))} · live from Polymarket · updated ${when(ME.updated_utc)}${ME.source==='cloud' ? ' · <span class="a" style="color:var(--amber)">your connection is blocked by Polymarket, showing the cloud copy</span>' : ''}</span>`;
   chart($('#mechart'), [{name:'Profit', color: pnl>=0?'#1fc47d':'#ff4f5e', area:true, pts: ME.curve.map(p=>({t:p.t, v:p.v}))}],
         {h:200, ref:0, fmt:v=>(v>=0?'+$':'-$')+Math.abs(v).toFixed(2), xl:when, empty:'Profit history appears after a few hours of trading.'});
   const buys = ME.trades.filter(t => t.side==='BUY' && t.check), bad = buys.filter(t=>t.check.verdict==='bad').length, good = buys.filter(t=>t.check.verdict==='good').length;
