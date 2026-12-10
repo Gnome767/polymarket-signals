@@ -14,6 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import history  # noqa: E402
 import longshots  # noqa: E402
+import critic  # noqa: E402
 import bankroll  # noqa: E402
 
 CFG = {
@@ -610,8 +611,15 @@ def scan(dry=False):
             new.append((r, key))
     print(f"{len(picks)} picks pass the rules, {len(new)} new")
     for r, key in new:
+        review = critic.review(r, get)
+        critic.record(r, review)
+        if review["verdict"] == "veto":
+            print(f"  critic vetoed {key[0]}: {r['pick']}")
+            continue
         st = bankroll.stake(tier(r), r['fair'], r['cost'], log)
-        text = message(r, wallets, st)
+        if review["verdict"] == "caution":
+            st = round(st / 2, 2)
+        text = "\n".join([message(r, wallets, st)] + critic.block(r, review, st))
         if dry:
             print("\n" + text)
             continue
@@ -632,9 +640,14 @@ def scan(dry=False):
         long_rows += lr
         best = long_pick(lr)
         key = (f"{g['home']} v {g['away']}", g["kick"].isoformat(), "longshot")
-        if best and key not in seen_long:
+        review = critic.review(best, get) if best and key not in seen_long else None
+        if review:
+            critic.record(best, review)
+        if review and review["verdict"] != "veto":
             st = bankroll.stake('longshot', best['fair'], best['cost'], log)
-            text = long_message(best, st)
+            if review["verdict"] == "caution":
+                st = round(st / 2, 2)
+            text = "\n".join([long_message(best, st)] + critic.block(best, review, st))
             if dry:
                 print("\n" + text)
             elif send(text):

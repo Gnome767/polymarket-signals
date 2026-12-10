@@ -31,3 +31,5 @@ mywallet.log
 mywallet.log.old
 calib.json
 calib.txt
+critic.log
+lines.json
