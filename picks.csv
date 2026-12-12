@@ -1,0 +1,3 @@
+logged_utc,kickoff_utc,match,pick,condition_id,outcome_index,price,cost,fair,edge,tier,wallets_for,wallets_against,stake,result,pnl_per_dollar
+2026-12-10T16:54:58+00:00,2026-12-10T17:45:00+00:00,Anderlecht v TSG Hoffenheim,NO on TSG Hoffenheim to win,0x351a7580fdc8b3a0065f545d512de48a354135d7e3d388352bbb30a4e5967693,1,0.590,0.6021,0.6323,0.0302,wallets,5,2,0.47,lost,-1.000
+2026-12-10T16:54:59+00:00,2026-12-10T17:45:00+00:00,Marseille v Celta Vigo,Marseille to win,0xe1c429d595e7567ac46a5824e8c4ebf3301c1680eb42a7fc4169cd6cc8d80984,0,0.370,0.3817,0.4311,0.0495,price,1,9,0.15,lost,-1.000

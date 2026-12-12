@@ -1,0 +1,2088 @@
+
+=== 2026-12-08 23:41
+65 games matched, 52 vetted wallets, 4 markets with wallet money
+0 picks pass the rules, 0 new
+
+Closest to passing (information only):
+0 picks logged, none finished yet.
+
+=== 2026-12-08 23:43
+65 games matched, 304 vetted wallets, 13 markets with wallet money
+0 picks pass the rules, 0 new
+
+Closest to passing (information only):
+  Arsenal v Real Madrid: NO on Real Madrid to win | edge -0.5 | wallets 1 for / 1 against
+  Arsenal v Real Madrid: the draw | edge -0.7 | wallets 1 for / 0 against
+  Arsenal v Real Madrid: NO on Arsenal to win | edge -1.7 | wallets 1 for / 1 against
+  Arsenal v Real Madrid: Arsenal to win | edge -1.8 | wallets 1 for / 1 against
+  Arsenal v Real Madrid: Real Madrid to win | edge -2.7 | wallets 1 for / 1 against
+0 picks logged, none finished yet.
+
+=== 2026-12-08 23:56
+  1 wallets could not be checked
+65 games matched, 114 wallets holding them, 18 pass the record check, 42 markets with their money
+0 picks pass the rules, 0 new
+
+Closest to passing (information only):
+  Arsenal v Real Madrid: NO on Real Madrid to win | edge -0.5 | wallets 7 for / 1 against
+  Arsenal v Real Madrid: Arsenal to win | edge -1.8 | wallets 2 for / 1 against
+  Arsenal v Real Madrid: NO on the draw | edge -2.1 | wallets 2 for / 1 against
+  Arsenal v AFC Bournemouth: AFC Bournemouth to win | edge +1.2 | wallets 1 for / 0 against
+  Liverpool v FC Porto: FC Porto to win | edge +0.3 | wallets 1 for / 1 against
+  Arsenal v Real Madrid: the draw | edge -0.7 | wallets 1 for / 2 against
+  LASK Linz v Fenerbahce: NO on Fenerbahce to win | edge -1.0 | wallets 1 for / 0 against
+  VfB Stuttgart v Lille: NO on VfB Stuttgart to win | edge -1.1 | wallets 1 for / 0 against
+  Real Betis v Como: NO on Real Betis to win | edge -1.2 | wallets 1 for / 1 against
+  Fulham v Brentford: NO on Brentford to win | edge -1.2 | wallets 1 for / 0 against
+0 picks logged, none finished yet.
+
+=== 2026-12-09 00:23
+  1 wallets could not be checked
+65 games matched, 115 wallets holding them, 18 pass the record check, 42 markets with their money
+0 picks pass the rules, 0 new
+
+Closest to passing (information only):
+  Arsenal v Real Madrid: NO on Real Madrid to win | edge -0.5 | wallets 7 for / 1 against
+  Real Betis v Como: NO on Real Betis to win | edge -1.2 | wallets 2 for / 1 against
+  Arsenal v Real Madrid: Arsenal to win | edge -1.8 | wallets 2 for / 1 against
+  Arsenal v Real Madrid: NO on the draw | edge -2.1 | wallets 2 for / 1 against
+  Arsenal v AFC Bournemouth: AFC Bournemouth to win | edge +1.2 | wallets 1 for / 0 against
+  Arsenal v Real Madrid: the draw | edge -0.7 | wallets 1 for / 2 against
+  Liverpool v FC Porto: FC Porto to win | edge -0.8 | wallets 1 for / 1 against
+  LASK Linz v Fenerbahce: NO on Fenerbahce to win | edge -1.0 | wallets 1 for / 0 against
+  VfB Stuttgart v Lille: NO on VfB Stuttgart to win | edge -1.1 | wallets 1 for / 0 against
+  Fulham v Brentford: NO on Brentford to win | edge -1.2 | wallets 1 for / 0 against
+0 picks logged, none finished yet.
+
+=== 2026-12-09 08:11
+Traceback (most recent call last):
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 1321, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1367, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1413, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1362, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1122, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1066, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1508, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                          server_hostname=server_hostname)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\danie_adjoknf\OneDrive - St. Gilgen International School\Documents\Claude\polymarket-signals\run.py", line 15, in <module>
+    bot.scan()
+    ~~~~~~~~^^
+  File "C:\Users\danie_adjoknf\OneDrive - St. Gilgen International School\Documents\Claude\polymarket-signals\bot.py", line 342, in scan
+    events = pm_events()
+  File "C:\Users\danie_adjoknf\OneDrive - St. Gilgen International School\Documents\Claude\polymarket-signals\bot.py", line 108, in pm_events
+    page = get(url)
+  File "C:\Users\danie_adjoknf\OneDrive - St. Gilgen International School\Documents\Claude\polymarket-signals\bot.py", line 43, in get
+    with urllib.request.urlopen(req, timeout=30) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 487, in open
+    response = self._open(req, data)
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 1369, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 1324, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>
+
+=== 2026-12-09 08:23
+Traceback (most recent call last):
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 1321, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1367, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1413, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1362, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1122, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1066, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py", line 1508, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+                                          server_hostname=server_hostname)
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sock=sock,
+        ^^^^^^^^^^
+    ...<5 lines>...
+        session=session
+        ^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py", line 1076, in _create
+    self.do_handshake()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py", line 1372, in do_handshake
+    self._sslobj.do_handshake()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\danie_adjoknf\OneDrive - St. Gilgen International School\Documents\Claude\polymarket-signals\run.py", line 15, in <module>
+    bot.scan()
+    ~~~~~~~~^^
+  File "C:\Users\danie_adjoknf\OneDrive - St. Gilgen International School\Documents\Claude\polymarket-signals\bot.py", line 342, in scan
+    events = pm_events()
+  File "C:\Users\danie_adjoknf\OneDrive - St. Gilgen International School\Documents\Claude\polymarket-signals\bot.py", line 108, in pm_events
+    page = get(url)
+  File "C:\Users\danie_adjoknf\OneDrive - St. Gilgen International School\Documents\Claude\polymarket-signals\bot.py", line 43, in get
+    with urllib.request.urlopen(req, timeout=30) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 487, in open
+    response = self._open(req, data)
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 1369, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        context=self._context)
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\danie_adjoknf\AppData\Local\Python\pythoncore-3.14-64\Lib\urllib\request.py", line 1324, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>
+
+=== 2026-12-09 08:35
+Network problem, skipping this run: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>
+
+=== 2026-12-09 09:23
+  1 wallets could not be checked
+65 games matched, 216 wallets holding them, 32 pass the record check, 47 markets with their money
+0 picks pass the rules, 0 new
+916 longshot markets priced, 0 pass the rules
+
+Closest to passing (information only):
+  Real Betis v Como: NO on Como to win | edge -0.5 | wallets 8 for / 1 against
+  Arsenal v Real Madrid: NO on Arsenal to win | edge -0.6 | wallets 8 for / 1 against
+  Borussia Dortmund v Internazionale: NO on Internazionale to win | edge -1.2 | wallets 7 for / 1 against
+  PSV Eindhoven v Atlético Madrid: NO on Atlético Madrid to win | edge -1.2 | wallets 7 for / 0 against
+  Arsenal v Real Madrid: NO on Real Madrid to win | edge -1.9 | wallets 7 for / 5 against
+  Real Betis v Como: Real Betis to win | edge -0.9 | wallets 6 for / 1 against
+  Borussia Dortmund v Internazionale: Borussia Dortmund to win | edge -0.6 | wallets 5 for / 2 against
+  Arsenal v Real Madrid: Real Madrid to win | edge -1.3 | wallets 5 for / 7 against
+  Slovan Bratislava v Shakhtar Donetsk: NO on Shakhtar Donetsk to win | edge +0.1 | wallets 3 for / 1 against
+  VfB Stuttgart v Lille: VfB Stuttgart to win | edge -1.3 | wallets 3 for / 1 against
+0 picks logged, none finished yet.
+
+=== 2026-12-09 10:24
+Network problem, skipping this run: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>
+
+=== 2026-12-09 11:23
+Network problem, skipping this run: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>
+
+=== 2026-12-09 14:08
+Network problem, skipping this run: <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>
+
+=== 2026-12-09 14:23
+  2 wallets could not be checked
+75 games matched, 332 wallets holding them, 44 pass the record check, 61 markets with their money
+0 picks pass the rules, 0 new
+908 longshot markets priced, 0 pass the rules
+
+Closest to passing (information only):
+  Arsenal v Real Madrid: NO on Arsenal to win | edge -1.6 | wallets 10 for / 2 against
+  Real Betis v Como: NO on Como to win | edge -1.5 | wallets 8 for / 1 against
+  PSV Eindhoven v Atlético Madrid: NO on Atlético Madrid to win | edge -0.6 | wallets 7 for / 0 against
+  Arsenal v Real Madrid: NO on Real Madrid to win | edge -2.0 | wallets 7 for / 3 against
+  Real Betis v Como: Real Betis to win | edge -1.0 | wallets 6 for / 1 against
+  Borussia Dortmund v Internazionale: NO on Internazionale to win | edge -1.9 | wallets 6 for / 2 against
+  Borussia Dortmund v Internazionale: Borussia Dortmund to win | edge -1.5 | wallets 5 for / 2 against
+  Liverpool v FC Porto: NO on Liverpool to win | edge -0.3 | wallets 4 for / 1 against
+  Slovan Bratislava v Shakhtar Donetsk: NO on Shakhtar Donetsk to win | edge -1.5 | wallets 4 for / 1 against
+  Arsenal v Real Madrid: the draw | edge -1.2 | wallets 3 for / 2 against
+0 picks logged, none finished yet.
+
+=== 2026-12-09 18:51
+  2 wallets could not be checked
+84 games matched, 453 wallets holding them, 58 pass the record check, 69 markets with their money
+0 picks pass the rules, 0 new
+870 longshot markets priced, 0 pass the rules
+
+Closest to passing (information only):
+  Arsenal v Real Madrid: NO on Arsenal to win | edge -0.6 | wallets 11 for / 4 against
+  PSV Eindhoven v Atlético Madrid: NO on Atlético Madrid to win | edge -0.9 | wallets 8 for / 0 against
+  Borussia Dortmund v Internazionale: Borussia Dortmund to win | edge -1.5 | wallets 7 for / 2 against
+  Arsenal v Real Madrid: NO on Real Madrid to win | edge -2.0 | wallets 7 for / 6 against
+  Arsenal v Real Madrid: Real Madrid to win | edge -1.2 | wallets 6 for / 7 against
+  Borussia Dortmund v Internazionale: NO on Internazionale to win | edge -1.9 | wallets 6 for / 2 against
+  Liverpool v FC Porto: NO on Liverpool to win | edge +0.1 | wallets 5 for / 3 against
+  Arsenal v Real Madrid: the draw | edge -1.2 | wallets 5 for / 2 against
+  Arsenal v Real Madrid: Arsenal to win | edge -2.9 | wallets 4 for / 11 against
+  New Jersey Devils v Detroit Red Wings: Devils to win | edge -1.5 | wallets 3 for / 2 against
+Paper bankroll: 25.00 (start 25, +0.00), 0.00 in open bets. 0 settled (0 won), 0.00 staked in total.
+0 picks logged, none finished yet.
+
+=== 2026-12-09 18:24
+  3 wallets could not be checked
+85 games matched, 474 wallets holding them, 59 pass the record check, 70 markets with their money
+0 picks pass the rules, 0 new
+887 longshot markets priced, 0 pass the rules
+
+Closest to passing (information only):
+  Arsenal v Real Madrid: NO on Arsenal to win | edge -0.6 | wallets 11 for / 4 against
+  PSV Eindhoven v Atlético Madrid: NO on Atlético Madrid to win | edge -0.9 | wallets 9 for / 0 against
+  Borussia Dortmund v Internazionale: Borussia Dortmund to win | edge -1.5 | wallets 7 for / 2 against
+  Arsenal v Real Madrid: NO on Real Madrid to win | edge -2.0 | wallets 7 for / 5 against
+  Arsenal v Real Madrid: the draw | edge -1.2 | wallets 6 for / 2 against
+  Borussia Dortmund v Internazionale: NO on Internazionale to win | edge -1.9 | wallets 6 for / 2 against
+  Liverpool v FC Porto: NO on Liverpool to win | edge +0.1 | wallets 5 for / 3 against
+  Arsenal v Real Madrid: Real Madrid to win | edge -1.2 | wallets 5 for / 7 against
+  Arsenal v Real Madrid: Arsenal to win | edge -2.9 | wallets 4 for / 11 against
+  New Jersey Devils v Detroit Red Wings: Devils to win | edge -1.5 | wallets 3 for / 2 against
+Paper bankroll: 25.00 (start 25, +0.00), 0.00 in open bets. 0 settled (0 won), 0.00 staked in total.
+0 picks logged, none finished yet.
+Snapshot scoring: 1151 markets seen, 0 graded, 0 waiting to resolve, 1151 not played yet
+  CLV main gap   -4 to -2:    12 snapshots on    2 markets, avg CLV -1.88 pts, bookmaker chance changed +1.34 pts by kickoff
+  CLV main gap    -2 to 0:    36 snapshots on    6 markets, avg CLV -1.53 pts, bookmaker chance changed -0.45 pts by kickoff
+  CLV longshot gap    -2 to 0:    63 snapshots on   32 markets, avg CLV -0.81 pts, bookmaker chance changed +0.01 pts by kickoff
+  CLV longshot gap    0 to +2:     4 snapshots on    2 markets, avg CLV +0.40 pts, bookmaker chance changed +0.18 pts by kickoff
+
+=== 2026-12-09 18:40
+  3 wallets could not be checked
+86 games matched, 482 wallets holding them, 59 pass the record check, 71 markets with their money
+0 picks pass the rules, 0 new
+890 longshot markets priced, 0 pass the rules
+Strategy lab: 139 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Arsenal v Real Madrid: NO on Arsenal to win | edge -0.6 | wallets 11 for / 4 against
+  PSV Eindhoven v Atlético Madrid: NO on Atlético Madrid to win | edge -0.9 | wallets 9 for / 0 against
+  Borussia Dortmund v Internazionale: Borussia Dortmund to win | edge -1.5 | wallets 7 for / 2 against
+  Arsenal v Real Madrid: NO on Real Madrid to win | edge -2.0 | wallets 7 for / 5 against
+  Arsenal v Real Madrid: the draw | edge -1.2 | wallets 6 for / 2 against
+  Borussia Dortmund v Internazionale: NO on Internazionale to win | edge -1.9 | wallets 6 for / 2 against
+  Liverpool v FC Porto: NO on Liverpool to win | edge +0.1 | wallets 5 for / 3 against
+  Arsenal v Real Madrid: Real Madrid to win | edge -1.2 | wallets 5 for / 7 against
+  Arsenal v Real Madrid: Arsenal to win | edge -2.9 | wallets 4 for / 11 against
+  New Jersey Devils v Detroit Red Wings: Devils to win | edge -1.5 | wallets 3 for / 2 against
+Paper bankroll: 25.00 (start 25, +0.00), 0.00 in open bets. 0 settled (0 won), 0.00 staked in total.
+0 picks logged, none finished yet.
+Snapshot scoring: 1152 markets seen, 0 graded, 0 waiting to resolve, 1152 not played yet
+  CLV main gap   -4 to -2:    12 snapshots on    2 markets, avg CLV -1.88 pts, bookmaker chance changed +1.34 pts by kickoff
+  CLV main gap    -2 to 0:    36 snapshots on    6 markets, avg CLV -1.53 pts, bookmaker chance changed -0.45 pts by kickoff
+  CLV longshot gap    -2 to 0:    63 snapshots on   32 markets, avg CLV -0.81 pts, bookmaker chance changed +0.01 pts by kickoff
+  CLV longshot gap    0 to +2:     4 snapshots on    2 markets, avg CLV +0.40 pts, bookmaker chance changed +0.18 pts by kickoff
+Strategy lab (flat 0.50 stakes):
+  live_rules            0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_1                9 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_2                0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  follow_wallets        3 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  whale_heavy           1 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  fade_wallets          0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  favourite_value       0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  underdog_value       16 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  draw_value            0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  random_control       34 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_control     75 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+
+=== 2026-12-09 22:41
+  1 wallets could not be checked
+79 games matched, 175 wallets holding them, 23 pass the record check, 57 markets with their money
+0 picks pass the rules, 0 new
+782 longshot markets priced, 0 pass the rules
+Strategy lab: 3 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Dallas Stars v Toronto Maple Leafs: Maple Leafs to win | edge -1.4 | wallets 3 for / 1 against
+  New Jersey Devils v Detroit Red Wings: Devils to win | edge -2.9 | wallets 3 for / 2 against
+  Tampa Bay Lightning v Boston Bruins: Lightning to win | edge +0.1 | wallets 2 for / 0 against
+  LA Clippers v Houston Rockets: Clippers to win | edge -0.1 | wallets 2 for / 0 against
+  New Jersey Devils v Detroit Red Wings: Red Wings to win | edge -0.4 | wallets 2 for / 3 against
+  Los Angeles Kings v San Jose Sharks: Sharks to win | edge -0.9 | wallets 2 for / 1 against
+  Charlotte Hornets v New York Knicks: Knicks to win | edge -2.0 | wallets 2 for / 1 against
+  Phoenix Suns v Oklahoma City Thunder: Thunder to win | edge -2.0 | wallets 2 for / 0 against
+  Seattle Kraken v Washington Capitals: Capitals to win | edge -2.5 | wallets 2 for / 0 against
+  New England Patriots v Minnesota Vikings: Vikings to win | edge -3.0 | wallets 2 for / 0 against
+Paper bankroll: 25.00 (start 25, +0.00), 0.00 in open bets. 0 settled (0 won), 0.00 staked in total.
+0 picks logged, none finished yet.
+Snapshot scoring: 1161 markets seen, 41 graded, 0 waiting to resolve, 1120 not played yet
+  main: 6 graded. Brier Polymarket 0.1812 vs bookmaker/model 0.1823 (lower wins)
+    gap    -2 to 0:    6 markets,   2 won (Polymarket implied 2.0, book 2.0), return per $1 -10.5%
+    3+ vetted wallets: 1 markets, 0 won (implied 0.4), return per $1 -100.0%
+  longshot: 35 graded. Brier Polymarket 0.0805 vs bookmaker/model 0.0801 (lower wins)
+    gap    -2 to 0:   33 markets,   3 won (Polymarket implied 2.9, book 2.8), return per $1 +30.1%
+    gap    0 to +2:    2 markets,   0 won (Polymarket implied 0.2, book 0.2), return per $1 -100.0%
+  CLV main gap   -4 to -2:    84 snapshots on   12 markets, avg CLV -2.73 pts, bookmaker chance changed -0.00 pts by kickoff
+  CLV main gap    -2 to 0:   207 snapshots on   25 markets, avg CLV -1.28 pts, bookmaker chance changed -0.09 pts by kickoff
+  CLV main gap    0 to +2:     9 snapshots on    1 markets, avg CLV +2.42 pts, bookmaker chance changed +2.21 pts by kickoff
+  CLV longshot gap   -4 to -2:     7 snapshots on    3 markets, avg CLV -1.51 pts, bookmaker chance changed +0.67 pts by kickoff
+  CLV longshot gap    -2 to 0:   616 snapshots on  155 markets, avg CLV -0.76 pts, bookmaker chance changed +0.00 pts by kickoff
+  CLV longshot gap    0 to +2:    50 snapshots on   22 markets, avg CLV +0.38 pts, bookmaker chance changed +0.11 pts by kickoff
+Strategy lab (flat 0.50 stakes):
+  live_rules            0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_1                9 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_2                0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  follow_wallets        3 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV -1.11 pts (3)
+  whale_heavy           1 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV -1.96 pts (1)
+  fade_wallets          0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  favourite_value       0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  underdog_value       18 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV +0.35 pts (1)
+  draw_value            0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  random_control       34 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV -0.95 pts (3)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV +1.32 pts (1)
+  longshot_control     76 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV -0.57 pts (12)
+
+=== 2026-12-10 00:45
+  1 wallets could not be checked
+92 games matched, 209 wallets holding them, 35 pass the record check, 70 markets with their money
+0 picks pass the rules, 0 new
+784 longshot markets priced, 0 pass the rules
+Strategy lab: 9 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Brooklyn Nets v New Orleans Pelicans: Pelicans to win | edge -0.8 | wallets 4 for / 0 against
+  Charlotte Hornets v New York Knicks: Knicks to win | edge -2.4 | wallets 4 for / 1 against
+  Philadelphia 76ers v Detroit Pistons: 76ers to win | edge -4.8 | wallets 4 for / 1 against
+  Hapoel Be'er v Juventus: NO on Juventus to win | edge +0.9 | wallets 3 for / 0 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -0.6 | wallets 3 for / 1 against
+  LA Clippers v Houston Rockets: Clippers to win | edge -0.1 | wallets 2 for / 0 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.9 | wallets 2 for / 1 against
+  New York Jets v Denver Broncos: Jets to win | edge -1.2 | wallets 2 for / 2 against
+  Tampa Bay Lightning v Boston Bruins: Lightning to win | edge -1.9 | wallets 2 for / 0 against
+  Phoenix Suns v Oklahoma City Thunder: Thunder to win | edge -2.0 | wallets 2 for / 0 against
+Paper bankroll: 25.00 (start 25, +0.00), 0.00 in open bets. 0 settled (0 won), 0.00 staked in total.
+0 picks logged, none finished yet.
+Snapshot scoring: 1179 markets seen, 190 graded, 0 waiting to resolve, 989 not played yet
+  main: 27 graded. Brier Polymarket 0.2454 vs bookmaker/model 0.2425 (lower wins)
+    gap   -4 to -2:    5 markets,   0 won (Polymarket implied 2.4, book 2.3), return per $1 -100.0%
+    gap    -2 to 0:   21 markets,   8 won (Polymarket implied 6.5, book 6.5), return per $1 +16.4%
+    gap    0 to +2:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +433.7%
+    3+ vetted wallets: 8 markets, 2 won (implied 3.2), return per $1 -28.8%
+  longshot: 163 graded. Brier Polymarket 0.0741 vs bookmaker/model 0.0742 (lower wins)
+    gap   -4 to -2:    2 markets,   1 won (Polymarket implied 0.5, book 0.4), return per $1 +140.4%
+    gap    -2 to 0:  146 markets,  11 won (Polymarket implied 13.2, book 12.7), return per $1 -13.3%
+    gap    0 to +2:   15 markets,   1 won (Polymarket implied 1.1, book 1.2), return per $1 +27.3%
+  CLV main gap   -4 to -2:    84 snapshots on   12 markets, avg CLV -2.73 pts, bookmaker chance changed -0.00 pts by kickoff
+  CLV main gap    -2 to 0:   227 snapshots on   27 markets, avg CLV -1.13 pts, bookmaker chance changed +0.07 pts by kickoff
+  CLV main gap    0 to +2:     9 snapshots on    1 markets, avg CLV +2.42 pts, bookmaker chance changed +2.21 pts by kickoff
+  CLV longshot gap   -4 to -2:     7 snapshots on    3 markets, avg CLV -1.51 pts, bookmaker chance changed +0.67 pts by kickoff
+  CLV longshot gap    -2 to 0:   616 snapshots on  155 markets, avg CLV -0.76 pts, bookmaker chance changed +0.00 pts by kickoff
+  CLV longshot gap    0 to +2:    50 snapshots on   22 markets, avg CLV +0.38 pts, bookmaker chance changed +0.11 pts by kickoff
+Strategy lab (flat 0.50 stakes):
+  live_rules            0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_1               10 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_2                0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  follow_wallets        3 bets,    3 settled,   3 won, return +79.9%, P/L   +1.20, CLV -1.11 pts (3)
+  whale_heavy           1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV -1.96 pts (1)
+  fade_wallets          0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  favourite_value       0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  underdog_value       19 bets,    1 settled,   1 won, return +433.6%, P/L   +2.17, CLV +0.35 pts (1)
+  draw_value            0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  random_control       39 bets,    3 settled,   3 won, return +261.3%, P/L   +3.92, CLV -0.95 pts (3)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     78 bets,   12 settled,   0 won, return -100.0%, P/L   -6.00, CLV -0.57 pts (12)
+
+=== 2026-12-10 07:20
+  2 wallets could not be checked
+95 games matched, 263 wallets holding them, 41 pass the record check, 78 markets with their money
+0 picks pass the rules, 0 new
+776 longshot markets priced, 0 pass the rules
+Strategy lab: 3 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Charlotte Hornets v New York Knicks: Knicks to win | edge -1.4 | wallets 5 for / 1 against
+  Los Angeles Lakers v Utah Jazz: Lakers to win | edge -2.3 | wallets 5 for / 2 against
+  Philadelphia 76ers v Detroit Pistons: 76ers to win | edge -2.6 | wallets 5 for / 1 against
+  Milwaukee Bucks v Toronto Raptors: Raptors to win | edge -1.4 | wallets 4 for / 2 against
+  Hapoel Be'er v Juventus: NO on Juventus to win | edge +0.4 | wallets 3 for / 0 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -0.6 | wallets 3 for / 1 against
+  Brooklyn Nets v New Orleans Pelicans: Pelicans to win | edge -1.8 | wallets 3 for / 0 against
+  LA Clippers v Houston Rockets: Clippers to win | edge -0.1 | wallets 2 for / 1 against
+  Ararat-Armenia v NEC Nijmegen: NO on NEC Nijmegen to win | edge -0.3 | wallets 2 for / 0 against
+  Florida Panthers v Pittsburgh Penguins: Penguins to win | edge -0.8 | wallets 2 for / 0 against
+Paper bankroll: 25.00 (start 25, +0.00), 0.00 in open bets. 0 settled (0 won), 0.00 staked in total.
+0 picks logged, none finished yet.
+Snapshot scoring: 1185 markets seen, 193 graded, 0 waiting to resolve, 992 not played yet
+  main: 30 graded. Brier Polymarket 0.2341 vs bookmaker/model 0.2317 (lower wins)
+    gap   -4 to -2:    5 markets,   0 won (Polymarket implied 2.4, book 2.3), return per $1 -100.0%
+    gap    -2 to 0:   24 markets,   8 won (Polymarket implied 7.6, book 7.6), return per $1 +1.8%
+    gap    0 to +2:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +433.7%
+    3+ vetted wallets: 9 markets, 2 won (implied 3.6), return per $1 -36.7%
+  longshot: 163 graded. Brier Polymarket 0.0741 vs bookmaker/model 0.0742 (lower wins)
+    gap   -4 to -2:    2 markets,   1 won (Polymarket implied 0.5, book 0.4), return per $1 +140.4%
+    gap    -2 to 0:  146 markets,  11 won (Polymarket implied 13.2, book 12.7), return per $1 -13.3%
+    gap    0 to +2:   15 markets,   1 won (Polymarket implied 1.1, book 1.2), return per $1 +27.3%
+  CLV main gap   -4 to -2:    84 snapshots on   12 markets, avg CLV -2.73 pts, bookmaker chance changed -0.00 pts by kickoff
+  CLV main gap    -2 to 0:   237 snapshots on   28 markets, avg CLV -1.12 pts, bookmaker chance changed +0.07 pts by kickoff
+  CLV main gap    0 to +2:     9 snapshots on    1 markets, avg CLV +2.42 pts, bookmaker chance changed +2.21 pts by kickoff
+  CLV longshot gap   -4 to -2:     7 snapshots on    3 markets, avg CLV -1.51 pts, bookmaker chance changed +0.67 pts by kickoff
+  CLV longshot gap    -2 to 0:   616 snapshots on  155 markets, avg CLV -0.76 pts, bookmaker chance changed +0.00 pts by kickoff
+  CLV longshot gap    0 to +2:    50 snapshots on   22 markets, avg CLV +0.38 pts, bookmaker chance changed +0.11 pts by kickoff
+Strategy lab (flat 0.50 stakes):
+  live_rules            0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_1               10 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_2                0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  follow_wallets        4 bets,    3 settled,   3 won, return +79.9%, P/L   +1.20, CLV -1.11 pts (3)
+  whale_heavy           1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV -1.96 pts (1)
+  fade_wallets          2 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  favourite_value       0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  underdog_value       19 bets,    1 settled,   1 won, return +433.6%, P/L   +2.17, CLV +0.35 pts (1)
+  draw_value            0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  random_control       39 bets,    4 settled,   4 won, return +207.7%, P/L   +4.15, CLV -1.30 pts (4)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     78 bets,   12 settled,   0 won, return -100.0%, P/L   -6.00, CLV -0.57 pts (12)
+
+=== 2026-12-10 08:22
+  3 wallets could not be checked
+95 games matched, 271 wallets holding them, 41 pass the record check, 78 markets with their money
+0 picks pass the rules, 0 new
+773 longshot markets priced, 0 pass the rules
+Strategy lab: 4 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Charlotte Hornets v New York Knicks: Knicks to win | edge -1.4 | wallets 5 for / 1 against
+  Philadelphia 76ers v Detroit Pistons: 76ers to win | edge -1.6 | wallets 5 for / 1 against
+  Los Angeles Lakers v Utah Jazz: Lakers to win | edge -2.3 | wallets 5 for / 2 against
+  Milwaukee Bucks v Toronto Raptors: Raptors to win | edge -1.4 | wallets 4 for / 2 against
+  Hapoel Be'er v Juventus: NO on Juventus to win | edge +0.4 | wallets 3 for / 0 against
+  AC Milan v Sunderland: NO on AC Milan to win | edge -0.2 | wallets 3 for / 0 against
+  Dallas Mavericks v Portland Trail Blazers: Trail Blazers to win | edge -1.5 | wallets 3 for / 1 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -1.6 | wallets 3 for / 1 against
+  Brooklyn Nets v New Orleans Pelicans: Pelicans to win | edge -1.8 | wallets 3 for / 0 against
+  LA Clippers v Houston Rockets: Clippers to win | edge -0.1 | wallets 2 for / 1 against
+Paper bankroll: 25.00 (start 25, +0.00), 0.00 in open bets. 0 settled (0 won), 0.00 staked in total.
+0 picks logged, none finished yet.
+Snapshot scoring: 1187 markets seen, 193 graded, 0 waiting to resolve, 994 not played yet
+  main: 30 graded. Brier Polymarket 0.2341 vs bookmaker/model 0.2317 (lower wins)
+    gap   -4 to -2:    5 markets,   0 won (Polymarket implied 2.4, book 2.3), return per $1 -100.0%
+    gap    -2 to 0:   24 markets,   8 won (Polymarket implied 7.6, book 7.6), return per $1 +1.8%
+    gap    0 to +2:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +433.7%
+    3+ vetted wallets: 9 markets, 2 won (implied 3.6), return per $1 -36.7%
+  longshot: 163 graded. Brier Polymarket 0.0741 vs bookmaker/model 0.0742 (lower wins)
+    gap   -4 to -2:    2 markets,   1 won (Polymarket implied 0.5, book 0.4), return per $1 +140.4%
+    gap    -2 to 0:  146 markets,  11 won (Polymarket implied 13.2, book 12.7), return per $1 -13.3%
+    gap    0 to +2:   15 markets,   1 won (Polymarket implied 1.1, book 1.2), return per $1 +27.3%
+  CLV main gap   -4 to -2:    84 snapshots on   12 markets, avg CLV -2.73 pts, bookmaker chance changed -0.00 pts by kickoff
+  CLV main gap    -2 to 0:   237 snapshots on   28 markets, avg CLV -1.12 pts, bookmaker chance changed +0.07 pts by kickoff
+  CLV main gap    0 to +2:     9 snapshots on    1 markets, avg CLV +2.42 pts, bookmaker chance changed +2.21 pts by kickoff
+  CLV longshot gap   -4 to -2:     7 snapshots on    3 markets, avg CLV -1.51 pts, bookmaker chance changed +0.67 pts by kickoff
+  CLV longshot gap    -2 to 0:   616 snapshots on  155 markets, avg CLV -0.76 pts, bookmaker chance changed +0.00 pts by kickoff
+  CLV longshot gap    0 to +2:    50 snapshots on   22 markets, avg CLV +0.38 pts, bookmaker chance changed +0.11 pts by kickoff
+Strategy lab (flat 0.50 stakes):
+  live_rules            0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_1               10 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_2                0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  follow_wallets        5 bets,    3 settled,   3 won, return +79.9%, P/L   +1.20, CLV -1.11 pts (3)
+  whale_heavy           1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV -1.96 pts (1)
+  fade_wallets          2 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  favourite_value       0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  underdog_value       21 bets,    1 settled,   1 won, return +433.6%, P/L   +2.17, CLV +0.35 pts (1)
+  draw_value            1 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  random_control       39 bets,    4 settled,   4 won, return +207.7%, P/L   +4.15, CLV -1.30 pts (4)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     78 bets,   12 settled,   0 won, return -100.0%, P/L   -6.00, CLV -0.57 pts (12)
+
+=== 2026-12-10 10:39
+  3 wallets could not be checked
+95 games matched, 294 wallets holding them, 45 pass the record check, 83 markets with their money
+0 picks pass the rules, 0 new
+784 longshot markets priced, 0 pass the rules
+Strategy lab: 1 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Charlotte Hornets v New York Knicks: Knicks to win | edge -1.4 | wallets 5 for / 1 against
+  Philadelphia 76ers v Detroit Pistons: 76ers to win | edge -1.6 | wallets 5 for / 1 against
+  Los Angeles Lakers v Utah Jazz: Lakers to win | edge -2.3 | wallets 5 for / 2 against
+  Milwaukee Bucks v Toronto Raptors: Raptors to win | edge -1.4 | wallets 4 for / 2 against
+  Hapoel Be'er v Juventus: NO on Juventus to win | edge +0.4 | wallets 3 for / 0 against
+  Golden State Warriors v Denver Nuggets: Nuggets to win | edge +0.1 | wallets 3 for / 3 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -0.6 | wallets 3 for / 1 against
+  AC Milan v Sunderland: NO on AC Milan to win | edge -1.2 | wallets 3 for / 0 against
+  Dallas Mavericks v Portland Trail Blazers: Trail Blazers to win | edge -1.5 | wallets 3 for / 1 against
+  Brooklyn Nets v New Orleans Pelicans: Pelicans to win | edge -1.7 | wallets 3 for / 0 against
+Paper bankroll: 25.00 (start 25, +0.00), 0.00 in open bets. 0 settled (0 won), 0.00 staked in total.
+0 picks logged, none finished yet.
+Snapshot scoring: 1192 markets seen, 193 graded, 0 waiting to resolve, 999 not played yet
+  main: 30 graded. Brier Polymarket 0.2341 vs bookmaker/model 0.2317 (lower wins)
+    gap   -4 to -2:    5 markets,   0 won (Polymarket implied 2.4, book 2.3), return per $1 -100.0%
+    gap    -2 to 0:   24 markets,   8 won (Polymarket implied 7.6, book 7.6), return per $1 +1.8%
+    gap    0 to +2:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +433.7%
+    3+ vetted wallets: 9 markets, 2 won (implied 3.6), return per $1 -36.7%
+  longshot: 163 graded. Brier Polymarket 0.0741 vs bookmaker/model 0.0742 (lower wins)
+    gap   -4 to -2:    2 markets,   1 won (Polymarket implied 0.5, book 0.4), return per $1 +140.4%
+    gap    -2 to 0:  146 markets,  11 won (Polymarket implied 13.2, book 12.7), return per $1 -13.3%
+    gap    0 to +2:   15 markets,   1 won (Polymarket implied 1.1, book 1.2), return per $1 +27.3%
+  CLV main gap   -4 to -2:    84 snapshots on   12 markets, avg CLV -2.73 pts, bookmaker chance changed -0.00 pts by kickoff
+  CLV main gap    -2 to 0:   237 snapshots on   28 markets, avg CLV -1.12 pts, bookmaker chance changed +0.07 pts by kickoff
+  CLV main gap    0 to +2:     9 snapshots on    1 markets, avg CLV +2.42 pts, bookmaker chance changed +2.21 pts by kickoff
+  CLV longshot gap   -4 to -2:     7 snapshots on    3 markets, avg CLV -1.51 pts, bookmaker chance changed +0.67 pts by kickoff
+  CLV longshot gap    -2 to 0:   616 snapshots on  155 markets, avg CLV -0.76 pts, bookmaker chance changed +0.00 pts by kickoff
+  CLV longshot gap    0 to +2:    50 snapshots on   22 markets, avg CLV +0.38 pts, bookmaker chance changed +0.11 pts by kickoff
+Strategy lab (flat 0.50 stakes):
+  live_rules            0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_1               10 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_2                0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  follow_wallets        5 bets,    3 settled,   3 won, return +79.9%, P/L   +1.20, CLV -1.11 pts (3)
+  whale_heavy           1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV -1.96 pts (1)
+  fade_wallets          2 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  favourite_value       0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  underdog_value       21 bets,    1 settled,   1 won, return +433.6%, P/L   +2.17, CLV +0.35 pts (1)
+  draw_value            1 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  random_control       39 bets,    4 settled,   4 won, return +207.7%, P/L   +4.15, CLV -1.30 pts (4)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   12 settled,   0 won, return -100.0%, P/L   -6.00, CLV -0.57 pts (12)
+
+=== 2026-12-10 11:10
+  odds api: soccer_spain_la_liga refreshed (h2h), 499.0 credits left, next in ~3.0 h
+  odds api: soccer_germany_bundesliga refreshed (h2h), 498.0 credits left, next in ~3.0 h
+  odds api: soccer_italy_serie_a refreshed (h2h), 497.0 credits left, next in ~3.0 h
+  odds api: soccer_france_ligue_one refreshed (h2h), 496.0 credits left, next in ~3.0 h
+  odds api: soccer_uefa_europa_league refreshed (h2h), 495.0 credits left, next in ~3.0 h
+  odds api: basketball_nba refreshed (h2h), 494.0 credits left, next in ~3.0 h
+  odds api: icehockey_nhl refreshed (h2h), 493.0 credits left, next in ~3.0 h
+  odds api: americanfootball_nfl refreshed (h2h), 492.0 credits left, next in ~3.0 h
+  3 wallets could not be checked
+86 games matched, 295 wallets holding them, 45 pass the record check, 77 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 4 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Philadelphia 76ers v Detroit Pistons: 76ers to win | edge -2.0 | wallets 5 for / 1 against
+  Los Angeles Lakers v Utah Jazz: Lakers to win | edge -2.1 | wallets 5 for / 2 against
+  Charlotte Hornets v New York Knicks: Knicks to win | edge -2.8 | wallets 5 for / 1 against
+  Milwaukee Bucks v Toronto Raptors: Raptors to win | edge -1.9 | wallets 4 for / 2 against
+  Hapoel Be'er Sheva v Juventus: NO on Juventus to win | edge -0.1 | wallets 3 for / 0 against
+  Golden State Warriors v Denver Nuggets: Nuggets to win | edge -0.6 | wallets 3 for / 3 against
+  Dallas Mavericks v Portland Trail Blazers: Trail Blazers to win | edge -0.8 | wallets 3 for / 1 against
+  AC Milan v Sunderland: NO on AC Milan to win | edge -1.0 | wallets 3 for / 2 against
+  Brooklyn Nets v New Orleans Pelicans: Pelicans to win | edge -1.9 | wallets 3 for / 0 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -2.6 | wallets 3 for / 1 against
+Paper bankroll: 25.00 (start 25, +0.00), 0.00 in open bets. 0 settled (0 won), 0.00 staked in total.
+0 picks logged, none finished yet.
+Snapshot scoring: 1204 markets seen, 193 graded, 0 waiting to resolve, 1011 not played yet
+  main: 30 graded. Brier Polymarket 0.2341 vs bookmaker/model 0.2317 (lower wins)
+    gap   -4 to -2:    5 markets,   0 won (Polymarket implied 2.4, book 2.3), return per $1 -100.0%
+    gap    -2 to 0:   24 markets,   8 won (Polymarket implied 7.6, book 7.6), return per $1 +1.8%
+    gap    0 to +2:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +433.7%
+    3+ vetted wallets: 9 markets, 2 won (implied 3.6), return per $1 -36.7%
+  longshot: 163 graded. Brier Polymarket 0.0741 vs bookmaker/model 0.0742 (lower wins)
+    gap   -4 to -2:    2 markets,   1 won (Polymarket implied 0.5, book 0.4), return per $1 +140.4%
+    gap    -2 to 0:  146 markets,  11 won (Polymarket implied 13.2, book 12.7), return per $1 -13.3%
+    gap    0 to +2:   15 markets,   1 won (Polymarket implied 1.1, book 1.2), return per $1 +27.3%
+  CLV main gap   -4 to -2:    84 snapshots on   12 markets, avg CLV -2.73 pts, bookmaker chance changed -0.00 pts by kickoff
+  CLV main gap    -2 to 0:   237 snapshots on   28 markets, avg CLV -1.12 pts, bookmaker chance changed +0.07 pts by kickoff
+  CLV main gap    0 to +2:     9 snapshots on    1 markets, avg CLV +2.42 pts, bookmaker chance changed +2.21 pts by kickoff
+  CLV longshot gap   -4 to -2:     7 snapshots on    3 markets, avg CLV -1.51 pts, bookmaker chance changed +0.67 pts by kickoff
+  CLV longshot gap    -2 to 0:   616 snapshots on  155 markets, avg CLV -0.76 pts, bookmaker chance changed +0.00 pts by kickoff
+  CLV longshot gap    0 to +2:    50 snapshots on   22 markets, avg CLV +0.38 pts, bookmaker chance changed +0.11 pts by kickoff
+Strategy lab (flat 0.50 stakes):
+  live_rules            0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_1               11 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_2                0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  follow_wallets        5 bets,    3 settled,   3 won, return +79.9%, P/L   +1.20, CLV -1.11 pts (3)
+  whale_heavy           1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV -1.96 pts (1)
+  fade_wallets          2 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  favourite_value       0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  underdog_value       22 bets,    1 settled,   1 won, return +433.6%, P/L   +2.17, CLV +0.35 pts (1)
+  draw_value            1 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  random_control       41 bets,    4 settled,   4 won, return +207.7%, P/L   +4.15, CLV -1.30 pts (4)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   12 settled,   0 won, return -100.0%, P/L   -6.00, CLV -0.57 pts (12)
+
+=== 2026-12-10 12:45
+  3 wallets could not be checked
+86 games matched, 313 wallets holding them, 49 pass the record check, 80 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 2 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Philadelphia 76ers v Detroit Pistons: 76ers to win | edge -1.0 | wallets 6 for / 2 against
+  Los Angeles Lakers v Utah Jazz: Lakers to win | edge -2.1 | wallets 5 for / 2 against
+  Charlotte Hornets v New York Knicks: Knicks to win | edge -2.8 | wallets 5 for / 1 against
+  Golden State Warriors v Denver Nuggets: Warriors to win | edge -1.9 | wallets 4 for / 3 against
+  Milwaukee Bucks v Toronto Raptors: Raptors to win | edge -1.9 | wallets 4 for / 2 against
+  Hapoel Be'er Sheva v Juventus: NO on Juventus to win | edge -0.1 | wallets 3 for / 0 against
+  Dallas Mavericks v Portland Trail Blazers: Trail Blazers to win | edge -0.8 | wallets 3 for / 1 against
+  AC Milan v Sunderland: NO on AC Milan to win | edge -1.0 | wallets 3 for / 2 against
+  Golden State Warriors v Denver Nuggets: Nuggets to win | edge -1.6 | wallets 3 for / 4 against
+  Brooklyn Nets v New Orleans Pelicans: Pelicans to win | edge -1.9 | wallets 3 for / 0 against
+Paper bankroll: 25.00 (start 25, +0.00), 0.00 in open bets. 0 settled (0 won), 0.00 staked in total.
+0 picks logged, none finished yet.
+Snapshot scoring: 1204 markets seen, 193 graded, 0 waiting to resolve, 1011 not played yet
+  main: 30 graded. Brier Polymarket 0.2341 vs bookmaker/model 0.2317 (lower wins)
+    gap   -4 to -2:    5 markets,   0 won (Polymarket implied 2.4, book 2.3), return per $1 -100.0%
+    gap    -2 to 0:   24 markets,   8 won (Polymarket implied 7.6, book 7.6), return per $1 +1.8%
+    gap    0 to +2:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +433.7%
+    3+ vetted wallets: 9 markets, 2 won (implied 3.6), return per $1 -36.7%
+  longshot: 163 graded. Brier Polymarket 0.0741 vs bookmaker/model 0.0742 (lower wins)
+    gap   -4 to -2:    2 markets,   1 won (Polymarket implied 0.5, book 0.4), return per $1 +140.4%
+    gap    -2 to 0:  146 markets,  11 won (Polymarket implied 13.2, book 12.7), return per $1 -13.3%
+    gap    0 to +2:   15 markets,   1 won (Polymarket implied 1.1, book 1.2), return per $1 +27.3%
+  CLV main gap   -4 to -2:    84 snapshots on   12 markets, avg CLV -2.73 pts, bookmaker chance changed -0.00 pts by kickoff
+  CLV main gap    -2 to 0:   237 snapshots on   28 markets, avg CLV -1.12 pts, bookmaker chance changed +0.07 pts by kickoff
+  CLV main gap    0 to +2:     9 snapshots on    1 markets, avg CLV +2.42 pts, bookmaker chance changed +2.21 pts by kickoff
+  CLV longshot gap   -4 to -2:     7 snapshots on    3 markets, avg CLV -1.51 pts, bookmaker chance changed +0.67 pts by kickoff
+  CLV longshot gap    -2 to 0:   616 snapshots on  155 markets, avg CLV -0.76 pts, bookmaker chance changed +0.00 pts by kickoff
+  CLV longshot gap    0 to +2:    50 snapshots on   22 markets, avg CLV +0.38 pts, bookmaker chance changed +0.11 pts by kickoff
+Strategy lab (flat 0.50 stakes):
+  live_rules            0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_1               11 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_2                0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  follow_wallets        5 bets,    3 settled,   3 won, return +79.9%, P/L   +1.20, CLV -1.11 pts (3)
+  whale_heavy           2 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV -1.96 pts (1)
+  fade_wallets          2 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  favourite_value       0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  underdog_value       23 bets,    1 settled,   1 won, return +433.6%, P/L   +2.17, CLV +0.35 pts (1)
+  draw_value            1 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  random_control       41 bets,    4 settled,   4 won, return +207.7%, P/L   +4.15, CLV -1.30 pts (4)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   12 settled,   0 won, return -100.0%, P/L   -6.00, CLV -0.57 pts (12)
+
+=== 2026-12-10 14:45
+  3 wallets could not be checked
+86 games matched, 367 wallets holding them, 54 pass the record check, 84 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 7 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Philadelphia 76ers v Detroit Pistons: 76ers to win | edge -0.0 | wallets 6 for / 2 against
+  Charlotte Hornets v New York Knicks: Knicks to win | edge -2.8 | wallets 6 for / 1 against
+  Marseille v Celta Vigo: NO on Marseille to win | edge -3.3 | wallets 6 for / 1 against
+  Hapoel Be'er Sheva v Juventus: NO on Juventus to win | edge +1.0 | wallets 5 for / 0 against
+  AC Milan v Sunderland: NO on AC Milan to win | edge +0.0 | wallets 5 for / 2 against
+  Los Angeles Lakers v Utah Jazz: Lakers to win | edge -2.1 | wallets 5 for / 2 against
+  Golden State Warriors v Denver Nuggets: Warriors to win | edge -1.9 | wallets 4 for / 3 against
+  Milwaukee Bucks v Toronto Raptors: Raptors to win | edge -1.9 | wallets 4 for / 2 against
+  Dallas Mavericks v Portland Trail Blazers: Trail Blazers to win | edge +0.2 | wallets 3 for / 1 against
+  Golden State Warriors v Denver Nuggets: Nuggets to win | edge -1.6 | wallets 3 for / 4 against
+Paper bankroll: 25.00 (start 25, +0.00), 0.00 in open bets. 0 settled (0 won), 0.00 staked in total.
+0 picks logged, none finished yet.
+Snapshot scoring: 1206 markets seen, 193 graded, 0 waiting to resolve, 1013 not played yet
+  main: 30 graded. Brier Polymarket 0.2341 vs bookmaker/model 0.2317 (lower wins)
+    gap   -4 to -2:    5 markets,   0 won (Polymarket implied 2.4, book 2.3), return per $1 -100.0%
+    gap    -2 to 0:   24 markets,   8 won (Polymarket implied 7.6, book 7.6), return per $1 +1.8%
+    gap    0 to +2:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +433.7%
+    3+ vetted wallets: 9 markets, 2 won (implied 3.6), return per $1 -36.7%
+  longshot: 163 graded. Brier Polymarket 0.0741 vs bookmaker/model 0.0742 (lower wins)
+    gap   -4 to -2:    2 markets,   1 won (Polymarket implied 0.5, book 0.4), return per $1 +140.4%
+    gap    -2 to 0:  146 markets,  11 won (Polymarket implied 13.2, book 12.7), return per $1 -13.3%
+    gap    0 to +2:   15 markets,   1 won (Polymarket implied 1.1, book 1.2), return per $1 +27.3%
+  CLV main gap   -4 to -2:    84 snapshots on   12 markets, avg CLV -2.73 pts, bookmaker chance changed -0.00 pts by kickoff
+  CLV main gap    -2 to 0:   237 snapshots on   28 markets, avg CLV -1.12 pts, bookmaker chance changed +0.07 pts by kickoff
+  CLV main gap    0 to +2:     9 snapshots on    1 markets, avg CLV +2.42 pts, bookmaker chance changed +2.21 pts by kickoff
+  CLV longshot gap   -4 to -2:     7 snapshots on    3 markets, avg CLV -1.51 pts, bookmaker chance changed +0.67 pts by kickoff
+  CLV longshot gap    -2 to 0:   616 snapshots on  155 markets, avg CLV -0.76 pts, bookmaker chance changed +0.00 pts by kickoff
+  CLV longshot gap    0 to +2:    50 snapshots on   22 markets, avg CLV +0.38 pts, bookmaker chance changed +0.11 pts by kickoff
+Strategy lab (flat 0.50 stakes):
+  live_rules            0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_1               12 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_2                1 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  follow_wallets        7 bets,    3 settled,   3 won, return +79.9%, P/L   +1.20, CLV -1.11 pts (3)
+  whale_heavy           2 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV -1.96 pts (1)
+  fade_wallets          3 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  favourite_value       0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  underdog_value       24 bets,    1 settled,   1 won, return +433.6%, P/L   +2.17, CLV +0.35 pts (1)
+  draw_value            1 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  random_control       42 bets,    4 settled,   4 won, return +207.7%, P/L   +4.15, CLV -1.30 pts (4)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   12 settled,   0 won, return -100.0%, P/L   -6.00, CLV -0.57 pts (12)
+
+=== 2026-12-10 16:53
+  3 wallets could not be checked
+86 games matched, 470 wallets holding them, 67 pass the record check, 84 markets with their money
+2 picks pass the rules, 2 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 20 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Marseille v Celta Vigo: NO on Marseille to win | edge -8.3 | wallets 9 for / 1 against
+  Philadelphia 76ers v Detroit Pistons: 76ers to win | edge -2.0 | wallets 6 for / 2 against
+  Phoenix Suns v Oklahoma City Thunder: Thunder to win | edge -2.7 | wallets 6 for / 1 against
+  Charlotte Hornets v New York Knicks: Knicks to win | edge -2.8 | wallets 6 for / 1 against
+  AC Milan v Sunderland: NO on AC Milan to win | edge +0.0 | wallets 5 for / 2 against
+  Hapoel Be'er Sheva v Juventus: NO on Juventus to win | edge -0.1 | wallets 5 for / 1 against
+  Los Angeles Lakers v Utah Jazz: Lakers to win | edge -2.1 | wallets 5 for / 3 against
+  Jagiellonia Białystok v Crystal Palace: NO on Crystal Palace to win | edge -5.9 | wallets 5 for / 1 against
+  Anderlecht v TSG Hoffenheim: NO on Anderlecht to win | edge -6.3 | wallets 5 for / 2 against
+  Golden State Warriors v Denver Nuggets: Warriors to win | edge -0.9 | wallets 4 for / 3 against
+Paper bankroll: 25.00 (start 25, +0.00), 0.62 in open bets. 0 settled (0 won), 0.00 staked in total.
+2 picks logged, none finished yet.
+Snapshot scoring: 1206 markets seen, 193 graded, 0 waiting to resolve, 1013 not played yet
+  main: 30 graded. Brier Polymarket 0.2341 vs bookmaker/model 0.2317 (lower wins)
+    gap   -4 to -2:    5 markets,   0 won (Polymarket implied 2.4, book 2.3), return per $1 -100.0%
+    gap    -2 to 0:   24 markets,   8 won (Polymarket implied 7.6, book 7.6), return per $1 +1.8%
+    gap    0 to +2:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +433.7%
+    3+ vetted wallets: 9 markets, 2 won (implied 3.6), return per $1 -36.7%
+  longshot: 163 graded. Brier Polymarket 0.0741 vs bookmaker/model 0.0742 (lower wins)
+    gap   -4 to -2:    2 markets,   1 won (Polymarket implied 0.5, book 0.4), return per $1 +140.4%
+    gap    -2 to 0:  146 markets,  11 won (Polymarket implied 13.2, book 12.7), return per $1 -13.3%
+    gap    0 to +2:   15 markets,   1 won (Polymarket implied 1.1, book 1.2), return per $1 +27.3%
+  CLV main gap   -4 to -2:    84 snapshots on   12 markets, avg CLV -2.73 pts, bookmaker chance changed -0.00 pts by kickoff
+  CLV main gap    -2 to 0:   237 snapshots on   28 markets, avg CLV -1.12 pts, bookmaker chance changed +0.07 pts by kickoff
+  CLV main gap    0 to +2:     9 snapshots on    1 markets, avg CLV +2.42 pts, bookmaker chance changed +2.21 pts by kickoff
+  CLV longshot gap   -4 to -2:     7 snapshots on    3 markets, avg CLV -1.51 pts, bookmaker chance changed +0.67 pts by kickoff
+  CLV longshot gap    -2 to 0:   616 snapshots on  155 markets, avg CLV -0.76 pts, bookmaker chance changed +0.00 pts by kickoff
+  CLV longshot gap    0 to +2:    50 snapshots on   22 markets, avg CLV +0.38 pts, bookmaker chance changed +0.11 pts by kickoff
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_1               17 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  edge_2                6 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  follow_wallets        8 bets,    3 settled,   3 won, return +79.9%, P/L   +1.20, CLV -1.11 pts (3)
+  whale_heavy           2 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV -1.96 pts (1)
+  fade_wallets          5 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  favourite_value       5 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  underdog_value       24 bets,    1 settled,   1 won, return +433.6%, P/L   +2.17, CLV +0.35 pts (1)
+  draw_value            1 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  random_control       42 bets,    4 settled,   4 won, return +207.7%, P/L   +4.15, CLV -1.30 pts (4)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   12 settled,   0 won, return -100.0%, P/L   -6.00, CLV -0.57 pts (12)
+
+=== 2026-12-10 18:45
+  3 wallets could not be checked
+79 games matched, 433 wallets holding them, 69 pass the record check, 70 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 7 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  AC Milan v Sunderland: NO on AC Milan to win | edge -1.0 | wallets 7 for / 2 against
+  Charlotte Hornets v New York Knicks: Knicks to win | edge -2.8 | wallets 7 for / 1 against
+  Philadelphia 76ers v Detroit Pistons: 76ers to win | edge -1.0 | wallets 6 for / 2 against
+  Phoenix Suns v Oklahoma City Thunder: Thunder to win | edge -2.7 | wallets 6 for / 1 against
+  Golden State Warriors v Denver Nuggets: Warriors to win | edge +0.1 | wallets 5 for / 5 against
+  Bayer Leverkusen v Besiktas JK: Bayer Leverkusen to win | edge -1.5 | wallets 5 for / 1 against
+  Los Angeles Lakers v Utah Jazz: Lakers to win | edge -2.1 | wallets 5 for / 3 against
+  Golden State Warriors v Denver Nuggets: Nuggets to win | edge -3.6 | wallets 5 for / 5 against
+  Miami Heat v Cleveland Cavaliers: Heat to win | edge +0.4 | wallets 4 for / 1 against
+  Washington Wizards v Indiana Pacers: Wizards to win | edge -0.7 | wallets 4 for / 1 against
+Paper bankroll: 25.00 (start 25, +0.00), 0.62 in open bets. 0 settled (0 won), 0.00 staked in total.
+2 picks logged, none finished yet.
+Snapshot scoring: 1206 markets seen, 193 graded, 0 waiting to resolve, 1013 not played yet
+  main: 30 graded. Brier Polymarket 0.2341 vs bookmaker/model 0.2317 (lower wins)
+    gap   -4 to -2:    5 markets,   0 won (Polymarket implied 2.4, book 2.3), return per $1 -100.0%
+    gap    -2 to 0:   24 markets,   8 won (Polymarket implied 7.6, book 7.6), return per $1 +1.8%
+    gap    0 to +2:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +433.7%
+    3+ vetted wallets: 9 markets, 2 won (implied 3.6), return per $1 -36.7%
+  longshot: 163 graded. Brier Polymarket 0.0741 vs bookmaker/model 0.0742 (lower wins)
+    gap   -4 to -2:    2 markets,   1 won (Polymarket implied 0.5, book 0.4), return per $1 +140.4%
+    gap    -2 to 0:  146 markets,  11 won (Polymarket implied 13.2, book 12.7), return per $1 -13.3%
+    gap    0 to +2:   15 markets,   1 won (Polymarket implied 1.1, book 1.2), return per $1 +27.3%
+  CLV main gap   under -4:     7 snapshots on    2 markets, avg CLV -2.42 pts, bookmaker chance changed +1.77 pts by kickoff
+  CLV main gap   -4 to -2:   174 snapshots on   22 markets, avg CLV -3.03 pts, bookmaker chance changed -0.33 pts by kickoff
+  CLV main gap    -2 to 0:   466 snapshots on   48 markets, avg CLV -1.06 pts, bookmaker chance changed +0.17 pts by kickoff
+  CLV main gap    0 to +2:    39 snapshots on    4 markets, avg CLV +0.53 pts, bookmaker chance changed +0.38 pts by kickoff
+  CLV longshot gap   -4 to -2:    32 snapshots on   13 markets, avg CLV -2.02 pts, bookmaker chance changed +0.23 pts by kickoff
+  CLV longshot gap    -2 to 0:  1472 snapshots on  249 markets, avg CLV -0.85 pts, bookmaker chance changed -0.00 pts by kickoff
+  CLV longshot gap    0 to +2:    82 snapshots on   35 markets, avg CLV +0.28 pts, bookmaker chance changed +0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV +3.98 pts (2)
+  edge_1               18 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV +2.90 pts (6)
+  edge_2                6 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV +3.27 pts (5)
+  follow_wallets        9 bets,    3 settled,   3 won, return +79.9%, P/L   +1.20, CLV +0.13 pts (5)
+  whale_heavy           3 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV -1.96 pts (1)
+  fade_wallets          7 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV +1.14 pts (2)
+  favourite_value       6 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV +1.52 pts (4)
+  underdog_value       25 bets,    1 settled,   1 won, return +433.6%, P/L   +2.17, CLV +0.17 pts (4)
+  draw_value            1 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  random_control       42 bets,    4 settled,   4 won, return +207.7%, P/L   +4.15, CLV -2.17 pts (6)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   12 settled,   0 won, return -100.0%, P/L   -6.00, CLV -0.77 pts (18)
+
+=== 2026-12-10 20:45
+  odds api: soccer_spain_la_liga refreshed (h2h), 473.0 credits left, next in ~7.9 h
+  odds api: soccer_germany_bundesliga refreshed (h2h), 472.0 credits left, next in ~7.9 h
+  odds api: soccer_italy_serie_a refreshed (h2h), 471.0 credits left, next in ~7.9 h
+  odds api: soccer_france_ligue_one refreshed (h2h), 470.0 credits left, next in ~7.9 h
+  odds api: basketball_nba refreshed (h2h), 469.0 credits left, next in ~7.9 h
+  odds api: icehockey_nhl refreshed (h2h), 468.0 credits left, next in ~7.9 h
+  odds api: americanfootball_nfl refreshed (h2h), 467.0 credits left, next in ~7.9 h
+  1 wallets could not be checked
+77 games matched, 379 wallets holding them, 59 pass the record check, 67 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 1 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Charlotte Hornets v New York Knicks: Knicks to win | edge -2.7 | wallets 7 for / 1 against
+  Phoenix Suns v Oklahoma City Thunder: Thunder to win | edge -2.0 | wallets 6 for / 1 against
+  Philadelphia 76ers v Detroit Pistons: 76ers to win | edge -2.7 | wallets 6 for / 2 against
+  Golden State Warriors v Denver Nuggets: Nuggets to win | edge -1.0 | wallets 5 for / 5 against
+  Los Angeles Lakers v Utah Jazz: Lakers to win | edge -1.1 | wallets 5 for / 3 against
+  Golden State Warriors v Denver Nuggets: Warriors to win | edge -2.4 | wallets 5 for / 5 against
+  Milwaukee Bucks v Toronto Raptors: Raptors to win | edge -1.1 | wallets 4 for / 2 against
+  Miami Heat v Cleveland Cavaliers: Heat to win | edge -1.3 | wallets 4 for / 1 against
+  Brooklyn Nets v New Orleans Pelicans: Pelicans to win | edge -1.7 | wallets 4 for / 0 against
+  Washington Wizards v Indiana Pacers: Wizards to win | edge -2.6 | wallets 4 for / 1 against
+Paper bankroll: 25.00 (start 25, +0.00), 0.62 in open bets. 0 settled (0 won), 0.00 staked in total.
+2 picks logged, none finished yet.
+Snapshot scoring: 1210 markets seen, 193 graded, 0 waiting to resolve, 1017 not played yet
+  main: 30 graded. Brier Polymarket 0.2341 vs bookmaker/model 0.2317 (lower wins)
+    gap   -4 to -2:    5 markets,   0 won (Polymarket implied 2.4, book 2.3), return per $1 -100.0%
+    gap    -2 to 0:   24 markets,   8 won (Polymarket implied 7.6, book 7.6), return per $1 +1.8%
+    gap    0 to +2:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +433.7%
+    3+ vetted wallets: 9 markets, 2 won (implied 3.6), return per $1 -36.7%
+  longshot: 163 graded. Brier Polymarket 0.0741 vs bookmaker/model 0.0742 (lower wins)
+    gap   -4 to -2:    2 markets,   1 won (Polymarket implied 0.5, book 0.4), return per $1 +140.4%
+    gap    -2 to 0:  146 markets,  11 won (Polymarket implied 13.2, book 12.7), return per $1 -13.3%
+    gap    0 to +2:   15 markets,   1 won (Polymarket implied 1.1, book 1.2), return per $1 +27.3%
+  CLV main gap   under -4:     7 snapshots on    2 markets, avg CLV -2.42 pts, bookmaker chance changed +1.77 pts by kickoff
+  CLV main gap   -4 to -2:   281 snapshots on   29 markets, avg CLV -2.95 pts, bookmaker chance changed -0.26 pts by kickoff
+  CLV main gap    -2 to 0:   561 snapshots on   57 markets, avg CLV -1.08 pts, bookmaker chance changed +0.10 pts by kickoff
+  CLV main gap    0 to +2:    60 snapshots on    8 markets, avg CLV +0.82 pts, bookmaker chance changed +0.58 pts by kickoff
+  CLV longshot gap   under -4:     1 snapshots on    1 markets, avg CLV -3.44 pts, bookmaker chance changed +2.02 pts by kickoff
+  CLV longshot gap   -4 to -2:   128 snapshots on   35 markets, avg CLV -1.89 pts, bookmaker chance changed +0.52 pts by kickoff
+  CLV longshot gap    -2 to 0:  2131 snapshots on  329 markets, avg CLV -0.95 pts, bookmaker chance changed -0.05 pts by kickoff
+  CLV longshot gap    0 to +2:   134 snapshots on   45 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV +3.98 pts (2)
+  edge_1               18 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV +2.90 pts (6)
+  edge_2                6 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV +3.27 pts (5)
+  follow_wallets        9 bets,    3 settled,   3 won, return +79.9%, P/L   +1.20, CLV -0.13 pts (7)
+  whale_heavy           3 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV -1.75 pts (2)
+  fade_wallets          7 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV -0.22 pts (4)
+  favourite_value       6 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV +1.28 pts (5)
+  underdog_value       25 bets,    1 settled,   1 won, return +433.6%, P/L   +2.17, CLV +0.17 pts (10)
+  draw_value            1 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV +0.13 pts (1)
+  random_control       43 bets,    4 settled,   4 won, return +207.7%, P/L   +4.15, CLV -2.17 pts (6)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   12 settled,   0 won, return -100.0%, P/L   -6.00, CLV -1.21 pts (34)
+
+=== 2026-12-10 22:45
+  1 wallets could not be checked
+77 games matched, 452 wallets holding them, 71 pass the record check, 68 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 0 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Miami Heat v Cleveland Cavaliers: Heat to win | edge -0.3 | wallets 12 for / 2 against
+  Golden State Warriors v Denver Nuggets: Warriors to win | edge -1.4 | wallets 7 for / 5 against
+  Charlotte Hornets v New York Knicks: Knicks to win | edge -1.8 | wallets 7 for / 2 against
+  Philadelphia 76ers v Detroit Pistons: 76ers to win | edge -2.7 | wallets 7 for / 2 against
+  Phoenix Suns v Oklahoma City Thunder: Thunder to win | edge -2.0 | wallets 6 for / 3 against
+  Los Angeles Lakers v Utah Jazz: Lakers to win | edge -1.1 | wallets 5 for / 2 against
+  Golden State Warriors v Denver Nuggets: Nuggets to win | edge -2.0 | wallets 5 for / 7 against
+  Milwaukee Bucks v Toronto Raptors: Raptors to win | edge -1.1 | wallets 4 for / 2 against
+  Brooklyn Nets v New Orleans Pelicans: Pelicans to win | edge -1.7 | wallets 4 for / 1 against
+  Washington Wizards v Indiana Pacers: Wizards to win | edge -2.6 | wallets 4 for / 3 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1210 markets seen, 311 graded, 0 waiting to resolve, 899 not played yet
+  main: 53 graded. Brier Polymarket 0.2137 vs bookmaker/model 0.2153 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   12 markets,   4 won (Polymarket implied 5.6, book 5.4), return per $1 -17.1%
+    gap    -2 to 0:   35 markets,  11 won (Polymarket implied 10.4, book 10.4), return per $1 -5.5%
+    gap    0 to +2:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +433.7%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 9 markets, 2 won (implied 3.6), return per $1 -36.7%
+  longshot: 258 graded. Brier Polymarket 0.0806 vs bookmaker/model 0.0807 (lower wins)
+    gap   -4 to -2:    3 markets,   1 won (Polymarket implied 0.6, book 0.6), return per $1 +60.3%
+    gap    -2 to 0:  236 markets,  22 won (Polymarket implied 21.7, book 20.7), return per $1 -7.6%
+    gap    0 to +2:   19 markets,   1 won (Polymarket implied 1.5, book 1.6), return per $1 +0.5%
+  CLV main gap   under -4:     7 snapshots on    2 markets, avg CLV -2.42 pts, bookmaker chance changed +1.77 pts by kickoff
+  CLV main gap   -4 to -2:   281 snapshots on   29 markets, avg CLV -2.95 pts, bookmaker chance changed -0.26 pts by kickoff
+  CLV main gap    -2 to 0:   561 snapshots on   57 markets, avg CLV -1.08 pts, bookmaker chance changed +0.10 pts by kickoff
+  CLV main gap    0 to +2:    60 snapshots on    8 markets, avg CLV +0.82 pts, bookmaker chance changed +0.58 pts by kickoff
+  CLV longshot gap   under -4:     1 snapshots on    1 markets, avg CLV -3.44 pts, bookmaker chance changed +2.02 pts by kickoff
+  CLV longshot gap   -4 to -2:   128 snapshots on   35 markets, avg CLV -1.89 pts, bookmaker chance changed +0.52 pts by kickoff
+  CLV longshot gap    -2 to 0:  2131 snapshots on  329 markets, avg CLV -0.95 pts, bookmaker chance changed -0.05 pts by kickoff
+  CLV longshot gap    0 to +2:   134 snapshots on   45 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               18 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.90 pts (6)
+  edge_2                6 bets,    5 settled,   1 won, return -70.2%, P/L   -1.76, CLV +3.27 pts (5)
+  follow_wallets        9 bets,    5 settled,   3 won, return +8.0%, P/L   +0.20, CLV -0.13 pts (7)
+  whale_heavy           3 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV -1.75 pts (2)
+  fade_wallets          7 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV -0.22 pts (4)
+  favourite_value       6 bets,    4 settled,   2 won, return -31.1%, P/L   -0.62, CLV +1.28 pts (5)
+  underdog_value       25 bets,    4 settled,   1 won, return +33.4%, P/L   +0.67, CLV +0.17 pts (10)
+  draw_value            1 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV +0.13 pts (1)
+  random_control       43 bets,    6 settled,   5 won, return +172.1%, P/L   +5.16, CLV -2.17 pts (6)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   18 settled,   1 won, return -51.6%, P/L   -4.65, CLV -1.21 pts (34)
+
+=== 2026-12-11 01:43
+  1 wallets could not be checked
+63 games matched, 322 wallets holding them, 58 pass the record check, 52 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 3 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Phoenix Suns v Oklahoma City Thunder: Thunder to win | edge -2.0 | wallets 9 for / 3 against
+  Golden State Warriors v Denver Nuggets: Warriors to win | edge -1.4 | wallets 7 for / 6 against
+  Golden State Warriors v Denver Nuggets: Nuggets to win | edge -2.0 | wallets 6 for / 7 against
+  Los Angeles Lakers v Utah Jazz: Lakers to win | edge -0.1 | wallets 5 for / 4 against
+  Vancouver Canucks v Nashville Predators: Predators to win | edge -0.6 | wallets 4 for / 1 against
+  Los Angeles Lakers v Utah Jazz: Jazz to win | edge -3.0 | wallets 4 for / 5 against
+  Utah Mammoth v St Louis Blues: Blues to win | edge +1.5 | wallets 3 for / 1 against
+  Los Angeles Clippers v Houston Rockets: Clippers to win | edge +0.2 | wallets 3 for / 2 against
+  Elche CF v Sevilla: NO on Sevilla to win | edge -1.2 | wallets 3 for / 0 against
+  Phoenix Suns v Oklahoma City Thunder: Suns to win | edge -1.4 | wallets 3 for / 9 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1215 markets seen, 410 graded, 0 waiting to resolve, 805 not played yet
+  main: 65 graded. Brier Polymarket 0.1976 vs bookmaker/model 0.1994 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   14 markets,   6 won (Polymarket implied 6.6, book 6.4), return per $1 -1.4%
+    gap    -2 to 0:   43 markets,  12 won (Polymarket implied 13.2, book 13.1), return per $1 -19.8%
+    gap    0 to +2:    3 markets,   2 won (Polymarket implied 1.2, book 1.3), return per $1 +117.3%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 10 markets, 3 won (implied 4.3), return per $1 -28.7%
+  longshot: 345 graded. Brier Polymarket 0.0844 vs bookmaker/model 0.0849 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   13 markets,   5 won (Polymarket implied 2.5, book 2.2), return per $1 +128.5%
+    gap    -2 to 0:  306 markets,  28 won (Polymarket implied 28.7, book 27.4), return per $1 -13.0%
+    gap    0 to +2:   25 markets,   1 won (Polymarket implied 1.9, book 2.0), return per $1 -23.6%
+  CLV main gap   under -4:    13 snapshots on    4 markets, avg CLV -3.73 pts, bookmaker chance changed +0.68 pts by kickoff
+  CLV main gap   -4 to -2:   386 snapshots on   45 markets, avg CLV -2.83 pts, bookmaker chance changed -0.13 pts by kickoff
+  CLV main gap    -2 to 0:   703 snapshots on   74 markets, avg CLV -1.19 pts, bookmaker chance changed +0.01 pts by kickoff
+  CLV main gap    0 to +2:    83 snapshots on   15 markets, avg CLV -0.06 pts, bookmaker chance changed -0.31 pts by kickoff
+  CLV longshot gap   under -4:     1 snapshots on    1 markets, avg CLV -3.44 pts, bookmaker chance changed +2.02 pts by kickoff
+  CLV longshot gap   -4 to -2:   128 snapshots on   35 markets, avg CLV -1.89 pts, bookmaker chance changed +0.52 pts by kickoff
+  CLV longshot gap    -2 to 0:  2131 snapshots on  329 markets, avg CLV -0.95 pts, bookmaker chance changed -0.05 pts by kickoff
+  CLV longshot gap    0 to +2:   134 snapshots on   45 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               20 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.59 pts (8)
+  edge_2                6 bets,    5 settled,   1 won, return -70.2%, P/L   -1.76, CLV +3.27 pts (5)
+  follow_wallets        9 bets,    7 settled,   4 won, return -2.5%, P/L   -0.09, CLV -0.82 pts (9)
+  whale_heavy           3 bets,    2 settled,   1 won, return -28.6%, P/L   -0.29, CLV -1.75 pts (2)
+  fade_wallets          7 bets,    4 settled,   0 won, return -100.0%, P/L   -2.00, CLV -0.00 pts (6)
+  favourite_value       6 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       27 bets,   10 settled,   2 won, return -2.9%, P/L   -0.14, CLV +0.08 pts (12)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       44 bets,    6 settled,   5 won, return +172.1%, P/L   +5.16, CLV -2.20 pts (7)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   34 settled,   5 won, return +20.7%, P/L   +3.53, CLV -1.21 pts (34)
+
+=== 2026-12-11 08:06
+  odds api: soccer_epl refreshed (h2h), 466.0 credits left, next in ~8.0 h
+  odds api: soccer_spain_la_liga refreshed (h2h), 465.0 credits left, next in ~8.0 h
+  odds api: soccer_germany_bundesliga refreshed (h2h), 464.0 credits left, next in ~8.0 h
+  odds api: soccer_italy_serie_a refreshed (h2h), 463.0 credits left, next in ~8.0 h
+  odds api: soccer_france_ligue_one refreshed (h2h), 462.0 credits left, next in ~8.0 h
+  odds api: basketball_nba refreshed (h2h), 461.0 credits left, next in ~8.0 h
+  odds api: icehockey_nhl refreshed (h2h), 460.0 credits left, next in ~8.0 h
+  1 wallets could not be checked
+65 games matched, 222 wallets holding them, 36 pass the record check, 54 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 1 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Udinese v Frosinone: NO on Frosinone to win | edge +0.3 | wallets 4 for / 1 against
+  Boston Celtics v San Antonio Spurs: Celtics to win | edge -0.7 | wallets 4 for / 4 against
+  Boston Celtics v San Antonio Spurs: Spurs to win | edge -2.8 | wallets 4 for / 4 against
+  Elche CF v Sevilla: NO on Sevilla to win | edge -1.6 | wallets 3 for / 0 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -2.8 | wallets 3 for / 2 against
+  Detroit Lions v Tennessee Titans: Titans to win | edge +0.2 | wallets 2 for / 3 against
+  Philadelphia Eagles v Indianapolis Colts: Eagles to win | edge -0.8 | wallets 2 for / 0 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.9 | wallets 2 for / 1 against
+  New York Jets v Denver Broncos: Jets to win | edge -1.3 | wallets 2 for / 2 against
+  Hamburger SV v FC Schalke 04: NO on Hamburger SV to win | edge -1.9 | wallets 2 for / 1 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1215 markets seen, 435 graded, 0 waiting to resolve, 780 not played yet
+  main: 89 graded. Brier Polymarket 0.2152 vs bookmaker/model 0.2170 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   23 markets,  11 won (Polymarket implied 12.1, book 11.7), return per $1 -3.1%
+    gap    -2 to 0:   55 markets,  19 won (Polymarket implied 18.9, book 18.9), return per $1 -7.9%
+    gap    0 to +2:    6 markets,   3 won (Polymarket implied 2.5, book 2.6), return per $1 +53.5%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 23 markets, 10 won (implied 10.9), return per $1 -2.9%
+  longshot: 346 graded. Brier Polymarket 0.0846 vs bookmaker/model 0.0851 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   14 markets,   6 won (Polymarket implied 3.1, book 2.8), return per $1 +123.8%
+    gap    -2 to 0:  306 markets,  28 won (Polymarket implied 28.7, book 27.4), return per $1 -13.0%
+    gap    0 to +2:   25 markets,   1 won (Polymarket implied 1.9, book 2.0), return per $1 -23.6%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    19 snapshots on    6 markets, avg CLV -3.42 pts, bookmaker chance changed +1.22 pts by kickoff
+  CLV main gap   -4 to -2:   439 snapshots on   52 markets, avg CLV -2.64 pts, bookmaker chance changed +0.05 pts by kickoff
+  CLV main gap    -2 to 0:   746 snapshots on   81 markets, avg CLV -1.19 pts, bookmaker chance changed +0.01 pts by kickoff
+  CLV main gap    0 to +2:    88 snapshots on   17 markets, avg CLV -0.07 pts, bookmaker chance changed -0.34 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   139 snapshots on   36 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2137 snapshots on  330 markets, avg CLV -0.96 pts, bookmaker chance changed -0.05 pts by kickoff
+  CLV longshot gap    0 to +2:   134 snapshots on   45 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               20 bets,   11 settled,   2 won, return -61.3%, P/L   -3.37, CLV +2.00 pts (11)
+  edge_2                6 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets        9 bets,    9 settled,   5 won, return -7.1%, P/L   -0.32, CLV -0.82 pts (9)
+  whale_heavy           3 bets,    3 settled,   2 won, return +12.6%, P/L   +0.19, CLV -2.99 pts (3)
+  fade_wallets          7 bets,    7 settled,   1 won, return -60.5%, P/L   -2.12, CLV -0.20 pts (7)
+  favourite_value       6 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       28 bets,   14 settled,   4 won, return +31.2%, P/L   +2.19, CLV +0.12 pts (14)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       44 bets,    7 settled,   5 won, return +133.2%, P/L   +4.66, CLV -2.20 pts (7)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   34 settled,   5 won, return +20.7%, P/L   +3.53, CLV -1.21 pts (34)
+
+=== 2026-12-11 09:45
+  1 wallets could not be checked
+65 games matched, 233 wallets holding them, 38 pass the record check, 55 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 0 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Udinese v Frosinone: NO on Frosinone to win | edge +0.3 | wallets 4 for / 1 against
+  Boston Celtics v San Antonio Spurs: Celtics to win | edge -0.7 | wallets 4 for / 4 against
+  Boston Celtics v San Antonio Spurs: Spurs to win | edge -2.8 | wallets 4 for / 4 against
+  Elche CF v Sevilla: NO on Sevilla to win | edge -1.6 | wallets 3 for / 0 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -2.8 | wallets 3 for / 2 against
+  Detroit Lions v Tennessee Titans: Titans to win | edge +0.2 | wallets 2 for / 3 against
+  Philadelphia Eagles v Indianapolis Colts: Eagles to win | edge -0.8 | wallets 2 for / 0 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.9 | wallets 2 for / 1 against
+  New York Jets v Denver Broncos: Jets to win | edge -1.3 | wallets 2 for / 2 against
+  Hamburger SV v FC Schalke 04: NO on Hamburger SV to win | edge -1.9 | wallets 2 for / 1 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1215 markets seen, 435 graded, 0 waiting to resolve, 780 not played yet
+  main: 89 graded. Brier Polymarket 0.2152 vs bookmaker/model 0.2170 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   23 markets,  11 won (Polymarket implied 12.1, book 11.7), return per $1 -3.1%
+    gap    -2 to 0:   55 markets,  19 won (Polymarket implied 18.9, book 18.9), return per $1 -7.9%
+    gap    0 to +2:    6 markets,   3 won (Polymarket implied 2.5, book 2.6), return per $1 +53.5%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 23 markets, 10 won (implied 10.9), return per $1 -2.9%
+  longshot: 346 graded. Brier Polymarket 0.0846 vs bookmaker/model 0.0851 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   14 markets,   6 won (Polymarket implied 3.1, book 2.8), return per $1 +123.8%
+    gap    -2 to 0:  306 markets,  28 won (Polymarket implied 28.7, book 27.4), return per $1 -13.0%
+    gap    0 to +2:   25 markets,   1 won (Polymarket implied 1.9, book 2.0), return per $1 -23.6%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    19 snapshots on    6 markets, avg CLV -3.42 pts, bookmaker chance changed +1.22 pts by kickoff
+  CLV main gap   -4 to -2:   439 snapshots on   52 markets, avg CLV -2.64 pts, bookmaker chance changed +0.05 pts by kickoff
+  CLV main gap    -2 to 0:   746 snapshots on   81 markets, avg CLV -1.19 pts, bookmaker chance changed +0.01 pts by kickoff
+  CLV main gap    0 to +2:    88 snapshots on   17 markets, avg CLV -0.07 pts, bookmaker chance changed -0.34 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   139 snapshots on   36 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2137 snapshots on  330 markets, avg CLV -0.96 pts, bookmaker chance changed -0.05 pts by kickoff
+  CLV longshot gap    0 to +2:   134 snapshots on   45 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               20 bets,   11 settled,   2 won, return -61.3%, P/L   -3.37, CLV +2.00 pts (11)
+  edge_2                6 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets        9 bets,    9 settled,   5 won, return -7.1%, P/L   -0.32, CLV -0.82 pts (9)
+  whale_heavy           3 bets,    3 settled,   2 won, return +12.6%, P/L   +0.19, CLV -2.99 pts (3)
+  fade_wallets          7 bets,    7 settled,   1 won, return -60.5%, P/L   -2.12, CLV -0.20 pts (7)
+  favourite_value       6 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       28 bets,   14 settled,   4 won, return +31.2%, P/L   +2.19, CLV +0.12 pts (14)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       44 bets,    7 settled,   5 won, return +133.2%, P/L   +4.66, CLV -2.20 pts (7)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   34 settled,   5 won, return +20.7%, P/L   +3.53, CLV -1.21 pts (34)
+
+=== 2026-12-11 11:45
+  1 wallets could not be checked
+65 games matched, 251 wallets holding them, 38 pass the record check, 58 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 2 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Elche CF v Sevilla: NO on Elche CF to win | edge -1.9 | wallets 5 for / 0 against
+  Udinese v Frosinone: NO on Frosinone to win | edge +0.3 | wallets 4 for / 1 against
+  Boston Celtics v San Antonio Spurs: Spurs to win | edge -0.8 | wallets 4 for / 4 against
+  Boston Celtics v San Antonio Spurs: Celtics to win | edge -2.7 | wallets 4 for / 4 against
+  Elche CF v Sevilla: NO on Sevilla to win | edge -1.6 | wallets 3 for / 0 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -2.8 | wallets 3 for / 2 against
+  Detroit Lions v Tennessee Titans: Titans to win | edge +0.2 | wallets 2 for / 3 against
+  Philadelphia Eagles v Indianapolis Colts: Eagles to win | edge -0.8 | wallets 2 for / 0 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.9 | wallets 2 for / 1 against
+  New York Jets v Denver Broncos: Jets to win | edge -1.3 | wallets 2 for / 2 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1215 markets seen, 435 graded, 0 waiting to resolve, 780 not played yet
+  main: 89 graded. Brier Polymarket 0.2152 vs bookmaker/model 0.2170 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   23 markets,  11 won (Polymarket implied 12.1, book 11.7), return per $1 -3.1%
+    gap    -2 to 0:   55 markets,  19 won (Polymarket implied 18.9, book 18.9), return per $1 -7.9%
+    gap    0 to +2:    6 markets,   3 won (Polymarket implied 2.5, book 2.6), return per $1 +53.5%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 23 markets, 10 won (implied 10.9), return per $1 -2.9%
+  longshot: 346 graded. Brier Polymarket 0.0846 vs bookmaker/model 0.0851 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   14 markets,   6 won (Polymarket implied 3.1, book 2.8), return per $1 +123.8%
+    gap    -2 to 0:  306 markets,  28 won (Polymarket implied 28.7, book 27.4), return per $1 -13.0%
+    gap    0 to +2:   25 markets,   1 won (Polymarket implied 1.9, book 2.0), return per $1 -23.6%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    19 snapshots on    6 markets, avg CLV -3.42 pts, bookmaker chance changed +1.22 pts by kickoff
+  CLV main gap   -4 to -2:   439 snapshots on   52 markets, avg CLV -2.64 pts, bookmaker chance changed +0.05 pts by kickoff
+  CLV main gap    -2 to 0:   746 snapshots on   81 markets, avg CLV -1.19 pts, bookmaker chance changed +0.01 pts by kickoff
+  CLV main gap    0 to +2:    88 snapshots on   17 markets, avg CLV -0.07 pts, bookmaker chance changed -0.34 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   139 snapshots on   36 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2137 snapshots on  330 markets, avg CLV -0.96 pts, bookmaker chance changed -0.05 pts by kickoff
+  CLV longshot gap    0 to +2:   134 snapshots on   45 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               20 bets,   11 settled,   2 won, return -61.3%, P/L   -3.37, CLV +2.00 pts (11)
+  edge_2                6 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       10 bets,    9 settled,   5 won, return -7.1%, P/L   -0.32, CLV -0.82 pts (9)
+  whale_heavy           3 bets,    3 settled,   2 won, return +12.6%, P/L   +0.19, CLV -2.99 pts (3)
+  fade_wallets          8 bets,    7 settled,   1 won, return -60.5%, P/L   -2.12, CLV -0.20 pts (7)
+  favourite_value       6 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       28 bets,   14 settled,   4 won, return +31.2%, P/L   +2.19, CLV +0.12 pts (14)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       44 bets,    7 settled,   5 won, return +133.2%, P/L   +4.66, CLV -2.20 pts (7)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   34 settled,   5 won, return +20.7%, P/L   +3.53, CLV -1.21 pts (34)
+
+=== 2026-12-11 13:45
+  1 wallets could not be checked
+65 games matched, 274 wallets holding them, 39 pass the record check, 64 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 10 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Boston Celtics v San Antonio Spurs: Spurs to win | edge +0.2 | wallets 5 for / 2 against
+  Elche CF v Sevilla: NO on Elche CF to win | edge -0.9 | wallets 5 for / 0 against
+  Udinese v Frosinone: NO on Frosinone to win | edge +0.3 | wallets 4 for / 1 against
+  Elche CF v Sevilla: NO on Sevilla to win | edge -1.6 | wallets 3 for / 0 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -2.8 | wallets 3 for / 2 against
+  Detroit Lions v Tennessee Titans: Titans to win | edge +0.2 | wallets 2 for / 3 against
+  Philadelphia Eagles v Indianapolis Colts: Eagles to win | edge -0.8 | wallets 2 for / 0 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.9 | wallets 2 for / 1 against
+  New York Jets v Denver Broncos: Jets to win | edge -1.3 | wallets 2 for / 2 against
+  Hamburger SV v FC Schalke 04: NO on Hamburger SV to win | edge -1.9 | wallets 2 for / 1 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1216 markets seen, 435 graded, 0 waiting to resolve, 781 not played yet
+  main: 89 graded. Brier Polymarket 0.2152 vs bookmaker/model 0.2170 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   23 markets,  11 won (Polymarket implied 12.1, book 11.7), return per $1 -3.1%
+    gap    -2 to 0:   55 markets,  19 won (Polymarket implied 18.9, book 18.9), return per $1 -7.9%
+    gap    0 to +2:    6 markets,   3 won (Polymarket implied 2.5, book 2.6), return per $1 +53.5%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 23 markets, 10 won (implied 10.9), return per $1 -2.9%
+  longshot: 346 graded. Brier Polymarket 0.0846 vs bookmaker/model 0.0851 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   14 markets,   6 won (Polymarket implied 3.1, book 2.8), return per $1 +123.8%
+    gap    -2 to 0:  306 markets,  28 won (Polymarket implied 28.7, book 27.4), return per $1 -13.0%
+    gap    0 to +2:   25 markets,   1 won (Polymarket implied 1.9, book 2.0), return per $1 -23.6%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    19 snapshots on    6 markets, avg CLV -3.42 pts, bookmaker chance changed +1.22 pts by kickoff
+  CLV main gap   -4 to -2:   439 snapshots on   52 markets, avg CLV -2.64 pts, bookmaker chance changed +0.05 pts by kickoff
+  CLV main gap    -2 to 0:   746 snapshots on   81 markets, avg CLV -1.19 pts, bookmaker chance changed +0.01 pts by kickoff
+  CLV main gap    0 to +2:    88 snapshots on   17 markets, avg CLV -0.07 pts, bookmaker chance changed -0.34 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   139 snapshots on   36 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2137 snapshots on  330 markets, avg CLV -0.96 pts, bookmaker chance changed -0.05 pts by kickoff
+  CLV longshot gap    0 to +2:   134 snapshots on   45 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               23 bets,   11 settled,   2 won, return -61.3%, P/L   -3.37, CLV +2.00 pts (11)
+  edge_2                7 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       11 bets,    9 settled,   5 won, return -7.1%, P/L   -0.32, CLV -0.82 pts (9)
+  whale_heavy           3 bets,    3 settled,   2 won, return +12.6%, P/L   +0.19, CLV -2.99 pts (3)
+  fade_wallets          8 bets,    7 settled,   1 won, return -60.5%, P/L   -2.12, CLV -0.20 pts (7)
+  favourite_value      11 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       28 bets,   14 settled,   4 won, return +31.2%, P/L   +2.19, CLV +0.12 pts (14)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       44 bets,    7 settled,   5 won, return +133.2%, P/L   +4.66, CLV -2.20 pts (7)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   34 settled,   5 won, return +20.7%, P/L   +3.53, CLV -1.21 pts (34)
+
+=== 2026-12-11 15:45
+  1 wallets could not be checked
+65 games matched, 311 wallets holding them, 43 pass the record check, 68 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 2 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Elche CF v Sevilla: NO on Elche CF to win | edge -1.9 | wallets 7 for / 0 against
+  Boston Celtics v San Antonio Spurs: Spurs to win | edge -0.8 | wallets 6 for / 2 against
+  Udinese v Frosinone: NO on Frosinone to win | edge -0.7 | wallets 5 for / 1 against
+  Elche CF v Sevilla: NO on Sevilla to win | edge -0.6 | wallets 4 for / 1 against
+  Liverpool v Leeds United: NO on Liverpool to win | edge -1.8 | wallets 3 for / 1 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -3.8 | wallets 3 for / 2 against
+  Detroit Lions v Tennessee Titans: Titans to win | edge +1.3 | wallets 2 for / 3 against
+  Philadelphia Eagles v Indianapolis Colts: Eagles to win | edge -0.8 | wallets 2 for / 0 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.9 | wallets 2 for / 1 against
+  New York Jets v Denver Broncos: Jets to win | edge -1.3 | wallets 2 for / 2 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1216 markets seen, 435 graded, 0 waiting to resolve, 781 not played yet
+  main: 89 graded. Brier Polymarket 0.2152 vs bookmaker/model 0.2170 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   23 markets,  11 won (Polymarket implied 12.1, book 11.7), return per $1 -3.1%
+    gap    -2 to 0:   55 markets,  19 won (Polymarket implied 18.9, book 18.9), return per $1 -7.9%
+    gap    0 to +2:    6 markets,   3 won (Polymarket implied 2.5, book 2.6), return per $1 +53.5%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 23 markets, 10 won (implied 10.9), return per $1 -2.9%
+  longshot: 346 graded. Brier Polymarket 0.0846 vs bookmaker/model 0.0851 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   14 markets,   6 won (Polymarket implied 3.1, book 2.8), return per $1 +123.8%
+    gap    -2 to 0:  306 markets,  28 won (Polymarket implied 28.7, book 27.4), return per $1 -13.0%
+    gap    0 to +2:   25 markets,   1 won (Polymarket implied 1.9, book 2.0), return per $1 -23.6%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    19 snapshots on    6 markets, avg CLV -3.42 pts, bookmaker chance changed +1.22 pts by kickoff
+  CLV main gap   -4 to -2:   439 snapshots on   52 markets, avg CLV -2.64 pts, bookmaker chance changed +0.05 pts by kickoff
+  CLV main gap    -2 to 0:   746 snapshots on   81 markets, avg CLV -1.19 pts, bookmaker chance changed +0.01 pts by kickoff
+  CLV main gap    0 to +2:    88 snapshots on   17 markets, avg CLV -0.07 pts, bookmaker chance changed -0.34 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   139 snapshots on   36 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2137 snapshots on  330 markets, avg CLV -0.96 pts, bookmaker chance changed -0.05 pts by kickoff
+  CLV longshot gap    0 to +2:   134 snapshots on   45 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               24 bets,   11 settled,   2 won, return -61.3%, P/L   -3.37, CLV +2.00 pts (11)
+  edge_2                7 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       12 bets,    9 settled,   5 won, return -7.1%, P/L   -0.32, CLV -0.82 pts (9)
+  whale_heavy           3 bets,    3 settled,   2 won, return +12.6%, P/L   +0.19, CLV -2.99 pts (3)
+  fade_wallets          8 bets,    7 settled,   1 won, return -60.5%, P/L   -2.12, CLV -0.20 pts (7)
+  favourite_value      11 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       28 bets,   14 settled,   4 won, return +31.2%, P/L   +2.19, CLV +0.12 pts (14)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       44 bets,    7 settled,   5 won, return +133.2%, P/L   +4.66, CLV -2.20 pts (7)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   34 settled,   5 won, return +20.7%, P/L   +3.53, CLV -1.21 pts (34)
+
+=== 2026-12-11 17:45
+  odds api: soccer_epl refreshed (h2h), 459.0 credits left, next in ~8.1 h
+  odds api: soccer_spain_la_liga refreshed (h2h), 458.0 credits left, next in ~8.1 h
+  odds api: soccer_germany_bundesliga refreshed (h2h), 457.0 credits left, next in ~8.1 h
+  odds api: soccer_italy_serie_a refreshed (h2h), 456.0 credits left, next in ~8.1 h
+  odds api: soccer_france_ligue_one refreshed (h2h), 455.0 credits left, next in ~8.1 h
+  odds api: basketball_nba refreshed (h2h), 454.0 credits left, next in ~8.1 h
+  odds api: icehockey_nhl refreshed (h2h), 453.0 credits left, next in ~8.1 h
+  1 wallets could not be checked
+78 games matched, 371 wallets holding them, 51 pass the record check, 75 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 12 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Boston Celtics v San Antonio Spurs: Spurs to win | edge -1.7 | wallets 8 for / 2 against
+  Elche CF v Sevilla: NO on Elche CF to win | edge -1.9 | wallets 8 for / 0 against
+  Liverpool v Leeds United: NO on Liverpool to win | edge -0.7 | wallets 5 for / 2 against
+  Udinese v Frosinone: NO on Frosinone to win | edge -1.2 | wallets 5 for / 1 against
+  Elche CF v Sevilla: NO on Sevilla to win | edge -1.4 | wallets 5 for / 2 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -1.9 | wallets 3 for / 1 against
+  Carolina Hurricanes v New York Islanders: Hurricanes to win | edge -2.1 | wallets 3 for / 0 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -3.8 | wallets 3 for / 2 against
+  Detroit Lions v Tennessee Titans: Titans to win | edge +1.3 | wallets 2 for / 3 against
+  Philadelphia Eagles v Indianapolis Colts: Eagles to win | edge -0.8 | wallets 2 for / 0 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1229 markets seen, 435 graded, 0 waiting to resolve, 794 not played yet
+  main: 89 graded. Brier Polymarket 0.2152 vs bookmaker/model 0.2170 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   23 markets,  11 won (Polymarket implied 12.1, book 11.7), return per $1 -3.1%
+    gap    -2 to 0:   55 markets,  19 won (Polymarket implied 18.9, book 18.9), return per $1 -7.9%
+    gap    0 to +2:    6 markets,   3 won (Polymarket implied 2.5, book 2.6), return per $1 +53.5%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 23 markets, 10 won (implied 10.9), return per $1 -2.9%
+  longshot: 346 graded. Brier Polymarket 0.0846 vs bookmaker/model 0.0851 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   14 markets,   6 won (Polymarket implied 3.1, book 2.8), return per $1 +123.8%
+    gap    -2 to 0:  306 markets,  28 won (Polymarket implied 28.7, book 27.4), return per $1 -13.0%
+    gap    0 to +2:   25 markets,   1 won (Polymarket implied 1.9, book 2.0), return per $1 -23.6%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    19 snapshots on    6 markets, avg CLV -3.42 pts, bookmaker chance changed +1.22 pts by kickoff
+  CLV main gap   -4 to -2:   439 snapshots on   52 markets, avg CLV -2.64 pts, bookmaker chance changed +0.05 pts by kickoff
+  CLV main gap    -2 to 0:   746 snapshots on   81 markets, avg CLV -1.19 pts, bookmaker chance changed +0.01 pts by kickoff
+  CLV main gap    0 to +2:    88 snapshots on   17 markets, avg CLV -0.07 pts, bookmaker chance changed -0.34 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   139 snapshots on   36 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2137 snapshots on  330 markets, avg CLV -0.96 pts, bookmaker chance changed -0.05 pts by kickoff
+  CLV longshot gap    0 to +2:   134 snapshots on   45 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               27 bets,   11 settled,   2 won, return -61.3%, P/L   -3.37, CLV +2.00 pts (11)
+  edge_2                7 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       14 bets,    9 settled,   5 won, return -7.1%, P/L   -0.32, CLV -0.82 pts (9)
+  whale_heavy           5 bets,    3 settled,   2 won, return +12.6%, P/L   +0.19, CLV -2.99 pts (3)
+  fade_wallets          9 bets,    7 settled,   1 won, return -60.5%, P/L   -2.12, CLV -0.20 pts (7)
+  favourite_value      11 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       28 bets,   14 settled,   4 won, return +31.2%, P/L   +2.19, CLV +0.12 pts (14)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       48 bets,    7 settled,   5 won, return +133.2%, P/L   +4.66, CLV -2.20 pts (7)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   34 settled,   5 won, return +20.7%, P/L   +3.53, CLV -1.21 pts (34)
+
+=== 2026-12-11 18:23
+  1 wallets could not be checked
+78 games matched, 387 wallets holding them, 53 pass the record check, 77 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 0 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Boston Celtics v San Antonio Spurs: Spurs to win | edge -1.7 | wallets 8 for / 2 against
+  Elche CF v Sevilla: NO on Elche CF to win | edge -1.9 | wallets 7 for / 0 against
+  Elche CF v Sevilla: NO on Sevilla to win | edge -1.4 | wallets 6 for / 2 against
+  Udinese v Frosinone: NO on Frosinone to win | edge -1.2 | wallets 5 for / 1 against
+  Liverpool v Leeds United: NO on Liverpool to win | edge -1.7 | wallets 5 for / 2 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -1.9 | wallets 3 for / 1 against
+  Carolina Hurricanes v New York Islanders: Hurricanes to win | edge -2.1 | wallets 3 for / 0 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -3.8 | wallets 3 for / 2 against
+  Detroit Lions v Tennessee Titans: Titans to win | edge +1.3 | wallets 2 for / 3 against
+  Philadelphia Eagles v Indianapolis Colts: Eagles to win | edge -0.8 | wallets 2 for / 0 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1229 markets seen, 435 graded, 0 waiting to resolve, 794 not played yet
+  main: 89 graded. Brier Polymarket 0.2152 vs bookmaker/model 0.2170 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   23 markets,  11 won (Polymarket implied 12.1, book 11.7), return per $1 -3.1%
+    gap    -2 to 0:   55 markets,  19 won (Polymarket implied 18.9, book 18.9), return per $1 -7.9%
+    gap    0 to +2:    6 markets,   3 won (Polymarket implied 2.5, book 2.6), return per $1 +53.5%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 23 markets, 10 won (implied 10.9), return per $1 -2.9%
+  longshot: 346 graded. Brier Polymarket 0.0846 vs bookmaker/model 0.0851 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   14 markets,   6 won (Polymarket implied 3.1, book 2.8), return per $1 +123.8%
+    gap    -2 to 0:  306 markets,  28 won (Polymarket implied 28.7, book 27.4), return per $1 -13.0%
+    gap    0 to +2:   25 markets,   1 won (Polymarket implied 1.9, book 2.0), return per $1 -23.6%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    19 snapshots on    6 markets, avg CLV -3.42 pts, bookmaker chance changed +1.22 pts by kickoff
+  CLV main gap   -4 to -2:   439 snapshots on   52 markets, avg CLV -2.64 pts, bookmaker chance changed +0.05 pts by kickoff
+  CLV main gap    -2 to 0:   746 snapshots on   81 markets, avg CLV -1.19 pts, bookmaker chance changed +0.01 pts by kickoff
+  CLV main gap    0 to +2:    88 snapshots on   17 markets, avg CLV -0.07 pts, bookmaker chance changed -0.34 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   139 snapshots on   36 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2137 snapshots on  330 markets, avg CLV -0.96 pts, bookmaker chance changed -0.05 pts by kickoff
+  CLV longshot gap    0 to +2:   134 snapshots on   45 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               27 bets,   11 settled,   2 won, return -61.3%, P/L   -3.37, CLV +2.00 pts (11)
+  edge_2                7 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       14 bets,    9 settled,   5 won, return -7.1%, P/L   -0.32, CLV -0.82 pts (9)
+  whale_heavy           5 bets,    3 settled,   2 won, return +12.6%, P/L   +0.19, CLV -2.99 pts (3)
+  fade_wallets          9 bets,    7 settled,   1 won, return -60.5%, P/L   -2.12, CLV -0.20 pts (7)
+  favourite_value      11 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       28 bets,   14 settled,   4 won, return +31.2%, P/L   +2.19, CLV +0.12 pts (14)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       48 bets,    7 settled,   5 won, return +133.2%, P/L   +4.66, CLV -2.20 pts (7)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   34 settled,   5 won, return +20.7%, P/L   +3.53, CLV -1.21 pts (34)
+
+=== 2026-12-11 20:45
+  1 wallets could not be checked
+74 games matched, 370 wallets holding them, 58 pass the record check, 71 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 1 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Boston Celtics v San Antonio Spurs: Spurs to win | edge -0.7 | wallets 17 for / 3 against
+  Liverpool v Leeds United: NO on Liverpool to win | edge -1.7 | wallets 5 for / 1 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.9 | wallets 4 for / 1 against
+  Washington Commanders v Houston Texans: Texans to win | edge -1.9 | wallets 3 for / 1 against
+  Carolina Hurricanes v New York Islanders: Hurricanes to win | edge -2.1 | wallets 3 for / 0 against
+  Boston Celtics v San Antonio Spurs: Celtics to win | edge -2.8 | wallets 3 for / 17 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -3.8 | wallets 3 for / 2 against
+  Detroit Lions v Tennessee Titans: Titans to win | edge +1.3 | wallets 2 for / 3 against
+  Philadelphia Eagles v Indianapolis Colts: Eagles to win | edge -0.8 | wallets 2 for / 1 against
+  Detroit Red Wings v New York Rangers: Rangers to win | edge -1.2 | wallets 2 for / 2 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1229 markets seen, 435 graded, 0 waiting to resolve, 794 not played yet
+  main: 89 graded. Brier Polymarket 0.2152 vs bookmaker/model 0.2170 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   23 markets,  11 won (Polymarket implied 12.1, book 11.7), return per $1 -3.1%
+    gap    -2 to 0:   55 markets,  19 won (Polymarket implied 18.9, book 18.9), return per $1 -7.9%
+    gap    0 to +2:    6 markets,   3 won (Polymarket implied 2.5, book 2.6), return per $1 +53.5%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 23 markets, 10 won (implied 10.9), return per $1 -2.9%
+  longshot: 346 graded. Brier Polymarket 0.0846 vs bookmaker/model 0.0851 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   14 markets,   6 won (Polymarket implied 3.1, book 2.8), return per $1 +123.8%
+    gap    -2 to 0:  306 markets,  28 won (Polymarket implied 28.7, book 27.4), return per $1 -13.0%
+    gap    0 to +2:   25 markets,   1 won (Polymarket implied 1.9, book 2.0), return per $1 -23.6%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    19 snapshots on    6 markets, avg CLV -3.42 pts, bookmaker chance changed +1.22 pts by kickoff
+  CLV main gap   -4 to -2:   554 snapshots on   60 markets, avg CLV -2.51 pts, bookmaker chance changed +0.13 pts by kickoff
+  CLV main gap    -2 to 0:   965 snapshots on   92 markets, avg CLV -1.23 pts, bookmaker chance changed -0.03 pts by kickoff
+  CLV main gap    0 to +2:    96 snapshots on   19 markets, avg CLV -0.22 pts, bookmaker chance changed -0.49 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   195 snapshots on   47 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2499 snapshots on  376 markets, avg CLV -0.98 pts, bookmaker chance changed -0.04 pts by kickoff
+  CLV longshot gap    0 to +2:   137 snapshots on   47 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               27 bets,   11 settled,   2 won, return -61.3%, P/L   -3.37, CLV +2.00 pts (11)
+  edge_2                7 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       14 bets,    9 settled,   5 won, return -7.1%, P/L   -0.32, CLV -0.90 pts (12)
+  whale_heavy           5 bets,    3 settled,   2 won, return +12.6%, P/L   +0.19, CLV -2.70 pts (4)
+  fade_wallets         10 bets,    7 settled,   1 won, return -60.5%, P/L   -2.12, CLV -0.41 pts (8)
+  favourite_value      11 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       28 bets,   14 settled,   4 won, return +31.2%, P/L   +2.19, CLV -0.02 pts (15)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       48 bets,    7 settled,   5 won, return +133.2%, P/L   +4.66, CLV -2.18 pts (11)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   34 settled,   5 won, return +20.7%, P/L   +3.53, CLV -1.24 pts (38)
+
+=== 2026-12-11 22:45
+  1 wallets could not be checked
+74 games matched, 423 wallets holding them, 60 pass the record check, 73 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 2 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Boston Celtics v San Antonio Spurs: Spurs to win | edge -2.7 | wallets 15 for / 8 against
+  Boston Celtics v San Antonio Spurs: Celtics to win | edge -0.8 | wallets 8 for / 15 against
+  Liverpool v Leeds United: NO on Liverpool to win | edge -0.7 | wallets 5 for / 1 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.9 | wallets 4 for / 1 against
+  Borussia Monchengladbach v Eintracht Frankfurt: NO on Eintracht Frankfurt to win | edge -1.1 | wallets 3 for / 1 against
+  Washington Commanders v Houston Texans: Texans to win | edge -1.9 | wallets 3 for / 1 against
+  Carolina Hurricanes v New York Islanders: Hurricanes to win | edge -2.1 | wallets 3 for / 0 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -3.8 | wallets 3 for / 2 against
+  Detroit Lions v Tennessee Titans: Titans to win | edge +1.3 | wallets 2 for / 3 against
+  Philadelphia Eagles v Indianapolis Colts: Eagles to win | edge -0.8 | wallets 2 for / 1 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1229 markets seen, 435 graded, 0 waiting to resolve, 794 not played yet
+  main: 89 graded. Brier Polymarket 0.2152 vs bookmaker/model 0.2170 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   23 markets,  11 won (Polymarket implied 12.1, book 11.7), return per $1 -3.1%
+    gap    -2 to 0:   55 markets,  19 won (Polymarket implied 18.9, book 18.9), return per $1 -7.9%
+    gap    0 to +2:    6 markets,   3 won (Polymarket implied 2.5, book 2.6), return per $1 +53.5%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 23 markets, 10 won (implied 10.9), return per $1 -2.9%
+  longshot: 346 graded. Brier Polymarket 0.0846 vs bookmaker/model 0.0851 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   14 markets,   6 won (Polymarket implied 3.1, book 2.8), return per $1 +123.8%
+    gap    -2 to 0:  306 markets,  28 won (Polymarket implied 28.7, book 27.4), return per $1 -13.0%
+    gap    0 to +2:   25 markets,   1 won (Polymarket implied 1.9, book 2.0), return per $1 -23.6%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    19 snapshots on    6 markets, avg CLV -3.42 pts, bookmaker chance changed +1.22 pts by kickoff
+  CLV main gap   -4 to -2:   554 snapshots on   60 markets, avg CLV -2.51 pts, bookmaker chance changed +0.13 pts by kickoff
+  CLV main gap    -2 to 0:   965 snapshots on   92 markets, avg CLV -1.23 pts, bookmaker chance changed -0.03 pts by kickoff
+  CLV main gap    0 to +2:    96 snapshots on   19 markets, avg CLV -0.22 pts, bookmaker chance changed -0.49 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   195 snapshots on   47 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2499 snapshots on  376 markets, avg CLV -0.98 pts, bookmaker chance changed -0.04 pts by kickoff
+  CLV longshot gap    0 to +2:   137 snapshots on   47 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               29 bets,   11 settled,   2 won, return -61.3%, P/L   -3.37, CLV +2.00 pts (11)
+  edge_2                7 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       14 bets,    9 settled,   5 won, return -7.1%, P/L   -0.32, CLV -0.90 pts (12)
+  whale_heavy           5 bets,    3 settled,   2 won, return +12.6%, P/L   +0.19, CLV -2.70 pts (4)
+  fade_wallets         10 bets,    7 settled,   1 won, return -60.5%, P/L   -2.12, CLV -0.41 pts (8)
+  favourite_value      11 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       28 bets,   14 settled,   4 won, return +31.2%, P/L   +2.19, CLV -0.02 pts (15)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       48 bets,    7 settled,   5 won, return +133.2%, P/L   +4.66, CLV -2.18 pts (11)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   34 settled,   5 won, return +20.7%, P/L   +3.53, CLV -1.24 pts (38)
+
+=== 2026-12-12 01:45
+  odds api: soccer_epl refreshed (h2h), 452.0 credits left, next in ~7.9 h
+  odds api: soccer_spain_la_liga refreshed (h2h), 451.0 credits left, next in ~7.9 h
+  odds api: soccer_germany_bundesliga refreshed (h2h), 450.0 credits left, next in ~7.9 h
+  odds api: soccer_italy_serie_a refreshed (h2h), 449.0 credits left, next in ~7.9 h
+  odds api: soccer_france_ligue_one refreshed (h2h), 448.0 credits left, next in ~7.9 h
+  odds api: basketball_nba refreshed (h2h), 447.0 credits left, next in ~7.9 h
+  odds api: icehockey_nhl refreshed (h2h), 446.0 credits left, next in ~7.9 h
+  1 wallets could not be checked
+95 games matched, 270 wallets holding them, 48 pass the record check, 76 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 1 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Liverpool v Leeds United: NO on Liverpool to win | edge -0.7 | wallets 5 for / 1 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.9 | wallets 4 for / 1 against
+  Borussia Monchengladbach v Eintracht Frankfurt: NO on Eintracht Frankfurt to win | edge -1.9 | wallets 3 for / 1 against
+  Washington Commanders v Houston Texans: Texans to win | edge -1.9 | wallets 3 for / 1 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -3.8 | wallets 3 for / 2 against
+  Detroit Lions v Tennessee Titans: Titans to win | edge +1.3 | wallets 2 for / 3 against
+  Cleveland Cavaliers v Golden State Warriors: Cavaliers to win | edge -0.5 | wallets 2 for / 0 against
+  Philadelphia Eagles v Indianapolis Colts: Eagles to win | edge -0.8 | wallets 2 for / 1 against
+  Miami Heat v New York Knicks: Heat to win | edge -1.1 | wallets 2 for / 0 against
+  New York Jets v Denver Broncos: Jets to win | edge -1.3 | wallets 2 for / 2 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1283 markets seen, 497 graded, 0 waiting to resolve, 786 not played yet
+  main: 101 graded. Brier Polymarket 0.2192 vs bookmaker/model 0.2209 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   25 markets,  12 won (Polymarket implied 13.0, book 12.6), return per $1 -1.8%
+    gap    -2 to 0:   65 markets,  22 won (Polymarket implied 22.0, book 21.9), return per $1 -5.9%
+    gap    0 to +2:    6 markets,   3 won (Polymarket implied 2.5, book 2.6), return per $1 +53.5%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 23 markets, 10 won (implied 10.9), return per $1 -2.9%
+  longshot: 396 graded. Brier Polymarket 0.0832 vs bookmaker/model 0.0835 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   17 markets,   6 won (Polymarket implied 3.6, book 3.3), return per $1 +84.3%
+    gap    -2 to 0:  350 markets,  31 won (Polymarket implied 32.7, book 31.1), return per $1 -14.5%
+    gap    0 to +2:   28 markets,   2 won (Polymarket implied 2.1, book 2.2), return per $1 +16.9%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    22 snapshots on    7 markets, avg CLV -3.99 pts, bookmaker chance changed +0.68 pts by kickoff
+  CLV main gap   -4 to -2:   565 snapshots on   62 markets, avg CLV -2.54 pts, bookmaker chance changed +0.10 pts by kickoff
+  CLV main gap    -2 to 0:  1018 snapshots on   96 markets, avg CLV -1.29 pts, bookmaker chance changed -0.08 pts by kickoff
+  CLV main gap    0 to +2:    98 snapshots on   20 markets, avg CLV -0.22 pts, bookmaker chance changed -0.50 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   195 snapshots on   47 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2499 snapshots on  376 markets, avg CLV -0.98 pts, bookmaker chance changed -0.04 pts by kickoff
+  CLV longshot gap    0 to +2:   137 snapshots on   47 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               31 bets,   11 settled,   2 won, return -61.3%, P/L   -3.37, CLV +1.67 pts (13)
+  edge_2                7 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       14 bets,   12 settled,   7 won, return -3.4%, P/L   -0.20, CLV -0.81 pts (13)
+  whale_heavy           5 bets,    4 settled,   3 won, return +16.2%, P/L   +0.32, CLV -2.50 pts (5)
+  fade_wallets         10 bets,    8 settled,   1 won, return -65.4%, P/L   -2.62, CLV -0.57 pts (9)
+  favourite_value      11 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       29 bets,   15 settled,   4 won, return +22.5%, P/L   +1.69, CLV +0.00 pts (16)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       52 bets,   11 settled,   9 won, return +102.0%, P/L   +5.61, CLV -2.38 pts (12)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   38 settled,   5 won, return +8.0%, P/L   +1.53, CLV -1.24 pts (38)
+
+=== 2026-12-12 03:45
+  1 wallets could not be checked
+94 games matched, 259 wallets holding them, 46 pass the record check, 76 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 0 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Liverpool v Leeds United: NO on Liverpool to win | edge -0.7 | wallets 5 for / 1 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.9 | wallets 4 for / 1 against
+  Borussia Monchengladbach v Eintracht Frankfurt: NO on Eintracht Frankfurt to win | edge -1.9 | wallets 3 for / 1 against
+  Washington Commanders v Houston Texans: Texans to win | edge -1.9 | wallets 3 for / 1 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -3.8 | wallets 3 for / 2 against
+  Detroit Lions v Tennessee Titans: Titans to win | edge +1.3 | wallets 2 for / 3 against
+  Real Betis v Real Racing Club de Santander: NO on Real Betis to win | edge +0.8 | wallets 2 for / 0 against
+  Cleveland Cavaliers v Golden State Warriors: Cavaliers to win | edge -0.5 | wallets 2 for / 0 against
+  Philadelphia Eagles v Indianapolis Colts: Eagles to win | edge -0.8 | wallets 2 for / 1 against
+  Miami Heat v New York Knicks: Heat to win | edge -1.1 | wallets 2 for / 0 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1283 markets seen, 497 graded, 0 waiting to resolve, 786 not played yet
+  main: 101 graded. Brier Polymarket 0.2192 vs bookmaker/model 0.2209 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   25 markets,  12 won (Polymarket implied 13.0, book 12.6), return per $1 -1.8%
+    gap    -2 to 0:   65 markets,  22 won (Polymarket implied 22.0, book 21.9), return per $1 -5.9%
+    gap    0 to +2:    6 markets,   3 won (Polymarket implied 2.5, book 2.6), return per $1 +53.5%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 23 markets, 10 won (implied 10.9), return per $1 -2.9%
+  longshot: 396 graded. Brier Polymarket 0.0832 vs bookmaker/model 0.0835 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   17 markets,   6 won (Polymarket implied 3.6, book 3.3), return per $1 +84.3%
+    gap    -2 to 0:  350 markets,  31 won (Polymarket implied 32.7, book 31.1), return per $1 -14.5%
+    gap    0 to +2:   28 markets,   2 won (Polymarket implied 2.1, book 2.2), return per $1 +16.9%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    22 snapshots on    7 markets, avg CLV -3.99 pts, bookmaker chance changed +0.68 pts by kickoff
+  CLV main gap   -4 to -2:   579 snapshots on   63 markets, avg CLV -2.54 pts, bookmaker chance changed +0.09 pts by kickoff
+  CLV main gap    -2 to 0:  1018 snapshots on   96 markets, avg CLV -1.29 pts, bookmaker chance changed -0.08 pts by kickoff
+  CLV main gap    0 to +2:    98 snapshots on   20 markets, avg CLV -0.22 pts, bookmaker chance changed -0.50 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   195 snapshots on   47 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2499 snapshots on  376 markets, avg CLV -0.98 pts, bookmaker chance changed -0.04 pts by kickoff
+  CLV longshot gap    0 to +2:   137 snapshots on   47 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               31 bets,   11 settled,   2 won, return -61.3%, P/L   -3.37, CLV +1.67 pts (13)
+  edge_2                7 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       14 bets,   12 settled,   7 won, return -3.4%, P/L   -0.20, CLV -0.81 pts (13)
+  whale_heavy           5 bets,    4 settled,   3 won, return +16.2%, P/L   +0.32, CLV -2.50 pts (5)
+  fade_wallets         10 bets,    8 settled,   1 won, return -65.4%, P/L   -2.62, CLV -0.57 pts (9)
+  favourite_value      11 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       29 bets,   15 settled,   4 won, return +22.5%, P/L   +1.69, CLV +0.00 pts (16)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       52 bets,   11 settled,   9 won, return +102.0%, P/L   +5.61, CLV -2.38 pts (12)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   38 settled,   5 won, return +8.0%, P/L   +1.53, CLV -1.24 pts (38)
+
+=== 2026-12-12 05:45
+  1 wallets could not be checked
+94 games matched, 289 wallets holding them, 50 pass the record check, 81 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 1 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Liverpool v Leeds United: NO on Liverpool to win | edge -0.7 | wallets 5 for / 1 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.9 | wallets 4 for / 1 against
+  Miami Heat v New York Knicks: Heat to win | edge -1.1 | wallets 3 for / 1 against
+  Borussia Monchengladbach v Eintracht Frankfurt: NO on Eintracht Frankfurt to win | edge -1.9 | wallets 3 for / 1 against
+  Washington Commanders v Houston Texans: Texans to win | edge -1.9 | wallets 3 for / 1 against
+  Detroit Lions v Tennessee Titans: Lions to win | edge -3.8 | wallets 3 for / 2 against
+  Phoenix Suns v Minnesota Timberwolves: Timberwolves to win | edge +1.5 | wallets 2 for / 0 against
+  Detroit Lions v Tennessee Titans: Titans to win | edge +1.3 | wallets 2 for / 3 against
+  Real Betis v Real Racing Club de Santander: NO on Real Betis to win | edge +0.8 | wallets 2 for / 0 against
+  Philadelphia Eagles v Indianapolis Colts: Eagles to win | edge -0.8 | wallets 2 for / 2 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1283 markets seen, 501 graded, 0 waiting to resolve, 782 not played yet
+  main: 105 graded. Brier Polymarket 0.2183 vs bookmaker/model 0.2198 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   26 markets,  12 won (Polymarket implied 13.6, book 13.1), return per $1 -5.6%
+    gap    -2 to 0:   66 markets,  23 won (Polymarket implied 22.5, book 22.4), return per $1 -4.1%
+    gap    0 to +2:    8 markets,   3 won (Polymarket implied 3.0, book 3.1), return per $1 +15.1%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 26 markets, 11 won (implied 12.3), return per $1 -5.8%
+  longshot: 396 graded. Brier Polymarket 0.0832 vs bookmaker/model 0.0835 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   17 markets,   6 won (Polymarket implied 3.6, book 3.3), return per $1 +84.3%
+    gap    -2 to 0:  350 markets,  31 won (Polymarket implied 32.7, book 31.1), return per $1 -14.5%
+    gap    0 to +2:   28 markets,   2 won (Polymarket implied 2.1, book 2.2), return per $1 +16.9%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    22 snapshots on    7 markets, avg CLV -3.99 pts, bookmaker chance changed +0.68 pts by kickoff
+  CLV main gap   -4 to -2:   579 snapshots on   63 markets, avg CLV -2.54 pts, bookmaker chance changed +0.09 pts by kickoff
+  CLV main gap    -2 to 0:  1018 snapshots on   96 markets, avg CLV -1.29 pts, bookmaker chance changed -0.08 pts by kickoff
+  CLV main gap    0 to +2:    98 snapshots on   20 markets, avg CLV -0.22 pts, bookmaker chance changed -0.50 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   195 snapshots on   47 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2499 snapshots on  376 markets, avg CLV -0.98 pts, bookmaker chance changed -0.04 pts by kickoff
+  CLV longshot gap    0 to +2:   137 snapshots on   47 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               32 bets,   13 settled,   2 won, return -67.3%, P/L   -4.37, CLV +1.67 pts (13)
+  edge_2                7 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       14 bets,   13 settled,   7 won, return -10.8%, P/L   -0.70, CLV -0.81 pts (13)
+  whale_heavy           5 bets,    5 settled,   3 won, return -7.1%, P/L   -0.18, CLV -2.50 pts (5)
+  fade_wallets         10 bets,    9 settled,   2 won, return -45.7%, P/L   -2.06, CLV -0.57 pts (9)
+  favourite_value      11 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       29 bets,   16 settled,   4 won, return +14.8%, P/L   +1.19, CLV +0.00 pts (16)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       52 bets,   12 settled,   9 won, return +85.2%, P/L   +5.11, CLV -2.38 pts (12)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   38 settled,   5 won, return +8.0%, P/L   +1.53, CLV -1.24 pts (38)
+
+=== 2026-12-12 07:45
+  odds api: americanfootball_nfl refreshed (h2h), 445.0 credits left, next in ~9.1 h
+  1 wallets could not be checked
+94 games matched, 311 wallets holding them, 53 pass the record check, 88 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 5 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Liverpool v Leeds United: NO on Liverpool to win | edge -0.7 | wallets 5 for / 1 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.8 | wallets 4 for / 1 against
+  Málaga v Barcelona: NO on Barcelona to win | edge -2.7 | wallets 4 for / 2 against
+  Villarreal v Rayo Vallecano: NO on Rayo Vallecano to win | edge +0.7 | wallets 3 for / 0 against
+  Lecce v Sassuolo: NO on Sassuolo to win | edge -0.6 | wallets 3 for / 0 against
+  Lecce v Sassuolo: NO on the draw | edge -0.8 | wallets 3 for / 0 against
+  Miami Heat v New York Knicks: Heat to win | edge -1.1 | wallets 3 for / 1 against
+  Cleveland Cavaliers v Golden State Warriors: Cavaliers to win | edge -1.5 | wallets 3 for / 1 against
+  Borussia Monchengladbach v Eintracht Frankfurt: NO on Eintracht Frankfurt to win | edge -1.9 | wallets 3 for / 1 against
+  Washington Commanders v Houston Texans: Texans to win | edge -1.9 | wallets 3 for / 1 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1284 markets seen, 502 graded, 0 waiting to resolve, 782 not played yet
+  main: 106 graded. Brier Polymarket 0.2193 vs bookmaker/model 0.2206 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   27 markets,  12 won (Polymarket implied 14.1, book 13.7), return per $1 -9.1%
+    gap    -2 to 0:   66 markets,  23 won (Polymarket implied 22.5, book 22.4), return per $1 -4.1%
+    gap    0 to +2:    8 markets,   3 won (Polymarket implied 3.0, book 3.1), return per $1 +15.1%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 26 markets, 11 won (implied 12.3), return per $1 -5.8%
+  longshot: 396 graded. Brier Polymarket 0.0832 vs bookmaker/model 0.0835 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   17 markets,   6 won (Polymarket implied 3.6, book 3.3), return per $1 +84.3%
+    gap    -2 to 0:  350 markets,  31 won (Polymarket implied 32.7, book 31.1), return per $1 -14.5%
+    gap    0 to +2:   28 markets,   2 won (Polymarket implied 2.1, book 2.2), return per $1 +16.9%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    22 snapshots on    7 markets, avg CLV -3.99 pts, bookmaker chance changed +0.68 pts by kickoff
+  CLV main gap   -4 to -2:   579 snapshots on   63 markets, avg CLV -2.54 pts, bookmaker chance changed +0.09 pts by kickoff
+  CLV main gap    -2 to 0:  1018 snapshots on   96 markets, avg CLV -1.29 pts, bookmaker chance changed -0.08 pts by kickoff
+  CLV main gap    0 to +2:    98 snapshots on   20 markets, avg CLV -0.22 pts, bookmaker chance changed -0.50 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   195 snapshots on   47 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2499 snapshots on  376 markets, avg CLV -0.98 pts, bookmaker chance changed -0.04 pts by kickoff
+  CLV longshot gap    0 to +2:   137 snapshots on   47 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               32 bets,   13 settled,   2 won, return -67.3%, P/L   -4.37, CLV +1.67 pts (13)
+  edge_2                7 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       14 bets,   13 settled,   7 won, return -10.8%, P/L   -0.70, CLV -0.81 pts (13)
+  whale_heavy           5 bets,    5 settled,   3 won, return -7.1%, P/L   -0.18, CLV -2.50 pts (5)
+  fade_wallets         10 bets,    9 settled,   2 won, return -45.7%, P/L   -2.06, CLV -0.57 pts (9)
+  favourite_value      14 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       31 bets,   16 settled,   4 won, return +14.8%, P/L   +1.19, CLV +0.00 pts (16)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       52 bets,   12 settled,   9 won, return +85.2%, P/L   +5.11, CLV -2.38 pts (12)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   38 settled,   5 won, return +8.0%, P/L   +1.53, CLV -1.24 pts (38)
+
+=== 2026-12-12 09:45
+  1 wallets could not be checked
+94 games matched, 341 wallets holding them, 57 pass the record check, 90 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 0 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Málaga v Barcelona: NO on Barcelona to win | edge -2.7 | wallets 6 for / 2 against
+  Liverpool v Leeds United: NO on Liverpool to win | edge -0.7 | wallets 5 for / 1 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.8 | wallets 4 for / 1 against
+  Villarreal v Rayo Vallecano: NO on Rayo Vallecano to win | edge +0.7 | wallets 3 for / 0 against
+  Lecce v Sassuolo: NO on Sassuolo to win | edge -0.6 | wallets 3 for / 0 against
+  Lecce v Sassuolo: NO on the draw | edge -0.8 | wallets 3 for / 0 against
+  Philadelphia 76ers v Orlando Magic: Magic to win | edge -1.1 | wallets 3 for / 2 against
+  Miami Heat v New York Knicks: Heat to win | edge -1.1 | wallets 3 for / 1 against
+  Cleveland Cavaliers v Golden State Warriors: Cavaliers to win | edge -1.5 | wallets 3 for / 2 against
+  Borussia Monchengladbach v Eintracht Frankfurt: NO on Eintracht Frankfurt to win | edge -1.9 | wallets 3 for / 1 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1284 markets seen, 502 graded, 0 waiting to resolve, 782 not played yet
+  main: 106 graded. Brier Polymarket 0.2193 vs bookmaker/model 0.2206 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   27 markets,  12 won (Polymarket implied 14.1, book 13.7), return per $1 -9.1%
+    gap    -2 to 0:   66 markets,  23 won (Polymarket implied 22.5, book 22.4), return per $1 -4.1%
+    gap    0 to +2:    8 markets,   3 won (Polymarket implied 3.0, book 3.1), return per $1 +15.1%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 26 markets, 11 won (implied 12.3), return per $1 -5.8%
+  longshot: 396 graded. Brier Polymarket 0.0832 vs bookmaker/model 0.0835 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   17 markets,   6 won (Polymarket implied 3.6, book 3.3), return per $1 +84.3%
+    gap    -2 to 0:  350 markets,  31 won (Polymarket implied 32.7, book 31.1), return per $1 -14.5%
+    gap    0 to +2:   28 markets,   2 won (Polymarket implied 2.1, book 2.2), return per $1 +16.9%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    22 snapshots on    7 markets, avg CLV -3.99 pts, bookmaker chance changed +0.68 pts by kickoff
+  CLV main gap   -4 to -2:   579 snapshots on   63 markets, avg CLV -2.54 pts, bookmaker chance changed +0.09 pts by kickoff
+  CLV main gap    -2 to 0:  1018 snapshots on   96 markets, avg CLV -1.29 pts, bookmaker chance changed -0.08 pts by kickoff
+  CLV main gap    0 to +2:    98 snapshots on   20 markets, avg CLV -0.22 pts, bookmaker chance changed -0.50 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   195 snapshots on   47 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2499 snapshots on  376 markets, avg CLV -0.98 pts, bookmaker chance changed -0.04 pts by kickoff
+  CLV longshot gap    0 to +2:   137 snapshots on   47 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               32 bets,   13 settled,   2 won, return -67.3%, P/L   -4.37, CLV +1.67 pts (13)
+  edge_2                7 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       14 bets,   13 settled,   7 won, return -10.8%, P/L   -0.70, CLV -0.81 pts (13)
+  whale_heavy           5 bets,    5 settled,   3 won, return -7.1%, P/L   -0.18, CLV -2.50 pts (5)
+  fade_wallets         10 bets,    9 settled,   2 won, return -45.7%, P/L   -2.06, CLV -0.57 pts (9)
+  favourite_value      14 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       31 bets,   16 settled,   4 won, return +14.8%, P/L   +1.19, CLV +0.00 pts (16)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       52 bets,   12 settled,   9 won, return +85.2%, P/L   +5.11, CLV -2.38 pts (12)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   38 settled,   5 won, return +8.0%, P/L   +1.53, CLV -1.24 pts (38)
+
+=== 2026-12-12 10:11
+  1 wallets could not be checked
+94 games matched, 350 wallets holding them, 60 pass the record check, 91 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 1 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Liverpool v Leeds United: NO on Liverpool to win | edge -1.7 | wallets 7 for / 2 against
+  Málaga v Barcelona: NO on Barcelona to win | edge -2.7 | wallets 6 for / 2 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.8 | wallets 4 for / 1 against
+  Villarreal v Rayo Vallecano: NO on Rayo Vallecano to win | edge +0.7 | wallets 3 for / 0 against
+  Lecce v Sassuolo: NO on Sassuolo to win | edge -0.6 | wallets 3 for / 0 against
+  Lecce v Sassuolo: NO on the draw | edge -0.8 | wallets 3 for / 0 against
+  Philadelphia 76ers v Orlando Magic: Magic to win | edge -1.1 | wallets 3 for / 2 against
+  Miami Heat v New York Knicks: Heat to win | edge -1.1 | wallets 3 for / 1 against
+  Cleveland Cavaliers v Golden State Warriors: Cavaliers to win | edge -1.5 | wallets 3 for / 2 against
+  Borussia Monchengladbach v Eintracht Frankfurt: NO on Eintracht Frankfurt to win | edge -1.9 | wallets 3 for / 1 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1284 markets seen, 502 graded, 0 waiting to resolve, 782 not played yet
+  main: 106 graded. Brier Polymarket 0.2193 vs bookmaker/model 0.2206 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   27 markets,  12 won (Polymarket implied 14.1, book 13.7), return per $1 -9.1%
+    gap    -2 to 0:   66 markets,  23 won (Polymarket implied 22.5, book 22.4), return per $1 -4.1%
+    gap    0 to +2:    8 markets,   3 won (Polymarket implied 3.0, book 3.1), return per $1 +15.1%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 26 markets, 11 won (implied 12.3), return per $1 -5.8%
+  longshot: 396 graded. Brier Polymarket 0.0832 vs bookmaker/model 0.0835 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   17 markets,   6 won (Polymarket implied 3.6, book 3.3), return per $1 +84.3%
+    gap    -2 to 0:  350 markets,  31 won (Polymarket implied 32.7, book 31.1), return per $1 -14.5%
+    gap    0 to +2:   28 markets,   2 won (Polymarket implied 2.1, book 2.2), return per $1 +16.9%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    22 snapshots on    7 markets, avg CLV -3.99 pts, bookmaker chance changed +0.68 pts by kickoff
+  CLV main gap   -4 to -2:   579 snapshots on   63 markets, avg CLV -2.54 pts, bookmaker chance changed +0.09 pts by kickoff
+  CLV main gap    -2 to 0:  1018 snapshots on   96 markets, avg CLV -1.29 pts, bookmaker chance changed -0.08 pts by kickoff
+  CLV main gap    0 to +2:    98 snapshots on   20 markets, avg CLV -0.22 pts, bookmaker chance changed -0.50 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   195 snapshots on   47 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2499 snapshots on  376 markets, avg CLV -0.98 pts, bookmaker chance changed -0.04 pts by kickoff
+  CLV longshot gap    0 to +2:   137 snapshots on   47 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               32 bets,   13 settled,   2 won, return -67.3%, P/L   -4.37, CLV +1.67 pts (13)
+  edge_2                7 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       14 bets,   13 settled,   7 won, return -10.8%, P/L   -0.70, CLV -0.81 pts (13)
+  whale_heavy           5 bets,    5 settled,   3 won, return -7.1%, P/L   -0.18, CLV -2.50 pts (5)
+  fade_wallets         10 bets,    9 settled,   2 won, return -45.7%, P/L   -2.06, CLV -0.57 pts (9)
+  favourite_value      14 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       32 bets,   16 settled,   4 won, return +14.8%, P/L   +1.19, CLV +0.00 pts (16)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       52 bets,   12 settled,   9 won, return +85.2%, P/L   +5.11, CLV -2.38 pts (12)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   38 settled,   5 won, return +8.0%, P/L   +1.53, CLV -1.24 pts (38)
+
+=== 2026-12-12 11:45
+  odds api: soccer_epl refreshed (h2h), 444.0 credits left, next in ~9.1 h
+  odds api: soccer_spain_la_liga refreshed (h2h), 443.0 credits left, next in ~9.1 h
+  odds api: soccer_germany_bundesliga refreshed (h2h), 442.0 credits left, next in ~9.1 h
+  odds api: soccer_italy_serie_a refreshed (h2h), 441.0 credits left, next in ~9.1 h
+  odds api: soccer_france_ligue_one refreshed (h2h), 440.0 credits left, next in ~9.1 h
+  odds api: basketball_nba refreshed (h2h), 439.0 credits left, next in ~9.1 h
+  odds api: icehockey_nhl refreshed (h2h), 438.0 credits left, next in ~9.1 h
+  1 wallets could not be checked
+94 games matched, 399 wallets holding them, 64 pass the record check, 99 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 2 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Liverpool v Leeds United: NO on Liverpool to win | edge -1.5 | wallets 7 for / 2 against
+  Málaga v Barcelona: NO on Barcelona to win | edge +0.0 | wallets 6 for / 2 against
+  Manchester City v Chelsea: Manchester City to win | edge -2.9 | wallets 5 for / 4 against
+  Manchester City v Chelsea: NO on Manchester City to win | edge -0.5 | wallets 4 for / 5 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.8 | wallets 4 for / 1 against
+  Miami Heat v New York Knicks: Heat to win | edge -1.6 | wallets 4 for / 1 against
+  Cagliari v Venezia: NO on Cagliari to win | edge -0.6 | wallets 3 for / 1 against
+  Cleveland Cavaliers v Golden State Warriors: Cavaliers to win | edge -1.2 | wallets 3 for / 2 against
+  Lecce v Sassuolo: NO on Lecce to win | edge -1.2 | wallets 3 for / 1 against
+  Borussia Monchengladbach v Eintracht Frankfurt: NO on Eintracht Frankfurt to win | edge -1.6 | wallets 3 for / 1 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1284 markets seen, 502 graded, 0 waiting to resolve, 782 not played yet
+  main: 106 graded. Brier Polymarket 0.2193 vs bookmaker/model 0.2206 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   27 markets,  12 won (Polymarket implied 14.1, book 13.7), return per $1 -9.1%
+    gap    -2 to 0:   66 markets,  23 won (Polymarket implied 22.5, book 22.4), return per $1 -4.1%
+    gap    0 to +2:    8 markets,   3 won (Polymarket implied 3.0, book 3.1), return per $1 +15.1%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 26 markets, 11 won (implied 12.3), return per $1 -5.8%
+  longshot: 396 graded. Brier Polymarket 0.0832 vs bookmaker/model 0.0835 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   17 markets,   6 won (Polymarket implied 3.6, book 3.3), return per $1 +84.3%
+    gap    -2 to 0:  350 markets,  31 won (Polymarket implied 32.7, book 31.1), return per $1 -14.5%
+    gap    0 to +2:   28 markets,   2 won (Polymarket implied 2.1, book 2.2), return per $1 +16.9%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    22 snapshots on    7 markets, avg CLV -3.99 pts, bookmaker chance changed +0.68 pts by kickoff
+  CLV main gap   -4 to -2:   579 snapshots on   63 markets, avg CLV -2.54 pts, bookmaker chance changed +0.09 pts by kickoff
+  CLV main gap    -2 to 0:  1018 snapshots on   96 markets, avg CLV -1.29 pts, bookmaker chance changed -0.08 pts by kickoff
+  CLV main gap    0 to +2:    98 snapshots on   20 markets, avg CLV -0.22 pts, bookmaker chance changed -0.50 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   195 snapshots on   47 markets, avg CLV -1.90 pts, bookmaker chance changed +0.51 pts by kickoff
+  CLV longshot gap    -2 to 0:  2499 snapshots on  376 markets, avg CLV -0.98 pts, bookmaker chance changed -0.04 pts by kickoff
+  CLV longshot gap    0 to +2:   137 snapshots on   47 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               32 bets,   13 settled,   2 won, return -67.3%, P/L   -4.37, CLV +1.67 pts (13)
+  edge_2                7 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       15 bets,   13 settled,   7 won, return -10.8%, P/L   -0.70, CLV -0.81 pts (13)
+  whale_heavy           5 bets,    5 settled,   3 won, return -7.1%, P/L   -0.18, CLV -2.50 pts (5)
+  fade_wallets         10 bets,    9 settled,   2 won, return -45.7%, P/L   -2.06, CLV -0.57 pts (9)
+  favourite_value      14 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       33 bets,   16 settled,   4 won, return +14.8%, P/L   +1.19, CLV +0.00 pts (16)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       52 bets,   12 settled,   9 won, return +85.2%, P/L   +5.11, CLV -2.38 pts (12)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   38 settled,   5 won, return +8.0%, P/L   +1.53, CLV -1.24 pts (38)
+
+=== 2026-12-12 13:45
+  1 wallets could not be checked
+93 games matched, 451 wallets holding them, 66 pass the record check, 103 markets with their money
+0 picks pass the rules, 0 new
+0 longshot markets priced, 0 pass the rules
+Strategy lab: 5 new paper bets across 13 strategies
+
+Closest to passing (information only):
+  Liverpool v Leeds United: NO on Liverpool to win | edge -1.5 | wallets 7 for / 2 against
+  Málaga v Barcelona: NO on Barcelona to win | edge +0.0 | wallets 6 for / 2 against
+  Ipswich Town v Newcastle United: NO on Newcastle United to win | edge -2.0 | wallets 5 for / 0 against
+  Manchester City v Chelsea: Manchester City to win | edge -2.9 | wallets 5 for / 4 against
+  Manchester City v Chelsea: NO on Manchester City to win | edge -0.5 | wallets 4 for / 5 against
+  Cleveland Browns v Atlanta Falcons: Falcons to win | edge -0.8 | wallets 4 for / 1 against
+  Miami Heat v New York Knicks: Heat to win | edge -1.6 | wallets 4 for / 1 against
+  VfB Stuttgart v Union Berlin: NO on VfB Stuttgart to win | edge -4.7 | wallets 4 for / 1 against
+  VfB Stuttgart v Union Berlin: NO on Union Berlin to win | edge +0.1 | wallets 3 for / 0 against
+  Cagliari v Venezia: NO on Cagliari to win | edge -0.6 | wallets 3 for / 1 against
+Paper bankroll: 24.38 (start 25, -0.62), 0.00 in open bets. 2 settled (0 won), 0.62 staked in total.
+wallets picks: 1 finished, 0 won; expected wins at the prices paid 0.6; $1 stakes -1.00 (-100.0% per pick)
+price picks: 1 finished, 0 won; expected wins at the prices paid 0.4; $1 stakes -1.00 (-100.0% per pick)
+Snapshot scoring: 1285 markets seen, 502 graded, 0 waiting to resolve, 783 not played yet
+  main: 106 graded. Brier Polymarket 0.2193 vs bookmaker/model 0.2206 (lower wins)
+    gap   under -4:    2 markets,   1 won (Polymarket implied 0.8, book 0.7), return per $1 +15.7%
+    gap   -4 to -2:   27 markets,  12 won (Polymarket implied 14.1, book 13.7), return per $1 -9.1%
+    gap    -2 to 0:   66 markets,  23 won (Polymarket implied 22.5, book 22.4), return per $1 -4.1%
+    gap    0 to +2:    8 markets,   3 won (Polymarket implied 3.0, book 3.1), return per $1 +15.1%
+    gap   +2 to +4:    2 markets,   0 won (Polymarket implied 0.9, book 0.9), return per $1 -100.0%
+    gap  +4 and up:    1 markets,   0 won (Polymarket implied 0.4, book 0.4), return per $1 -100.0%
+    3+ vetted wallets: 26 markets, 11 won (implied 12.3), return per $1 -5.8%
+  longshot: 396 graded. Brier Polymarket 0.0832 vs bookmaker/model 0.0835 (lower wins)
+    gap   under -4:    1 markets,   1 won (Polymarket implied 0.2, book 0.2), return per $1 +358.1%
+    gap   -4 to -2:   17 markets,   6 won (Polymarket implied 3.6, book 3.3), return per $1 +84.3%
+    gap    -2 to 0:  350 markets,  31 won (Polymarket implied 32.7, book 31.1), return per $1 -14.5%
+    gap    0 to +2:   28 markets,   2 won (Polymarket implied 2.1, book 2.2), return per $1 +16.9%
+    3+ vetted wallets: 1 markets, 1 won (implied 0.6), return per $1 +63.4%
+  CLV main gap   under -4:    22 snapshots on    7 markets, avg CLV -3.99 pts, bookmaker chance changed +0.68 pts by kickoff
+  CLV main gap   -4 to -2:   615 snapshots on   65 markets, avg CLV -2.50 pts, bookmaker chance changed +0.11 pts by kickoff
+  CLV main gap    -2 to 0:  1111 snapshots on   99 markets, avg CLV -1.33 pts, bookmaker chance changed -0.09 pts by kickoff
+  CLV main gap    0 to +2:    98 snapshots on   20 markets, avg CLV -0.22 pts, bookmaker chance changed -0.50 pts by kickoff
+  CLV longshot gap   under -4:     7 snapshots on    2 markets, avg CLV -1.82 pts, bookmaker chance changed +3.01 pts by kickoff
+  CLV longshot gap   -4 to -2:   216 snapshots on   52 markets, avg CLV -1.94 pts, bookmaker chance changed +0.46 pts by kickoff
+  CLV longshot gap    -2 to 0:  2637 snapshots on  391 markets, avg CLV -0.98 pts, bookmaker chance changed -0.04 pts by kickoff
+  CLV longshot gap    0 to +2:   137 snapshots on   47 markets, avg CLV +0.16 pts, bookmaker chance changed -0.07 pts by kickoff
+  CLV on 2 logged picks: +3.98 pts on average
+Strategy lab (flat 0.50 stakes):
+  live_rules            2 bets,    2 settled,   0 won, return -100.0%, P/L   -1.00, CLV +3.98 pts (2)
+  edge_1               34 bets,   13 settled,   2 won, return -67.3%, P/L   -4.37, CLV +1.67 pts (13)
+  edge_2                7 bets,    6 settled,   1 won, return -75.2%, P/L   -2.26, CLV +2.65 pts (6)
+  follow_wallets       15 bets,   13 settled,   7 won, return -10.8%, P/L   -0.70, CLV -0.81 pts (13)
+  whale_heavy           5 bets,    5 settled,   3 won, return -7.1%, P/L   -0.18, CLV -2.50 pts (5)
+  fade_wallets         11 bets,    9 settled,   2 won, return -45.7%, P/L   -2.06, CLV -0.57 pts (9)
+  favourite_value      16 bets,    5 settled,   3 won, return -21.2%, P/L   -0.53, CLV +1.28 pts (5)
+  underdog_value       33 bets,   16 settled,   4 won, return +14.8%, P/L   +1.19, CLV +0.00 pts (16)
+  draw_value            1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +0.13 pts (1)
+  random_control       52 bets,   12 settled,   9 won, return +85.2%, P/L   +5.11, CLV -2.44 pts (13)
+  longshot_model        0 bets,    0 settled,   0 won, return    -  , P/L   +0.00, CLV   -   pts (0)
+  longshot_loose        1 bets,    1 settled,   0 won, return -100.0%, P/L   -0.50, CLV +1.32 pts (1)
+  longshot_control     79 bets,   38 settled,   5 won, return +8.0%, P/L   +1.53, CLV -1.24 pts (39)

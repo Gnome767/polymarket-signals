@@ -1,0 +1,4364 @@
+{
+ "scanned_utc": "2026-12-12T13:46+00:00",
+ "games": 93,
+ "holders": 451,
+ "vetted": 66,
+ "rows": [
+  {
+   "match": "Fulham v Brentford",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "Fulham to win",
+   "price": 0.31,
+   "cost": 0.320695,
+   "fair": 0.2983581578685863,
+   "edge": -0.02233684213141368,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "beautifulobsession",
+     "usd": 2545.0704,
+     "profit": 158803.863115,
+     "month": 19557.051262999972
+    },
+    {
+     "name": "rw-pmm-1",
+     "usd": 609.3065,
+     "profit": 18700.594165,
+     "month": 18825.869488999997
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 549.914,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Fulham v Brentford",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "NO on Fulham to win",
+   "price": 0.7,
+   "cost": 0.7104999999999999,
+   "fair": 0.7016418421314137,
+   "edge": -0.008858157868586236,
+   "tier": null,
+   "for": [
+    {
+     "name": "beautifulobsession",
+     "usd": 2545.0704,
+     "profit": 158803.863115,
+     "month": 19557.051262999972
+    },
+    {
+     "name": "rw-pmm-1",
+     "usd": 609.3065,
+     "profit": 18700.594165,
+     "month": 18825.869488999997
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 549.914,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Fulham v Brentford",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "the draw",
+   "price": 0.29,
+   "cost": 0.300295,
+   "fair": 0.2756020271836942,
+   "edge": -0.02469297281630578,
+   "tier": null,
+   "for": [
+    {
+     "name": "LightParadox",
+     "usd": 394.42,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Fulham v Brentford",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.72,
+   "cost": 0.73008,
+   "fair": 0.7243979728163058,
+   "edge": -0.005682027183694149,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "LightParadox",
+     "usd": 394.42,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    }
+   ]
+  },
+  {
+   "match": "Fulham v Brentford",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "Brentford to win",
+   "price": 0.42,
+   "cost": 0.43218,
+   "fair": 0.4260398149477194,
+   "edge": -0.006140185052280589,
+   "tier": null,
+   "for": [
+    {
+     "name": "beautifulobsession",
+     "usd": 988.0952,
+     "profit": 158803.863115,
+     "month": 19557.051262999972
+    }
+   ],
+   "against": [
+    {
+     "name": "LightParadox",
+     "usd": 1217.3952,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    },
+    {
+     "name": "12f842n2e76",
+     "usd": 649.935,
+     "profit": 63458.951529,
+     "month": 6882.556962999995
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 413.1328,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Fulham v Brentford",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "NO on Brentford to win",
+   "price": 0.5900000000000001,
+   "cost": 0.602095,
+   "fair": 0.5739601850522806,
+   "edge": -0.02813481494771941,
+   "tier": null,
+   "for": [
+    {
+     "name": "LightParadox",
+     "usd": 1217.3952,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    },
+    {
+     "name": "12f842n2e76",
+     "usd": 649.935,
+     "profit": 63458.951529,
+     "month": 6882.556962999995
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 413.1328,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": [
+    {
+     "name": "beautifulobsession",
+     "usd": 988.0952,
+     "profit": 158803.863115,
+     "month": 19557.051262999972
+    }
+   ]
+  },
+  {
+   "match": "Ipswich Town v Newcastle United",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "Ipswich Town to win",
+   "price": 0.26,
+   "cost": 0.26962,
+   "fair": 0.25653079685315644,
+   "edge": -0.013089203146843587,
+   "tier": null,
+   "for": [
+    {
+     "name": "Garry997",
+     "usd": 382.4837,
+     "profit": 12762.656421,
+     "month": 740.7566999999999
+    }
+   ],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 501.7206,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Ipswich Town v Newcastle United",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "NO on Ipswich Town to win",
+   "price": 0.75,
+   "cost": 0.759375,
+   "fair": 0.7434692031468435,
+   "edge": -0.015905796853156517,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 501.7206,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": [
+    {
+     "name": "Garry997",
+     "usd": 382.4837,
+     "profit": 12762.656421,
+     "month": 740.7566999999999
+    }
+   ]
+  },
+  {
+   "match": "Ipswich Town v Newcastle United",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "the draw",
+   "price": 0.27,
+   "cost": 0.279855,
+   "fair": 0.2656177188125326,
+   "edge": -0.014237281187467421,
+   "tier": null,
+   "for": [
+    {
+     "name": "12f842n2e76",
+     "usd": 294.415,
+     "profit": 63458.951529,
+     "month": 6882.556962999995
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Ipswich Town v Newcastle United",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.74,
+   "cost": 0.74962,
+   "fair": 0.7343822811874674,
+   "edge": -0.015237718812532552,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "12f842n2e76",
+     "usd": 294.415,
+     "profit": 63458.951529,
+     "month": 6882.556962999995
+    }
+   ]
+  },
+  {
+   "match": "Ipswich Town v Newcastle United",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "Newcastle United to win",
+   "price": 0.48,
+   "cost": 0.49248,
+   "fair": 0.477851484334311,
+   "edge": -0.014628515665688957,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "pm13333",
+     "usd": 4038.4575,
+     "profit": 27626.944955,
+     "month": 15611.999580999998
+    },
+    {
+     "name": "pltrkr111",
+     "usd": 4038.4575,
+     "profit": 45127.83074,
+     "month": 9640.893046000005
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 3909.6534,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "P1kaso",
+     "usd": 522.5801,
+     "profit": 160628.191513,
+     "month": 39529.357352000006
+    },
+    {
+     "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+     "usd": 467.103,
+     "profit": 12613248.237539,
+     "month": 4403866.315699001
+    }
+   ]
+  },
+  {
+   "match": "Ipswich Town v Newcastle United",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "NO on Newcastle United to win",
+   "price": 0.53,
+   "cost": 0.542455,
+   "fair": 0.522148515665689,
+   "edge": -0.020306484334311037,
+   "tier": null,
+   "for": [
+    {
+     "name": "pm13333",
+     "usd": 4038.4575,
+     "profit": 27626.944955,
+     "month": 15611.999580999998
+    },
+    {
+     "name": "pltrkr111",
+     "usd": 4038.4575,
+     "profit": 45127.83074,
+     "month": 9640.893046000005
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 3909.6534,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "P1kaso",
+     "usd": 522.5801,
+     "profit": 160628.191513,
+     "month": 39529.357352000006
+    },
+    {
+     "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+     "usd": 467.103,
+     "profit": 12613248.237539,
+     "month": 4403866.315699001
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Liverpool v Leeds United",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "Liverpool to win",
+   "price": 0.49,
+   "cost": 0.502495,
+   "fair": 0.4829468402495254,
+   "edge": -0.019548159750474636,
+   "tier": null,
+   "for": [
+    {
+     "name": "12f842n2e76",
+     "usd": 538.835,
+     "profit": 63458.951529,
+     "month": 6882.556962999995
+    },
+    {
+     "name": "toottoot",
+     "usd": 335.9837,
+     "profit": 47357.210014,
+     "month": 31871.915903
+    }
+   ],
+   "against": [
+    {
+     "name": "Gambleguy123",
+     "usd": 7830.2675,
+     "profit": 80939.179077,
+     "month": 99063.65088999999
+    },
+    {
+     "name": "ax2026",
+     "usd": 3086.3844,
+     "profit": 385060.561469,
+     "month": 385743.667126
+    },
+    {
+     "name": "Venusian",
+     "usd": 1053.8581,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    },
+    {
+     "name": "0x8Bb006d1bB8b1C5735DA79E81637e3dad6E3ca79-1768601841360",
+     "usd": 990.3846,
+     "profit": 49027.91912,
+     "month": 3952.5498089999965
+    },
+    {
+     "name": "MadridTime",
+     "usd": 704.4849,
+     "profit": 328929.383323,
+     "month": 278220.155165
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 613.7838,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "Limousin",
+     "usd": 315.4696,
+     "profit": 217782.679297,
+     "month": 232432.25253199998
+    }
+   ]
+  },
+  {
+   "match": "Liverpool v Leeds United",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "NO on Liverpool to win",
+   "price": 0.52,
+   "cost": 0.5324800000000001,
+   "fair": 0.5170531597504746,
+   "edge": -0.015426840249525453,
+   "tier": null,
+   "for": [
+    {
+     "name": "Gambleguy123",
+     "usd": 7830.2675,
+     "profit": 80939.179077,
+     "month": 99063.65088999999
+    },
+    {
+     "name": "ax2026",
+     "usd": 3086.3844,
+     "profit": 385060.561469,
+     "month": 385743.667126
+    },
+    {
+     "name": "Venusian",
+     "usd": 1053.8581,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    },
+    {
+     "name": "0x8Bb006d1bB8b1C5735DA79E81637e3dad6E3ca79-1768601841360",
+     "usd": 990.3846,
+     "profit": 49027.91912,
+     "month": 3952.5498089999965
+    },
+    {
+     "name": "MadridTime",
+     "usd": 704.4849,
+     "profit": 328929.383323,
+     "month": 278220.155165
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 613.7838,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "Limousin",
+     "usd": 315.4696,
+     "profit": 217782.679297,
+     "month": 232432.25253199998
+    }
+   ],
+   "against": [
+    {
+     "name": "12f842n2e76",
+     "usd": 538.835,
+     "profit": 63458.951529,
+     "month": 6882.556962999995
+    },
+    {
+     "name": "toottoot",
+     "usd": 335.9837,
+     "profit": 47357.210014,
+     "month": 31871.915903
+    }
+   ]
+  },
+  {
+   "match": "Liverpool v Leeds United",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "the draw",
+   "price": 0.26,
+   "cost": 0.26962,
+   "fair": 0.2636628695416327,
+   "edge": -0.005957130458367321,
+   "tier": null,
+   "for": [
+    {
+     "name": "Venusian",
+     "usd": 302.3484,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Liverpool v Leeds United",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.75,
+   "cost": 0.759375,
+   "fair": 0.7363371304583672,
+   "edge": -0.023037869541632783,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Venusian",
+     "usd": 302.3484,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    }
+   ]
+  },
+  {
+   "match": "Liverpool v Leeds United",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "Leeds United to win",
+   "price": 0.25,
+   "cost": 0.259375,
+   "fair": 0.25339029020884185,
+   "edge": -0.0059847097911581715,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "MadridTime",
+     "usd": 2114.6946,
+     "profit": 328929.383323,
+     "month": 278220.155165
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 1108.9269,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "capitalpiston2",
+     "usd": 293.5893,
+     "profit": 24448.681158,
+     "month": 3932.9467239999976
+    }
+   ]
+  },
+  {
+   "match": "Liverpool v Leeds United",
+   "kick": "2026-12-12T15:00:00+00:00",
+   "pick": "NO on Leeds United to win",
+   "price": 0.76,
+   "cost": 0.76912,
+   "fair": 0.7466097097911581,
+   "edge": -0.022510290208841877,
+   "tier": null,
+   "for": [
+    {
+     "name": "MadridTime",
+     "usd": 2114.6946,
+     "profit": 328929.383323,
+     "month": 278220.155165
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 1108.9269,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "capitalpiston2",
+     "usd": 293.5893,
+     "profit": 24448.681158,
+     "month": 3932.9467239999976
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Manchester City v Chelsea",
+   "kick": "2026-12-12T17:30:00+00:00",
+   "pick": "Manchester City to win",
+   "price": 0.59,
+   "cost": 0.6020949999999999,
+   "fair": 0.5728474240349178,
+   "edge": -0.029247575965082095,
+   "tier": null,
+   "for": [
+    {
+     "name": "rw-pmm-1",
+     "usd": 6753.5971,
+     "profit": 18700.594165,
+     "month": 18825.869488999997
+    },
+    {
+     "name": "pm13333",
+     "usd": 3966.1011,
+     "profit": 27626.944955,
+     "month": 15611.999580999998
+    },
+    {
+     "name": "pltrkr111",
+     "usd": 3966.1011,
+     "profit": 45127.83074,
+     "month": 9640.893046000005
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 1202.6345999999999,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "forecastication4",
+     "usd": 951.4406,
+     "profit": 331397.30395,
+     "month": 143047.28174099998
+    }
+   ],
+   "against": [
+    {
+     "name": "Limousin",
+     "usd": 9347.9863,
+     "profit": 217782.679297,
+     "month": 232432.25253199998
+    },
+    {
+     "name": "0x70C9dfFd7ec97c5A24c0B8b6E90A450662ccCaf5-1773501139637",
+     "usd": 1012.1951,
+     "profit": 16088.982474,
+     "month": 2539.499726
+    },
+    {
+     "name": "Venusian",
+     "usd": 970.7356,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    },
+    {
+     "name": "LightParadox",
+     "usd": 754.5509,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    }
+   ]
+  },
+  {
+   "match": "Manchester City v Chelsea",
+   "kick": "2026-12-12T17:30:00+00:00",
+   "pick": "NO on Manchester City to win",
+   "price": 0.42000000000000004,
+   "cost": 0.43218000000000006,
+   "fair": 0.42715257596508216,
+   "edge": -0.0050274240349179045,
+   "tier": null,
+   "for": [
+    {
+     "name": "Limousin",
+     "usd": 9347.9863,
+     "profit": 217782.679297,
+     "month": 232432.25253199998
+    },
+    {
+     "name": "0x70C9dfFd7ec97c5A24c0B8b6E90A450662ccCaf5-1773501139637",
+     "usd": 1012.1951,
+     "profit": 16088.982474,
+     "month": 2539.499726
+    },
+    {
+     "name": "Venusian",
+     "usd": 970.7356,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    },
+    {
+     "name": "LightParadox",
+     "usd": 754.5509,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    }
+   ],
+   "against": [
+    {
+     "name": "rw-pmm-1",
+     "usd": 6753.5971,
+     "profit": 18700.594165,
+     "month": 18825.869488999997
+    },
+    {
+     "name": "pm13333",
+     "usd": 3966.1011,
+     "profit": 27626.944955,
+     "month": 15611.999580999998
+    },
+    {
+     "name": "pltrkr111",
+     "usd": 3966.1011,
+     "profit": 45127.83074,
+     "month": 9640.893046000005
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 1202.6345999999999,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "forecastication4",
+     "usd": 951.4406,
+     "profit": 331397.30395,
+     "month": 143047.28174099998
+    }
+   ]
+  },
+  {
+   "match": "Manchester City v Chelsea",
+   "kick": "2026-12-12T17:30:00+00:00",
+   "pick": "the draw",
+   "price": 0.22,
+   "cost": 0.22858,
+   "fair": 0.22204407032546125,
+   "edge": -0.006535929674538754,
+   "tier": null,
+   "for": [
+    {
+     "name": "moshao123",
+     "usd": 462.5059,
+     "profit": 30701.403933,
+     "month": 10422.122452
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Manchester City v Chelsea",
+   "kick": "2026-12-12T17:30:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.79,
+   "cost": 0.7982950000000001,
+   "fair": 0.7779559296745387,
+   "edge": -0.02033907032546134,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "moshao123",
+     "usd": 462.5059,
+     "profit": 30701.403933,
+     "month": 10422.122452
+    }
+   ]
+  },
+  {
+   "match": "Manchester City v Chelsea",
+   "kick": "2026-12-12T17:30:00+00:00",
+   "pick": "Chelsea to win",
+   "price": 0.2,
+   "cost": 0.20800000000000002,
+   "fair": 0.205108505639621,
+   "edge": -0.0028914943603790266,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 1266.5492,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Manchester City v Chelsea",
+   "kick": "2026-12-12T17:30:00+00:00",
+   "pick": "NO on Chelsea to win",
+   "price": 0.81,
+   "cost": 0.8176950000000001,
+   "fair": 0.794891494360379,
+   "edge": -0.02280350563962108,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 1266.5492,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Arsenal v Bournemouth",
+   "kick": "2026-12-13T14:00:00+00:00",
+   "pick": "Bournemouth to win",
+   "price": 0.18,
+   "cost": 0.18738,
+   "fair": 0.17913434749054952,
+   "edge": -0.008245652509450474,
+   "tier": null,
+   "for": [
+    {
+     "name": "0xec1F9b28F4B5452a796888e6be9ac5eF422E4b07-1767472164103",
+     "usd": 2799.7882,
+     "profit": 21200.890859,
+     "month": 20746.757363
+    }
+   ],
+   "against": [
+    {
+     "name": "Belisarius2",
+     "usd": 8908.5892,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 2813.3322,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Arsenal v Bournemouth",
+   "kick": "2026-12-13T14:00:00+00:00",
+   "pick": "NO on Bournemouth to win",
+   "price": 0.83,
+   "cost": 0.837055,
+   "fair": 0.8208656525094504,
+   "edge": -0.016189347490549566,
+   "tier": null,
+   "for": [
+    {
+     "name": "Belisarius2",
+     "usd": 8908.5892,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 2813.3322,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": [
+    {
+     "name": "0xec1F9b28F4B5452a796888e6be9ac5eF422E4b07-1767472164103",
+     "usd": 2799.7882,
+     "profit": 21200.890859,
+     "month": 20746.757363
+    }
+   ]
+  },
+  {
+   "match": "Brighton and Hove Albion v Everton",
+   "kick": "2026-12-13T14:00:00+00:00",
+   "pick": "the draw",
+   "price": 0.25,
+   "cost": 0.259375,
+   "fair": 0.23679211030709346,
+   "edge": -0.02258288969290656,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "capitalpiston2",
+     "usd": 266.7113,
+     "profit": 24448.681158,
+     "month": 3932.9467239999976
+    }
+   ]
+  },
+  {
+   "match": "Brighton and Hove Albion v Everton",
+   "kick": "2026-12-13T14:00:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.76,
+   "cost": 0.76912,
+   "fair": 0.7632078896929065,
+   "edge": -0.005912110307093488,
+   "tier": null,
+   "for": [
+    {
+     "name": "capitalpiston2",
+     "usd": 266.7113,
+     "profit": 24448.681158,
+     "month": 3932.9467239999976
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Sunderland v Nottingham Forest",
+   "kick": "2026-12-13T14:00:00+00:00",
+   "pick": "Nottingham Forest to win",
+   "price": 0.46,
+   "cost": 0.47242,
+   "fair": 0.4426388419940531,
+   "edge": -0.029781158005946884,
+   "tier": null,
+   "for": [
+    {
+     "name": "0x8Bb006d1bB8b1C5735DA79E81637e3dad6E3ca79-1768601841360",
+     "usd": 989.1304,
+     "profit": 49027.91912,
+     "month": 3952.5498089999965
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Sunderland v Nottingham Forest",
+   "kick": "2026-12-13T14:00:00+00:00",
+   "pick": "NO on Nottingham Forest to win",
+   "price": 0.55,
+   "cost": 0.5623750000000001,
+   "fair": 0.5573611580059469,
+   "edge": -0.005013841994053192,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "0x8Bb006d1bB8b1C5735DA79E81637e3dad6E3ca79-1768601841360",
+     "usd": 989.1304,
+     "profit": 49027.91912,
+     "month": 3952.5498089999965
+    }
+   ]
+  },
+  {
+   "match": "Coventry City v Aston Villa",
+   "kick": "2026-12-13T16:30:00+00:00",
+   "pick": "Coventry City to win",
+   "price": 0.24,
+   "cost": 0.24911999999999998,
+   "fair": 0.24040178341940857,
+   "edge": -0.00871821658059141,
+   "tier": null,
+   "for": [
+    {
+     "name": "Notradecopy",
+     "usd": 587.5,
+     "profit": 64305.445653,
+     "month": 14072.695124000005
+    },
+    {
+     "name": "GamblingAddict12345",
+     "usd": 587.5,
+     "profit": 47475.795752,
+     "month": 10096.707654999998
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Coventry City v Aston Villa",
+   "kick": "2026-12-13T16:30:00+00:00",
+   "pick": "NO on Coventry City to win",
+   "price": 0.77,
+   "cost": 0.778855,
+   "fair": 0.7595982165805915,
+   "edge": -0.019256783419408507,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Notradecopy",
+     "usd": 587.5,
+     "profit": 64305.445653,
+     "month": 14072.695124000005
+    },
+    {
+     "name": "GamblingAddict12345",
+     "usd": 587.5,
+     "profit": 47475.795752,
+     "month": 10096.707654999998
+    }
+   ]
+  },
+  {
+   "match": "Crystal Palace v Manchester United",
+   "kick": "2026-12-13T19:00:00+00:00",
+   "pick": "Manchester United to win",
+   "price": 0.45,
+   "cost": 0.46237500000000004,
+   "fair": 0.44123758947125374,
+   "edge": -0.021137410528746292,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 409.8989,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Crystal Palace v Manchester United",
+   "kick": "2026-12-13T19:00:00+00:00",
+   "pick": "NO on Manchester United to win",
+   "price": 0.56,
+   "cost": 0.57232,
+   "fair": 0.5587624105287463,
+   "edge": -0.01355758947125374,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 409.8989,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Hull City v Tottenham Hotspur",
+   "kick": "2026-12-14T20:00:00+00:00",
+   "pick": "Hull City to win",
+   "price": 0.22,
+   "cost": 0.22858,
+   "fair": 0.2127808008929817,
+   "edge": -0.015799199107018297,
+   "tier": null,
+   "for": [
+    {
+     "name": "0x8Bb006d1bB8b1C5735DA79E81637e3dad6E3ca79-1768601841360",
+     "usd": 488.6363,
+     "profit": 49027.91912,
+     "month": 3952.5498089999965
+    }
+   ],
+   "against": [
+    {
+     "name": "capitalpiston2",
+     "usd": 378.4056,
+     "profit": 24448.681158,
+     "month": 3932.9467239999976
+    }
+   ]
+  },
+  {
+   "match": "Hull City v Tottenham Hotspur",
+   "kick": "2026-12-14T20:00:00+00:00",
+   "pick": "NO on Hull City to win",
+   "price": 0.79,
+   "cost": 0.7982950000000001,
+   "fair": 0.7872191991070183,
+   "edge": -0.011075800892981769,
+   "tier": null,
+   "for": [
+    {
+     "name": "capitalpiston2",
+     "usd": 378.4056,
+     "profit": 24448.681158,
+     "month": 3932.9467239999976
+    }
+   ],
+   "against": [
+    {
+     "name": "0x8Bb006d1bB8b1C5735DA79E81637e3dad6E3ca79-1768601841360",
+     "usd": 488.6363,
+     "profit": 49027.91912,
+     "month": 3952.5498089999965
+    }
+   ]
+  },
+  {
+   "match": "Hull City v Tottenham Hotspur",
+   "kick": "2026-12-14T20:00:00+00:00",
+   "pick": "Tottenham Hotspur to win",
+   "price": 0.54,
+   "cost": 0.55242,
+   "fair": 0.5290451606902004,
+   "edge": -0.023374839309799667,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 629.16,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": [
+    {
+     "name": "0x8Bb006d1bB8b1C5735DA79E81637e3dad6E3ca79-1768601841360",
+     "usd": 1978.7234,
+     "profit": 49027.91912,
+     "month": 3952.5498089999965
+    }
+   ]
+  },
+  {
+   "match": "Hull City v Tottenham Hotspur",
+   "kick": "2026-12-14T20:00:00+00:00",
+   "pick": "NO on Tottenham Hotspur to win",
+   "price": 0.47,
+   "cost": 0.48245499999999997,
+   "fair": 0.47095483930979964,
+   "edge": -0.011500160690200323,
+   "tier": null,
+   "for": [
+    {
+     "name": "0x8Bb006d1bB8b1C5735DA79E81637e3dad6E3ca79-1768601841360",
+     "usd": 1978.7234,
+     "profit": 49027.91912,
+     "month": 3952.5498089999965
+    }
+   ],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 629.16,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Villarreal v Rayo Vallecano",
+   "kick": "2026-12-12T15:15:00+00:00",
+   "pick": "Rayo Vallecano to win",
+   "price": 0.21,
+   "cost": 0.218295,
+   "fair": 0.20991542427551876,
+   "edge": -0.008379575724481225,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "hi774c",
+     "usd": 5339.5698,
+     "profit": 559058.585977,
+     "month": 249174.34761399997
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 3077.9969,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "Belisarius2",
+     "usd": 2099.1627,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ]
+  },
+  {
+   "match": "Villarreal v Rayo Vallecano",
+   "kick": "2026-12-12T15:15:00+00:00",
+   "pick": "NO on Rayo Vallecano to win",
+   "price": 0.8,
+   "cost": 0.808,
+   "fair": 0.7900845757244812,
+   "edge": -0.017915424275518843,
+   "tier": null,
+   "for": [
+    {
+     "name": "hi774c",
+     "usd": 5339.5698,
+     "profit": 559058.585977,
+     "month": 249174.34761399997
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 3077.9969,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "Belisarius2",
+     "usd": 2099.1627,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "M\u00e1laga v Barcelona",
+   "kick": "2026-12-12T17:30:00+00:00",
+   "pick": "Barcelona to win",
+   "price": 0.85,
+   "cost": 0.856375,
+   "fair": 0.8331076390326171,
+   "edge": -0.02326736096738291,
+   "tier": null,
+   "for": [
+    {
+     "name": "jaylonbrown",
+     "usd": 928.4516,
+     "profit": 50474.290242,
+     "month": 26895.32915
+    },
+    {
+     "name": "capitalpiston2",
+     "usd": 491.2745,
+     "profit": 24448.681158,
+     "month": 3932.9467239999976
+    }
+   ],
+   "against": [
+    {
+     "name": "quirkytapir4758",
+     "usd": 9729.2392,
+     "profit": 240786.394141,
+     "month": 156320.140547
+    },
+    {
+     "name": "bomber",
+     "usd": 5253.3899,
+     "profit": 499486.279876,
+     "month": 155951.72740800004
+    },
+    {
+     "name": "Venusian",
+     "usd": 4416.618,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    },
+    {
+     "name": "MrDouche",
+     "usd": 3089.081,
+     "profit": 416559.154028,
+     "month": 25801.404064000002
+    },
+    {
+     "name": "LightParadox",
+     "usd": 501.9675,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    },
+    {
+     "name": "AltMind",
+     "usd": 457.1337,
+     "profit": 88441.371147,
+     "month": 75379.731545
+    }
+   ]
+  },
+  {
+   "match": "M\u00e1laga v Barcelona",
+   "kick": "2026-12-12T17:30:00+00:00",
+   "pick": "NO on Barcelona to win",
+   "price": 0.16000000000000003,
+   "cost": 0.16672000000000003,
+   "fair": 0.1668923609673829,
+   "edge": 0.00017236096738287854,
+   "tier": null,
+   "for": [
+    {
+     "name": "quirkytapir4758",
+     "usd": 9729.2392,
+     "profit": 240786.394141,
+     "month": 156320.140547
+    },
+    {
+     "name": "bomber",
+     "usd": 5253.3899,
+     "profit": 499486.279876,
+     "month": 155951.72740800004
+    },
+    {
+     "name": "Venusian",
+     "usd": 4416.618,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    },
+    {
+     "name": "MrDouche",
+     "usd": 3089.081,
+     "profit": 416559.154028,
+     "month": 25801.404064000002
+    },
+    {
+     "name": "LightParadox",
+     "usd": 501.9675,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    },
+    {
+     "name": "AltMind",
+     "usd": 457.1337,
+     "profit": 88441.371147,
+     "month": 75379.731545
+    }
+   ],
+   "against": [
+    {
+     "name": "jaylonbrown",
+     "usd": 928.4516,
+     "profit": 50474.290242,
+     "month": 26895.32915
+    },
+    {
+     "name": "capitalpiston2",
+     "usd": 491.2745,
+     "profit": 24448.681158,
+     "month": 3932.9467239999976
+    }
+   ]
+  },
+  {
+   "match": "Real Betis v Real Racing Club de Santander",
+   "kick": "2026-12-12T20:00:00+00:00",
+   "pick": "Real Betis to win",
+   "price": 0.66,
+   "cost": 0.67122,
+   "fair": 0.6581668507177993,
+   "edge": -0.013053149282200693,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "rw-pmm-1",
+     "usd": 2437.5504,
+     "profit": 18700.594165,
+     "month": 18825.869488999997
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 1747.8647,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "Venusian",
+     "usd": 514.1819,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    }
+   ]
+  },
+  {
+   "match": "Real Betis v Real Racing Club de Santander",
+   "kick": "2026-12-12T20:00:00+00:00",
+   "pick": "NO on Real Betis to win",
+   "price": 0.35,
+   "cost": 0.361375,
+   "fair": 0.34183314928220065,
+   "edge": -0.019541850717799347,
+   "tier": null,
+   "for": [
+    {
+     "name": "rw-pmm-1",
+     "usd": 2437.5504,
+     "profit": 18700.594165,
+     "month": 18825.869488999997
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 1747.8647,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "Venusian",
+     "usd": 514.1819,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Deportivo La Coru\u00f1a v Athletic Bilbao",
+   "kick": "2026-12-13T15:15:00+00:00",
+   "pick": "Deportivo La Coru\u00f1a to win",
+   "price": 0.29,
+   "cost": 0.300295,
+   "fair": 0.28513403736799353,
+   "edge": -0.015160962632006447,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 319.4801,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Deportivo La Coru\u00f1a v Athletic Bilbao",
+   "kick": "2026-12-13T15:15:00+00:00",
+   "pick": "NO on Deportivo La Coru\u00f1a to win",
+   "price": 0.72,
+   "cost": 0.73008,
+   "fair": 0.7148659626320064,
+   "edge": -0.015214037367993538,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 319.4801,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Deportivo La Coru\u00f1a v Athletic Bilbao",
+   "kick": "2026-12-13T15:15:00+00:00",
+   "pick": "Athletic Bilbao to win",
+   "price": 0.45,
+   "cost": 0.46237500000000004,
+   "fair": 0.4386677497969131,
+   "edge": -0.02370725020308695,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 402.3117,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": [
+    {
+     "name": "PiMaak",
+     "usd": 481.74,
+     "profit": 15834.923193,
+     "month": 3200.5956160000005
+    }
+   ]
+  },
+  {
+   "match": "Deportivo La Coru\u00f1a v Athletic Bilbao",
+   "kick": "2026-12-13T15:15:00+00:00",
+   "pick": "NO on Athletic Bilbao to win",
+   "price": 0.56,
+   "cost": 0.57232,
+   "fair": 0.5613322502030869,
+   "edge": -0.010987749796913193,
+   "tier": null,
+   "for": [
+    {
+     "name": "PiMaak",
+     "usd": 481.74,
+     "profit": 15834.923193,
+     "month": 3200.5956160000005
+    }
+   ],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 402.3117,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "1. FC K\u00f6ln v RB Leipzig",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "1. FC K\u00f6ln to win",
+   "price": 0.24,
+   "cost": 0.24911999999999998,
+   "fair": 0.24793728986579505,
+   "edge": -0.0011827101342049284,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "MadridTime",
+     "usd": 1255.9759,
+     "profit": 328929.383323,
+     "month": 278220.155165
+    },
+    {
+     "name": "LightParadox",
+     "usd": 306.4487,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    }
+   ]
+  },
+  {
+   "match": "1. FC K\u00f6ln v RB Leipzig",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "NO on 1. FC K\u00f6ln to win",
+   "price": 0.77,
+   "cost": 0.778855,
+   "fair": 0.752062710134205,
+   "edge": -0.02679228986579496,
+   "tier": null,
+   "for": [
+    {
+     "name": "MadridTime",
+     "usd": 1255.9759,
+     "profit": 328929.383323,
+     "month": 278220.155165
+    },
+    {
+     "name": "LightParadox",
+     "usd": 306.4487,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "1. FC K\u00f6ln v RB Leipzig",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "RB Leipzig to win",
+   "price": 0.54,
+   "cost": 0.55242,
+   "fair": 0.5238674995551476,
+   "edge": -0.02855250044485247,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 328.7753,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "1. FC K\u00f6ln v RB Leipzig",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "NO on RB Leipzig to win",
+   "price": 0.47,
+   "cost": 0.48245499999999997,
+   "fair": 0.47613250044485245,
+   "edge": -0.0063224995551475205,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 328.7753,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Borussia Dortmund v Augsburg",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "Borussia Dortmund to win",
+   "price": 0.62,
+   "cost": 0.63178,
+   "fair": 0.5803917409712761,
+   "edge": -0.051388259028723904,
+   "tier": null,
+   "for": [
+    {
+     "name": "0x70C9dfFd7ec97c5A24c0B8b6E90A450662ccCaf5-1773501139637",
+     "usd": 1042.3728,
+     "profit": 16088.982474,
+     "month": 2539.499726
+    },
+    {
+     "name": "Belisarius2",
+     "usd": 651.1989,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ],
+   "against": [
+    {
+     "name": "TheOpportunist",
+     "usd": 466.2192,
+     "profit": 291431.01787,
+     "month": 194236.05568399996
+    }
+   ]
+  },
+  {
+   "match": "Borussia Dortmund v Augsburg",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "NO on Borussia Dortmund to win",
+   "price": 0.39,
+   "cost": 0.401895,
+   "fair": 0.4196082590287239,
+   "edge": 0.017713259028723893,
+   "tier": null,
+   "for": [
+    {
+     "name": "TheOpportunist",
+     "usd": 466.2192,
+     "profit": 291431.01787,
+     "month": 194236.05568399996
+    }
+   ],
+   "against": [
+    {
+     "name": "0x70C9dfFd7ec97c5A24c0B8b6E90A450662ccCaf5-1773501139637",
+     "usd": 1042.3728,
+     "profit": 16088.982474,
+     "month": 2539.499726
+    },
+    {
+     "name": "Belisarius2",
+     "usd": 651.1989,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ]
+  },
+  {
+   "match": "Borussia Dortmund v Augsburg",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "the draw",
+   "price": 0.21,
+   "cost": 0.218295,
+   "fair": 0.2111664939917279,
+   "edge": -0.007128506008272084,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "capitalpiston2",
+     "usd": 315.1607,
+     "profit": 24448.681158,
+     "month": 3932.9467239999976
+    }
+   ]
+  },
+  {
+   "match": "Borussia Dortmund v Augsburg",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.8,
+   "cost": 0.808,
+   "fair": 0.7888335060082721,
+   "edge": -0.019166493991727984,
+   "tier": null,
+   "for": [
+    {
+     "name": "capitalpiston2",
+     "usd": 315.1607,
+     "profit": 24448.681158,
+     "month": 3932.9467239999976
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Borussia Dortmund v Augsburg",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "Augsburg to win",
+   "price": 0.19,
+   "cost": 0.197695,
+   "fair": 0.2084417650369959,
+   "edge": 0.010746765036995898,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 4477.9124,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "Belisarius2",
+     "usd": 1507.8286,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ]
+  },
+  {
+   "match": "Borussia Dortmund v Augsburg",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "NO on Augsburg to win",
+   "price": 0.8200000000000001,
+   "cost": 0.8273800000000001,
+   "fair": 0.7915582349630041,
+   "edge": -0.03582176503699597,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 4477.9124,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "Belisarius2",
+     "usd": 1507.8286,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "SC Paderborn v Elversberg",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "SC Paderborn to win",
+   "price": 0.4,
+   "cost": 0.41200000000000003,
+   "fair": 0.4051284311672856,
+   "edge": -0.0068715688327144475,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "LightParadox",
+     "usd": 277.1404,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    }
+   ]
+  },
+  {
+   "match": "SC Paderborn v Elversberg",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "NO on SC Paderborn to win",
+   "price": 0.61,
+   "cost": 0.621895,
+   "fair": 0.5948715688327144,
+   "edge": -0.02702343116728556,
+   "tier": null,
+   "for": [
+    {
+     "name": "LightParadox",
+     "usd": 277.1404,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "SC Paderborn v Elversberg",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "Elversberg to win",
+   "price": 0.35,
+   "cost": 0.361375,
+   "fair": 0.34258228740812574,
+   "edge": -0.01879271259187426,
+   "tier": null,
+   "for": [
+    {
+     "name": "SparYel",
+     "usd": 1014.7058,
+     "profit": 61868.684252,
+     "month": 95205.003155
+    }
+   ],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 577.3421999999999,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "SC Paderborn v Elversberg",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "NO on Elversberg to win",
+   "price": 0.6599999999999999,
+   "cost": 0.6712199999999999,
+   "fair": 0.6574177125918743,
+   "edge": -0.013802287408125613,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 577.3421999999999,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": [
+    {
+     "name": "SparYel",
+     "usd": 1014.7058,
+     "profit": 61868.684252,
+     "month": 95205.003155
+    }
+   ]
+  },
+  {
+   "match": "VfB Stuttgart v Union Berlin",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "VfB Stuttgart to win",
+   "price": 0.64,
+   "cost": 0.65152,
+   "fair": 0.6650548122097975,
+   "edge": 0.013534812209797464,
+   "tier": null,
+   "for": [
+    {
+     "name": "venicemike",
+     "usd": 3316.066,
+     "profit": 41102.201405,
+     "month": 41102.081555
+    }
+   ],
+   "against": [
+    {
+     "name": "Limousin",
+     "usd": 2104.4102,
+     "profit": 217782.679297,
+     "month": 232432.25253199998
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 1549.3678,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "LightParadox",
+     "usd": 1143.1444,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    },
+    {
+     "name": "Venusian",
+     "usd": 974.0637,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    }
+   ]
+  },
+  {
+   "match": "VfB Stuttgart v Union Berlin",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "NO on VfB Stuttgart to win",
+   "price": 0.37,
+   "cost": 0.38165499999999997,
+   "fair": 0.33494518779020255,
+   "edge": -0.04670981220979742,
+   "tier": null,
+   "for": [
+    {
+     "name": "Limousin",
+     "usd": 2104.4102,
+     "profit": 217782.679297,
+     "month": 232432.25253199998
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 1549.3678,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "LightParadox",
+     "usd": 1143.1444,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    },
+    {
+     "name": "Venusian",
+     "usd": 974.0637,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    }
+   ],
+   "against": [
+    {
+     "name": "venicemike",
+     "usd": 3316.066,
+     "profit": 41102.201405,
+     "month": 41102.081555
+    }
+   ]
+  },
+  {
+   "match": "VfB Stuttgart v Union Berlin",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "the draw",
+   "price": 0.2,
+   "cost": 0.20800000000000002,
+   "fair": 0.18251504244855343,
+   "edge": -0.025484957551446585,
+   "tier": null,
+   "for": [
+    {
+     "name": "LightParadox",
+     "usd": 1493.9976,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 441.6852,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "VfB Stuttgart v Union Berlin",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.81,
+   "cost": 0.8176950000000001,
+   "fair": 0.8174849575514466,
+   "edge": -0.00021004244855349352,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "LightParadox",
+     "usd": 1493.9976,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 441.6852,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "VfB Stuttgart v Union Berlin",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "Union Berlin to win",
+   "price": 0.17,
+   "cost": 0.17705500000000002,
+   "fair": 0.15243014534164903,
+   "edge": -0.024624854658350986,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 707.3657999999998,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "forecastication4",
+     "usd": 351.9942,
+     "profit": 331397.30395,
+     "month": 143047.28174099998
+    },
+    {
+     "name": "Belisarius2",
+     "usd": 250.8674,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ]
+  },
+  {
+   "match": "VfB Stuttgart v Union Berlin",
+   "kick": "2026-12-12T14:30:00+00:00",
+   "pick": "NO on Union Berlin to win",
+   "price": 0.84,
+   "cost": 0.8467199999999999,
+   "fair": 0.847569854658351,
+   "edge": 0.0008498546583510791,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 707.3657999999998,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "forecastication4",
+     "usd": 351.9942,
+     "profit": 331397.30395,
+     "month": 143047.28174099998
+    },
+    {
+     "name": "Belisarius2",
+     "usd": 250.8674,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Borussia Monchengladbach v Eintracht Frankfurt",
+   "kick": "2026-12-12T17:30:00+00:00",
+   "pick": "the draw",
+   "price": 0.24,
+   "cost": 0.24911999999999998,
+   "fair": 0.23496190526932706,
+   "edge": -0.014158094730672921,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 355.5694,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Borussia Monchengladbach v Eintracht Frankfurt",
+   "kick": "2026-12-12T17:30:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.77,
+   "cost": 0.778855,
+   "fair": 0.765038094730673,
+   "edge": -0.013816905269326996,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 355.5694,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Borussia Monchengladbach v Eintracht Frankfurt",
+   "kick": "2026-12-12T17:30:00+00:00",
+   "pick": "Eintracht Frankfurt to win",
+   "price": 0.44,
+   "cost": 0.45232,
+   "fair": 0.43337418083009216,
+   "edge": -0.01894581916990784,
+   "tier": null,
+   "for": [
+    {
+     "name": "pleaseletmealone",
+     "usd": 1739.9816,
+     "profit": 377939.176028,
+     "month": 350853.93718899996
+    }
+   ],
+   "against": [
+    {
+     "name": "LightParadox",
+     "usd": 1325.6074,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 817.669,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "MadridTime",
+     "usd": 474.8118,
+     "profit": 328929.383323,
+     "month": 278220.155165
+    }
+   ]
+  },
+  {
+   "match": "Borussia Monchengladbach v Eintracht Frankfurt",
+   "kick": "2026-12-12T17:30:00+00:00",
+   "pick": "NO on Eintracht Frankfurt to win",
+   "price": 0.5700000000000001,
+   "cost": 0.5822550000000001,
+   "fair": 0.5666258191699078,
+   "edge": -0.015629180830092237,
+   "tier": null,
+   "for": [
+    {
+     "name": "LightParadox",
+     "usd": 1325.6074,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 817.669,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "MadridTime",
+     "usd": 474.8118,
+     "profit": 328929.383323,
+     "month": 278220.155165
+    }
+   ],
+   "against": [
+    {
+     "name": "pleaseletmealone",
+     "usd": 1739.9816,
+     "profit": 377939.176028,
+     "month": 350853.93718899996
+    }
+   ]
+  },
+  {
+   "match": "TSG Hoffenheim v Bayern Munich",
+   "kick": "2026-12-13T16:30:00+00:00",
+   "pick": "TSG Hoffenheim to win",
+   "price": 0.25,
+   "cost": 0.259375,
+   "fair": 0.25120463279415395,
+   "edge": -0.008170367205846074,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 389.09090000000003,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "TSG Hoffenheim v Bayern Munich",
+   "kick": "2026-12-13T16:30:00+00:00",
+   "pick": "NO on TSG Hoffenheim to win",
+   "price": 0.76,
+   "cost": 0.76912,
+   "fair": 0.748795367205846,
+   "edge": -0.020324632794153974,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 389.09090000000003,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "TSG Hoffenheim v Bayern Munich",
+   "kick": "2026-12-13T16:30:00+00:00",
+   "pick": "Bayern Munich to win",
+   "price": 0.54,
+   "cost": 0.55242,
+   "fair": 0.5284906209057337,
+   "edge": -0.02392937909426629,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 1142.632,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "TSG Hoffenheim v Bayern Munich",
+   "kick": "2026-12-13T16:30:00+00:00",
+   "pick": "NO on Bayern Munich to win",
+   "price": 0.47,
+   "cost": 0.48245499999999997,
+   "fair": 0.47150937909426627,
+   "edge": -0.0109456209057337,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 1142.632,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Werder Bremen v Bayer Leverkusen",
+   "kick": "2026-12-13T18:30:00+00:00",
+   "pick": "Bayer Leverkusen to win",
+   "price": 0.53,
+   "cost": 0.542455,
+   "fair": 0.5153892576946288,
+   "edge": -0.027065742305371177,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 333.7406,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Werder Bremen v Bayer Leverkusen",
+   "kick": "2026-12-13T18:30:00+00:00",
+   "pick": "NO on Bayer Leverkusen to win",
+   "price": 0.48,
+   "cost": 0.49248,
+   "fair": 0.48461074230537116,
+   "edge": -0.007869257694628817,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 333.7406,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Cagliari v Venezia",
+   "kick": "2026-12-12T14:00:00+00:00",
+   "pick": "Cagliari to win",
+   "price": 0.33,
+   "cost": 0.341055,
+   "fair": 0.31464638365140096,
+   "edge": -0.026408616348599034,
+   "tier": null,
+   "for": [
+    {
+     "name": "hi774c",
+     "usd": 257.3545,
+     "profit": 559058.585977,
+     "month": 249174.34761399997
+    }
+   ],
+   "against": [
+    {
+     "name": "LightParadox",
+     "usd": 3744.3242,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 2495.0162,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "Limousin",
+     "usd": 893.8696,
+     "profit": 217782.679297,
+     "month": 232432.25253199998
+    }
+   ]
+  },
+  {
+   "match": "Cagliari v Venezia",
+   "kick": "2026-12-12T14:00:00+00:00",
+   "pick": "NO on Cagliari to win",
+   "price": 0.6799999999999999,
+   "cost": 0.6908799999999999,
+   "fair": 0.685353616348599,
+   "edge": -0.005526383651400901,
+   "tier": null,
+   "for": [
+    {
+     "name": "LightParadox",
+     "usd": 3744.3242,
+     "profit": 436187.048493,
+     "month": 385718.31275
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 2495.0162,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "Limousin",
+     "usd": 893.8696,
+     "profit": 217782.679297,
+     "month": 232432.25253199998
+    }
+   ],
+   "against": [
+    {
+     "name": "hi774c",
+     "usd": 257.3545,
+     "profit": 559058.585977,
+     "month": 249174.34761399997
+    }
+   ]
+  },
+  {
+   "match": "Cagliari v Venezia",
+   "kick": "2026-12-12T14:00:00+00:00",
+   "pick": "the draw",
+   "price": 0.31,
+   "cost": 0.320695,
+   "fair": 0.29828862058695504,
+   "edge": -0.022406379413044963,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Belisarius2",
+     "usd": 2388.0344,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ]
+  },
+  {
+   "match": "Cagliari v Venezia",
+   "kick": "2026-12-12T14:00:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.7,
+   "cost": 0.7104999999999999,
+   "fair": 0.701711379413045,
+   "edge": -0.008788620586954954,
+   "tier": null,
+   "for": [
+    {
+     "name": "Belisarius2",
+     "usd": 2388.0344,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Cagliari v Venezia",
+   "kick": "2026-12-12T14:00:00+00:00",
+   "pick": "Venezia to win",
+   "price": 0.37,
+   "cost": 0.38165499999999997,
+   "fair": 0.38706499576164405,
+   "edge": 0.005409995761644082,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 2860.04,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Cagliari v Venezia",
+   "kick": "2026-12-12T14:00:00+00:00",
+   "pick": "NO on Venezia to win",
+   "price": 0.64,
+   "cost": 0.65152,
+   "fair": 0.6129350042383559,
+   "edge": -0.03858499576164409,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 2860.04,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Lecce v Sassuolo",
+   "kick": "2026-12-12T17:00:00+00:00",
+   "pick": "Lecce to win",
+   "price": 0.34,
+   "cost": 0.35122000000000003,
+   "fair": 0.3305914054744008,
+   "edge": -0.02062859452559923,
+   "tier": null,
+   "for": [
+    {
+     "name": "darkumbreon88",
+     "usd": 2792.9338,
+     "profit": 312733.461883,
+     "month": 63266.147080999974
+    }
+   ],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 2732.6115,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "MadridTime",
+     "usd": 1174.9391,
+     "profit": 328929.383323,
+     "month": 278220.155165
+    },
+    {
+     "name": "Venusian",
+     "usd": 330.7871,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    }
+   ]
+  },
+  {
+   "match": "Lecce v Sassuolo",
+   "kick": "2026-12-12T17:00:00+00:00",
+   "pick": "NO on Lecce to win",
+   "price": 0.6699999999999999,
+   "cost": 0.681055,
+   "fair": 0.6694085945255992,
+   "edge": -0.011646405474400767,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 2732.6115,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "MadridTime",
+     "usd": 1174.9391,
+     "profit": 328929.383323,
+     "month": 278220.155165
+    },
+    {
+     "name": "Venusian",
+     "usd": 330.7871,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    }
+   ],
+   "against": [
+    {
+     "name": "darkumbreon88",
+     "usd": 2792.9338,
+     "profit": 312733.461883,
+     "month": 63266.147080999974
+    }
+   ]
+  },
+  {
+   "match": "Lecce v Sassuolo",
+   "kick": "2026-12-12T17:00:00+00:00",
+   "pick": "the draw",
+   "price": 0.29,
+   "cost": 0.300295,
+   "fair": 0.29286626010494965,
+   "edge": -0.007428739895050329,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 973.2807999999999,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "capitalpiston2",
+     "usd": 854.4257,
+     "profit": 24448.681158,
+     "month": 3932.9467239999976
+    }
+   ]
+  },
+  {
+   "match": "Lecce v Sassuolo",
+   "kick": "2026-12-12T17:00:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.72,
+   "cost": 0.73008,
+   "fair": 0.7071337398950504,
+   "edge": -0.0229462601049496,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 973.2807999999999,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "capitalpiston2",
+     "usd": 854.4257,
+     "profit": 24448.681158,
+     "month": 3932.9467239999976
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Lecce v Sassuolo",
+   "kick": "2026-12-12T17:00:00+00:00",
+   "pick": "Sassuolo to win",
+   "price": 0.38,
+   "cost": 0.39178,
+   "fair": 0.37654233442064955,
+   "edge": -0.015237665579350468,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+     "usd": 5397.2937,
+     "profit": 12613248.237539,
+     "month": 4403866.315699001
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 1679.188,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "Belisarius2",
+     "usd": 1306.7937,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ]
+  },
+  {
+   "match": "Lecce v Sassuolo",
+   "kick": "2026-12-12T17:00:00+00:00",
+   "pick": "NO on Sassuolo to win",
+   "price": 0.63,
+   "cost": 0.641655,
+   "fair": 0.6234576655793505,
+   "edge": -0.018197334420649525,
+   "tier": null,
+   "for": [
+    {
+     "name": "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+     "usd": 5397.2937,
+     "profit": 12613248.237539,
+     "month": 4403866.315699001
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 1679.188,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    },
+    {
+     "name": "Belisarius2",
+     "usd": 1306.7937,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Como v Bologna",
+   "kick": "2026-12-12T19:45:00+00:00",
+   "pick": "Como to win",
+   "price": 0.62,
+   "cost": 0.63178,
+   "fair": 0.6057169113201615,
+   "edge": -0.02606308867983853,
+   "tier": null,
+   "for": [
+    {
+     "name": "darkumbreon88",
+     "usd": 1254.7122,
+     "profit": 312733.461883,
+     "month": 63266.147080999974
+    }
+   ],
+   "against": [
+    {
+     "name": "forecastication4",
+     "usd": 1540.0,
+     "profit": 331397.30395,
+     "month": 143047.28174099998
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 452.40259999999995,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Como v Bologna",
+   "kick": "2026-12-12T19:45:00+00:00",
+   "pick": "NO on Como to win",
+   "price": 0.39,
+   "cost": 0.401895,
+   "fair": 0.3942830886798385,
+   "edge": -0.00761191132016148,
+   "tier": null,
+   "for": [
+    {
+     "name": "forecastication4",
+     "usd": 1540.0,
+     "profit": 331397.30395,
+     "month": 143047.28174099998
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 452.40259999999995,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": [
+    {
+     "name": "darkumbreon88",
+     "usd": 1254.7122,
+     "profit": 312733.461883,
+     "month": 63266.147080999974
+    }
+   ]
+  },
+  {
+   "match": "Como v Bologna",
+   "kick": "2026-12-12T19:45:00+00:00",
+   "pick": "the draw",
+   "price": 0.24,
+   "cost": 0.24911999999999998,
+   "fair": 0.23409349229764698,
+   "edge": -0.015026507702353004,
+   "tier": null,
+   "for": [
+    {
+     "name": "pleaseletmealone",
+     "usd": 309.8289,
+     "profit": 377939.176028,
+     "month": 350853.93718899996
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Como v Bologna",
+   "kick": "2026-12-12T19:45:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.77,
+   "cost": 0.778855,
+   "fair": 0.765906507702353,
+   "edge": -0.01294849229764694,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "pleaseletmealone",
+     "usd": 309.8289,
+     "profit": 377939.176028,
+     "month": 350853.93718899996
+    }
+   ]
+  },
+  {
+   "match": "Napoli v AC Milan",
+   "kick": "2026-12-13T19:45:00+00:00",
+   "pick": "Napoli to win",
+   "price": 0.41,
+   "cost": 0.422095,
+   "fair": 0.41279936588219757,
+   "edge": -0.009295634117802432,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 412.0887,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Napoli v AC Milan",
+   "kick": "2026-12-13T19:45:00+00:00",
+   "pick": "NO on Napoli to win",
+   "price": 0.6,
+   "cost": 0.612,
+   "fair": 0.5872006341178024,
+   "edge": -0.024799365882197555,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 412.0887,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Paris Saint Germain v Paris FC",
+   "kick": "2026-12-12T16:15:00+00:00",
+   "pick": "Paris Saint Germain to win",
+   "price": 0.65,
+   "cost": 0.661375,
+   "fair": 0.6413465791841991,
+   "edge": -0.020028420815800918,
+   "tier": null,
+   "for": [
+    {
+     "name": "fraj0la",
+     "usd": 1444.0298,
+     "profit": 64436.832681,
+     "month": 3939.802226
+    },
+    {
+     "name": "rw-pmm-1",
+     "usd": 1066.1739,
+     "profit": 18700.594165,
+     "month": 18825.869488999997
+    },
+    {
+     "name": "OdileDeray",
+     "usd": 258.0,
+     "profit": 38414.863928,
+     "month": 2653.889239999997
+    }
+   ],
+   "against": [
+    {
+     "name": "Belisarius2",
+     "usd": 453.2905,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 310.9118,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Paris Saint Germain v Paris FC",
+   "kick": "2026-12-12T16:15:00+00:00",
+   "pick": "NO on Paris Saint Germain to win",
+   "price": 0.36,
+   "cost": 0.37151999999999996,
+   "fair": 0.35865342081580087,
+   "edge": -0.01286657918419909,
+   "tier": null,
+   "for": [
+    {
+     "name": "Belisarius2",
+     "usd": 453.2905,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 310.9118,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": [
+    {
+     "name": "fraj0la",
+     "usd": 1444.0298,
+     "profit": 64436.832681,
+     "month": 3939.802226
+    },
+    {
+     "name": "rw-pmm-1",
+     "usd": 1066.1739,
+     "profit": 18700.594165,
+     "month": 18825.869488999997
+    },
+    {
+     "name": "OdileDeray",
+     "usd": 258.0,
+     "profit": 38414.863928,
+     "month": 2653.889239999997
+    }
+   ]
+  },
+  {
+   "match": "Paris Saint Germain v Paris FC",
+   "kick": "2026-12-12T16:15:00+00:00",
+   "pick": "the draw",
+   "price": 0.2,
+   "cost": 0.20800000000000002,
+   "fair": 0.19643678185966343,
+   "edge": -0.01156321814033659,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Belisarius2",
+     "usd": 543.6889,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ]
+  },
+  {
+   "match": "Paris Saint Germain v Paris FC",
+   "kick": "2026-12-12T16:15:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.81,
+   "cost": 0.8176950000000001,
+   "fair": 0.8035632181403366,
+   "edge": -0.014131781859663461,
+   "tier": null,
+   "for": [
+    {
+     "name": "Belisarius2",
+     "usd": 543.6889,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Paris Saint Germain v Paris FC",
+   "kick": "2026-12-12T16:15:00+00:00",
+   "pick": "Paris FC to win",
+   "price": 0.17,
+   "cost": 0.17705500000000002,
+   "fair": 0.16221663895613747,
+   "edge": -0.014838361043862547,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "toottoot",
+     "usd": 3753.5087,
+     "profit": 47357.210014,
+     "month": 31871.915903
+    },
+    {
+     "name": "rw-pmm-1",
+     "usd": 502.2417,
+     "profit": 18700.594165,
+     "month": 18825.869488999997
+    }
+   ]
+  },
+  {
+   "match": "Paris Saint Germain v Paris FC",
+   "kick": "2026-12-12T16:15:00+00:00",
+   "pick": "NO on Paris FC to win",
+   "price": 0.84,
+   "cost": 0.8467199999999999,
+   "fair": 0.8377833610438625,
+   "edge": -0.008936638956137388,
+   "tier": null,
+   "for": [
+    {
+     "name": "toottoot",
+     "usd": 3753.5087,
+     "profit": 47357.210014,
+     "month": 31871.915903
+    },
+    {
+     "name": "rw-pmm-1",
+     "usd": 502.2417,
+     "profit": 18700.594165,
+     "month": 18825.869488999997
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Angers v Strasbourg",
+   "kick": "2026-12-12T19:45:00+00:00",
+   "pick": "the draw",
+   "price": 0.27,
+   "cost": 0.279855,
+   "fair": 0.2588699080157687,
+   "edge": -0.02098509198423132,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Belisarius2",
+     "usd": 383.5965,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ]
+  },
+  {
+   "match": "Angers v Strasbourg",
+   "kick": "2026-12-12T19:45:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.74,
+   "cost": 0.74962,
+   "fair": 0.7411300919842313,
+   "edge": -0.008489908015768655,
+   "tier": null,
+   "for": [
+    {
+     "name": "Belisarius2",
+     "usd": 383.5965,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Angers v Strasbourg",
+   "kick": "2026-12-12T19:45:00+00:00",
+   "pick": "Strasbourg to win",
+   "price": 0.5,
+   "cost": 0.5125,
+   "fair": 0.49408672798948744,
+   "edge": -0.018413272010512516,
+   "tier": null,
+   "for": [
+    {
+     "name": "Belisarius2",
+     "usd": 438.566,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ],
+   "against": [
+    {
+     "name": "ax2026",
+     "usd": 1934.0338,
+     "profit": 385060.561469,
+     "month": 385743.667126
+    }
+   ]
+  },
+  {
+   "match": "Angers v Strasbourg",
+   "kick": "2026-12-12T19:45:00+00:00",
+   "pick": "NO on Strasbourg to win",
+   "price": 0.51,
+   "cost": 0.522495,
+   "fair": 0.5059132720105126,
+   "edge": -0.016581727989487427,
+   "tier": null,
+   "for": [
+    {
+     "name": "ax2026",
+     "usd": 1934.0338,
+     "profit": 385060.561469,
+     "month": 385743.667126
+    }
+   ],
+   "against": [
+    {
+     "name": "Belisarius2",
+     "usd": 438.566,
+     "profit": 125194.427509,
+     "month": 125301.31722
+    }
+   ]
+  },
+  {
+   "match": "Le Havre v Le Mans FC",
+   "kick": "2026-12-12T19:45:00+00:00",
+   "pick": "the draw",
+   "price": 0.29,
+   "cost": 0.300295,
+   "fair": 0.29137954200817706,
+   "edge": -0.008915457991822917,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 544.2235,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Le Havre v Le Mans FC",
+   "kick": "2026-12-12T19:45:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.72,
+   "cost": 0.73008,
+   "fair": 0.7086204579918229,
+   "edge": -0.021459542008177013,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 544.2235,
+     "profit": 5636463.996898,
+     "month": 2310020.9515380003
+    }
+   ]
+  },
+  {
+   "match": "Memphis Grizzlies v Milwaukee Bucks",
+   "kick": "2026-12-12T22:10:00+00:00",
+   "pick": "Bucks to win",
+   "price": 0.23,
+   "cost": 0.238855,
+   "fair": 0.23020257826887663,
+   "edge": -0.008652421731123378,
+   "tier": null,
+   "for": [
+    {
+     "name": "Venusian",
+     "usd": 484.5937,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    }
+   ],
+   "against": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 1687.8243,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    },
+    {
+     "name": "0xD9E0AACa471f48F91A26E8669A805f2",
+     "usd": 1247.0525,
+     "profit": 2152043.405248,
+     "month": 296176.5480879999
+    }
+   ]
+  },
+  {
+   "match": "Memphis Grizzlies v Milwaukee Bucks",
+   "kick": "2026-12-12T22:10:00+00:00",
+   "pick": "Grizzlies to win",
+   "price": 0.78,
+   "cost": 0.7885800000000001,
+   "fair": 0.7697974217311234,
+   "edge": -0.018782578268876637,
+   "tier": null,
+   "for": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 1687.8243,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    },
+    {
+     "name": "0xD9E0AACa471f48F91A26E8669A805f2",
+     "usd": 1247.0525,
+     "profit": 2152043.405248,
+     "month": 296176.5480879999
+    }
+   ],
+   "against": [
+    {
+     "name": "Venusian",
+     "usd": 484.5937,
+     "profit": 285903.857794,
+     "month": 232902.81592300002
+    }
+   ]
+  },
+  {
+   "match": "Washington Wizards v Charlotte Hornets",
+   "kick": "2026-12-13T00:10:00+00:00",
+   "pick": "Hornets to win",
+   "price": 0.5,
+   "cost": 0.5125,
+   "fair": 0.47557840616966585,
+   "edge": -0.03692159383033411,
+   "tier": null,
+   "for": [
+    {
+     "name": "0xD9E0AACa471f48F91A26E8669A805f2",
+     "usd": 1042.2288,
+     "profit": 2152043.405248,
+     "month": 296176.5480879999
+    },
+    {
+     "name": "HomeRunHazard",
+     "usd": 753.1752999999999,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ],
+   "against": [
+    {
+     "name": "hi774c",
+     "usd": 505.0,
+     "profit": 559058.585977,
+     "month": 249174.34761399997
+    }
+   ]
+  },
+  {
+   "match": "Washington Wizards v Charlotte Hornets",
+   "kick": "2026-12-13T00:10:00+00:00",
+   "pick": "Wizards to win",
+   "price": 0.51,
+   "cost": 0.522495,
+   "fair": 0.5244215938303342,
+   "edge": 0.0019265938303341112,
+   "tier": null,
+   "for": [
+    {
+     "name": "hi774c",
+     "usd": 505.0,
+     "profit": 559058.585977,
+     "month": 249174.34761399997
+    }
+   ],
+   "against": [
+    {
+     "name": "0xD9E0AACa471f48F91A26E8669A805f2",
+     "usd": 1042.2288,
+     "profit": 2152043.405248,
+     "month": 296176.5480879999
+    },
+    {
+     "name": "HomeRunHazard",
+     "usd": 753.1752999999999,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ]
+  },
+  {
+   "match": "Philadelphia 76ers v Orlando Magic",
+   "kick": "2026-12-13T00:40:00+00:00",
+   "pick": "Magic to win",
+   "price": 0.43,
+   "cost": 0.442255,
+   "fair": 0.4231738035264484,
+   "edge": -0.01908119647355161,
+   "tier": null,
+   "for": [
+    {
+     "name": "AmphibiousCaldwellPope",
+     "usd": 848.47,
+     "profit": 60002.939538,
+     "month": 2258.457456999997
+    },
+    {
+     "name": "0xD9E0AACa471f48F91A26E8669A805f2",
+     "usd": 733.9849,
+     "profit": 2152043.405248,
+     "month": 296176.5480879999
+    },
+    {
+     "name": "HomeRunHazard",
+     "usd": 295.2067,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ],
+   "against": [
+    {
+     "name": "tiankongyi",
+     "usd": 290.9411,
+     "profit": 10933.221526,
+     "month": 2684.5713610000003
+    }
+   ]
+  },
+  {
+   "match": "Philadelphia 76ers v Orlando Magic",
+   "kick": "2026-12-13T00:40:00+00:00",
+   "pick": "76ers to win",
+   "price": 0.5800000000000001,
+   "cost": 0.59218,
+   "fair": 0.5768261964735516,
+   "edge": -0.01535380352644844,
+   "tier": null,
+   "for": [
+    {
+     "name": "tiankongyi",
+     "usd": 290.9411,
+     "profit": 10933.221526,
+     "month": 2684.5713610000003
+    }
+   ],
+   "against": [
+    {
+     "name": "AmphibiousCaldwellPope",
+     "usd": 848.47,
+     "profit": 60002.939538,
+     "month": 2258.457456999997
+    },
+    {
+     "name": "0xD9E0AACa471f48F91A26E8669A805f2",
+     "usd": 733.9849,
+     "profit": 2152043.405248,
+     "month": 296176.5480879999
+    },
+    {
+     "name": "HomeRunHazard",
+     "usd": 295.2067,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ]
+  },
+  {
+   "match": "Cleveland Cavaliers v Golden State Warriors",
+   "kick": "2026-12-13T01:10:00+00:00",
+   "pick": "Warriors to win",
+   "price": 0.44,
+   "cost": 0.45232,
+   "fair": 0.42929292929292934,
+   "edge": -0.023027070707070663,
+   "tier": null,
+   "for": [
+    {
+     "name": "Ticklepickles4444",
+     "usd": 2392.5696,
+     "profit": 44945.175992,
+     "month": 44945.175992
+    },
+    {
+     "name": "tiankongyi",
+     "usd": 374.1,
+     "profit": 10933.221526,
+     "month": 2684.5713610000003
+    }
+   ],
+   "against": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 2485.142,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    },
+    {
+     "name": "0xD9E0AACa471f48F91A26E8669A805f2",
+     "usd": 1680.061,
+     "profit": 2152043.405248,
+     "month": 296176.5480879999
+    },
+    {
+     "name": "AppleTiiime",
+     "usd": 546.5845,
+     "profit": 109767.527533,
+     "month": 50540.839006
+    }
+   ]
+  },
+  {
+   "match": "Cleveland Cavaliers v Golden State Warriors",
+   "kick": "2026-12-13T01:10:00+00:00",
+   "pick": "Cavaliers to win",
+   "price": 0.5700000000000001,
+   "cost": 0.5822550000000001,
+   "fair": 0.5707070707070707,
+   "edge": -0.01154792929292936,
+   "tier": null,
+   "for": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 2485.142,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    },
+    {
+     "name": "0xD9E0AACa471f48F91A26E8669A805f2",
+     "usd": 1680.061,
+     "profit": 2152043.405248,
+     "month": 296176.5480879999
+    },
+    {
+     "name": "AppleTiiime",
+     "usd": 546.5845,
+     "profit": 109767.527533,
+     "month": 50540.839006
+    }
+   ],
+   "against": [
+    {
+     "name": "Ticklepickles4444",
+     "usd": 2392.5696,
+     "profit": 44945.175992,
+     "month": 44945.175992
+    },
+    {
+     "name": "tiankongyi",
+     "usd": 374.1,
+     "profit": 10933.221526,
+     "month": 2684.5713610000003
+    }
+   ]
+  },
+  {
+   "match": "Miami Heat v New York Knicks",
+   "kick": "2026-12-13T01:40:00+00:00",
+   "pick": "Knicks to win",
+   "price": 0.46,
+   "cost": 0.47242,
+   "fair": 0.4540816326530612,
+   "edge": -0.018338367346938833,
+   "tier": null,
+   "for": [
+    {
+     "name": "monkeymashingkeyboard",
+     "usd": 2142.8103,
+     "profit": 1558157.619063,
+     "month": 158156.07215699996
+    }
+   ],
+   "against": [
+    {
+     "name": "0xD9E0AACa471f48F91A26E8669A805f2",
+     "usd": 737.8710999999998,
+     "profit": 2152043.405248,
+     "month": 296176.5480879999
+    },
+    {
+     "name": "HomeRunHazard",
+     "usd": 486.8022000000001,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    },
+    {
+     "name": "hi774c",
+     "usd": 422.857,
+     "profit": 559058.585977,
+     "month": 249174.34761399997
+    },
+    {
+     "name": "tiankongyi",
+     "usd": 285.9125,
+     "profit": 10933.221526,
+     "month": 2684.5713610000003
+    }
+   ]
+  },
+  {
+   "match": "Miami Heat v New York Knicks",
+   "kick": "2026-12-13T01:40:00+00:00",
+   "pick": "Heat to win",
+   "price": 0.55,
+   "cost": 0.5623750000000001,
+   "fair": 0.5459183673469388,
+   "edge": -0.0164566326530613,
+   "tier": null,
+   "for": [
+    {
+     "name": "0xD9E0AACa471f48F91A26E8669A805f2",
+     "usd": 737.8710999999998,
+     "profit": 2152043.405248,
+     "month": 296176.5480879999
+    },
+    {
+     "name": "HomeRunHazard",
+     "usd": 486.8022000000001,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    },
+    {
+     "name": "hi774c",
+     "usd": 422.857,
+     "profit": 559058.585977,
+     "month": 249174.34761399997
+    },
+    {
+     "name": "tiankongyi",
+     "usd": 285.9125,
+     "profit": 10933.221526,
+     "month": 2684.5713610000003
+    }
+   ],
+   "against": [
+    {
+     "name": "monkeymashingkeyboard",
+     "usd": 2142.8103,
+     "profit": 1558157.619063,
+     "month": 158156.07215699996
+    }
+   ]
+  },
+  {
+   "match": "Phoenix Suns v Minnesota Timberwolves",
+   "kick": "2026-12-13T02:10:00+00:00",
+   "pick": "Timberwolves to win",
+   "price": 0.52,
+   "cost": 0.5324800000000001,
+   "fair": 0.517948717948718,
+   "edge": -0.014531282051282068,
+   "tier": null,
+   "for": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 1189.1389,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    },
+    {
+     "name": "0x1bc32b",
+     "usd": 257.5,
+     "profit": 187592.77169,
+     "month": 50044.299048999994
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Phoenix Suns v Minnesota Timberwolves",
+   "kick": "2026-12-13T02:10:00+00:00",
+   "pick": "Suns to win",
+   "price": 0.49,
+   "cost": 0.502495,
+   "fair": 0.48205128205128206,
+   "edge": -0.020443717948717965,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 1189.1389,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    },
+    {
+     "name": "0x1bc32b",
+     "usd": 257.5,
+     "profit": 187592.77169,
+     "month": 50044.299048999994
+    }
+   ]
+  },
+  {
+   "match": "Utah Jazz v Denver Nuggets",
+   "kick": "2026-12-13T02:40:00+00:00",
+   "pick": "Nuggets to win",
+   "price": 0.66,
+   "cost": 0.67122,
+   "fair": 0.6605080831408776,
+   "edge": -0.010711916859122428,
+   "tier": null,
+   "for": [
+    {
+     "name": "0xD9E0AACa471f48F91A26E8669A805f2",
+     "usd": 335.632,
+     "profit": 2152043.405248,
+     "month": 296176.5480879999
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Utah Jazz v Denver Nuggets",
+   "kick": "2026-12-13T02:40:00+00:00",
+   "pick": "Jazz to win",
+   "price": 0.35,
+   "cost": 0.361375,
+   "fair": 0.33949191685912244,
+   "edge": -0.021883083140877557,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "0xD9E0AACa471f48F91A26E8669A805f2",
+     "usd": 335.632,
+     "profit": 2152043.405248,
+     "month": 296176.5480879999
+    }
+   ]
+  },
+  {
+   "match": "Portland Trail Blazers v Atlanta Hawks",
+   "kick": "2026-12-13T03:10:00+00:00",
+   "pick": "Hawks to win",
+   "price": 0.49,
+   "cost": 0.502495,
+   "fair": 0.4832904884318767,
+   "edge": -0.019204511568123306,
+   "tier": null,
+   "for": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 1064.9357,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    },
+    {
+     "name": "tiankongyi",
+     "usd": 406.5744,
+     "profit": 10933.221526,
+     "month": 2684.5713610000003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Portland Trail Blazers v Atlanta Hawks",
+   "kick": "2026-12-13T03:10:00+00:00",
+   "pick": "Trail Blazers to win",
+   "price": 0.52,
+   "cost": 0.5324800000000001,
+   "fair": 0.5167095115681234,
+   "edge": -0.015770488431876672,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 1064.9357,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    },
+    {
+     "name": "tiankongyi",
+     "usd": 406.5744,
+     "profit": 10933.221526,
+     "month": 2684.5713610000003
+    }
+   ]
+  },
+  {
+   "match": "Boston Bruins v New Jersey Devils",
+   "kick": "2026-12-12T18:10:00+00:00",
+   "pick": "Devils to win",
+   "price": 0.6,
+   "cost": 0.612,
+   "fair": 0.5810473815461347,
+   "edge": -0.03095261845386532,
+   "tier": null,
+   "for": [
+    {
+     "name": "0xd759e4",
+     "usd": 1531.7291,
+     "profit": 13509.697064,
+     "month": 9678.016222
+    }
+   ],
+   "against": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 969.0328,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ]
+  },
+  {
+   "match": "Boston Bruins v New Jersey Devils",
+   "kick": "2026-12-12T18:10:00+00:00",
+   "pick": "Bruins to win",
+   "price": 0.41000000000000003,
+   "cost": 0.42209500000000005,
+   "fair": 0.4189526184538654,
+   "edge": -0.003142381546134665,
+   "tier": null,
+   "for": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 969.0328,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ],
+   "against": [
+    {
+     "name": "0xd759e4",
+     "usd": 1531.7291,
+     "profit": 13509.697064,
+     "month": 9678.016222
+    }
+   ]
+  },
+  {
+   "match": "Columbus Blue Jackets v Montr\u00e9al Canadiens",
+   "kick": "2026-12-12T18:10:00+00:00",
+   "pick": "Canadiens to win",
+   "price": 0.53,
+   "cost": 0.542455,
+   "fair": 0.539440203562341,
+   "edge": -0.0030147964376590064,
+   "tier": null,
+   "for": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 941.6505,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Columbus Blue Jackets v Montr\u00e9al Canadiens",
+   "kick": "2026-12-12T18:10:00+00:00",
+   "pick": "Blue Jackets to win",
+   "price": 0.48,
+   "cost": 0.49248,
+   "fair": 0.460559796437659,
+   "edge": -0.03192020356234099,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 941.6505,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ]
+  },
+  {
+   "match": "Detroit Red Wings v Florida Panthers",
+   "kick": "2026-12-13T00:10:00+00:00",
+   "pick": "Panthers to win",
+   "price": 0.66,
+   "cost": 0.67122,
+   "fair": 0.6237623762376239,
+   "edge": -0.04745762376237617,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "quirkytapir4758",
+     "usd": 1098.8595,
+     "profit": 240786.394141,
+     "month": 156320.140547
+    }
+   ]
+  },
+  {
+   "match": "Detroit Red Wings v Florida Panthers",
+   "kick": "2026-12-13T00:10:00+00:00",
+   "pick": "Red Wings to win",
+   "price": 0.35,
+   "cost": 0.361375,
+   "fair": 0.37623762376237624,
+   "edge": 0.014862623762376237,
+   "tier": null,
+   "for": [
+    {
+     "name": "quirkytapir4758",
+     "usd": 1098.8595,
+     "profit": 240786.394141,
+     "month": 156320.140547
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Dallas Stars v St Louis Blues",
+   "kick": "2026-12-13T01:10:00+00:00",
+   "pick": "Blues to win",
+   "price": 0.37,
+   "cost": 0.38165499999999997,
+   "fair": 0.375,
+   "edge": -0.0066549999999999665,
+   "tier": null,
+   "for": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 279.1218,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Dallas Stars v St Louis Blues",
+   "kick": "2026-12-13T01:10:00+00:00",
+   "pick": "Stars to win",
+   "price": 0.64,
+   "cost": 0.65152,
+   "fair": 0.625,
+   "edge": -0.026519999999999988,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 279.1218,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ]
+  },
+  {
+   "match": "Colorado Avalanche v Washington Capitals",
+   "kick": "2026-12-13T02:10:00+00:00",
+   "pick": "Capitals to win",
+   "price": 0.44,
+   "cost": 0.45232,
+   "fair": 0.42606516290726815,
+   "edge": -0.026254837092731853,
+   "tier": null,
+   "for": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 520.7733,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Colorado Avalanche v Washington Capitals",
+   "kick": "2026-12-13T02:10:00+00:00",
+   "pick": "Avalanche to win",
+   "price": 0.5700000000000001,
+   "cost": 0.5822550000000001,
+   "fair": 0.5739348370927319,
+   "edge": -0.008320162907268225,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 520.7733,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ]
+  },
+  {
+   "match": "Seattle Kraken v Nashville Predators",
+   "kick": "2026-12-13T03:10:00+00:00",
+   "pick": "Predators to win",
+   "price": 0.59,
+   "cost": 0.6020949999999999,
+   "fair": 0.5985221674876848,
+   "edge": -0.003572832512315105,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "quirkytapir4758",
+     "usd": 1578.9173,
+     "profit": 240786.394141,
+     "month": 156320.140547
+    }
+   ]
+  },
+  {
+   "match": "Seattle Kraken v Nashville Predators",
+   "kick": "2026-12-13T03:10:00+00:00",
+   "pick": "Kraken to win",
+   "price": 0.42000000000000004,
+   "cost": 0.43218000000000006,
+   "fair": 0.4014778325123153,
+   "edge": -0.030702167487684784,
+   "tier": null,
+   "for": [
+    {
+     "name": "quirkytapir4758",
+     "usd": 1578.9173,
+     "profit": 240786.394141,
+     "month": 156320.140547
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Cleveland Browns v Atlanta Falcons",
+   "kick": "2026-12-13T18:00:00+00:00",
+   "pick": "Falcons to win",
+   "price": 0.39,
+   "cost": 0.401895,
+   "fair": 0.39408866995073893,
+   "edge": -0.007806330049261068,
+   "tier": null,
+   "for": [
+    {
+     "name": "primm",
+     "usd": 5354.8033,
+     "profit": 3902551.646961,
+     "month": 235011.4926529997
+    },
+    {
+     "name": "dv-pm",
+     "usd": 481.25,
+     "profit": 354125.827594,
+     "month": 41163.09796099999
+    },
+    {
+     "name": "Giannis2026",
+     "usd": 384.9906,
+     "profit": 85541.687111,
+     "month": 6.8434460000135005
+    },
+    {
+     "name": "bands1",
+     "usd": 312.6007,
+     "profit": 295913.295764,
+     "month": 522351.122819
+    }
+   ],
+   "against": [
+    {
+     "name": "MillyFilly",
+     "usd": 1537.4993,
+     "profit": 124862.207145,
+     "month": 5982.973404999997
+    }
+   ]
+  },
+  {
+   "match": "Cleveland Browns v Atlanta Falcons",
+   "kick": "2026-12-13T18:00:00+00:00",
+   "pick": "Browns to win",
+   "price": 0.62,
+   "cost": 0.63178,
+   "fair": 0.6059113300492611,
+   "edge": -0.025868669950738887,
+   "tier": null,
+   "for": [
+    {
+     "name": "MillyFilly",
+     "usd": 1537.4993,
+     "profit": 124862.207145,
+     "month": 5982.973404999997
+    }
+   ],
+   "against": [
+    {
+     "name": "primm",
+     "usd": 5354.8033,
+     "profit": 3902551.646961,
+     "month": 235011.4926529997
+    },
+    {
+     "name": "dv-pm",
+     "usd": 481.25,
+     "profit": 354125.827594,
+     "month": 41163.09796099999
+    },
+    {
+     "name": "Giannis2026",
+     "usd": 384.9906,
+     "profit": 85541.687111,
+     "month": 6.8434460000135005
+    },
+    {
+     "name": "bands1",
+     "usd": 312.6007,
+     "profit": 295913.295764,
+     "month": 522351.122819
+    }
+   ]
+  },
+  {
+   "match": "New York Jets v Denver Broncos",
+   "kick": "2026-12-13T18:00:00+00:00",
+   "pick": "Broncos to win",
+   "price": 0.6,
+   "cost": 0.612,
+   "fair": 0.598014888337469,
+   "edge": -0.013985111662531025,
+   "tier": null,
+   "for": [
+    {
+     "name": "darkumbreon88",
+     "usd": 7056.9107,
+     "profit": 312733.461883,
+     "month": 63266.147080999974
+    },
+    {
+     "name": "MillyFilly",
+     "usd": 446.25,
+     "profit": 124862.207145,
+     "month": 5982.973404999997
+    }
+   ],
+   "against": [
+    {
+     "name": "scootergene",
+     "usd": 2134.0503,
+     "profit": 145847.141303,
+     "month": 103630.28733300001
+    },
+    {
+     "name": "ic4cream",
+     "usd": 919.35,
+     "profit": 591218.101225,
+     "month": 108983.986912
+    }
+   ]
+  },
+  {
+   "match": "New York Jets v Denver Broncos",
+   "kick": "2026-12-13T18:00:00+00:00",
+   "pick": "Jets to win",
+   "price": 0.41000000000000003,
+   "cost": 0.42209500000000005,
+   "fair": 0.40198511166253104,
+   "edge": -0.020109888337469017,
+   "tier": null,
+   "for": [
+    {
+     "name": "scootergene",
+     "usd": 2134.0503,
+     "profit": 145847.141303,
+     "month": 103630.28733300001
+    },
+    {
+     "name": "ic4cream",
+     "usd": 919.35,
+     "profit": 591218.101225,
+     "month": 108983.986912
+    }
+   ],
+   "against": [
+    {
+     "name": "darkumbreon88",
+     "usd": 7056.9107,
+     "profit": 312733.461883,
+     "month": 63266.147080999974
+    },
+    {
+     "name": "MillyFilly",
+     "usd": 446.25,
+     "profit": 124862.207145,
+     "month": 5982.973404999997
+    }
+   ]
+  },
+  {
+   "match": "Detroit Lions v Tennessee Titans",
+   "kick": "2026-12-13T18:00:00+00:00",
+   "pick": "Titans to win",
+   "price": 0.19,
+   "cost": 0.197695,
+   "fair": 0.20234113712374582,
+   "edge": 0.004646137123745814,
+   "tier": null,
+   "for": [
+    {
+     "name": "venicemike",
+     "usd": 1014.5998,
+     "profit": 41102.201405,
+     "month": 41102.081555
+    },
+    {
+     "name": "dv-pm",
+     "usd": 344.655,
+     "profit": 354125.827594,
+     "month": 41163.09796099999
+    }
+   ],
+   "against": [
+    {
+     "name": "darkumbreon88",
+     "usd": 6416.9239,
+     "profit": 312733.461883,
+     "month": 63266.147080999974
+    },
+    {
+     "name": "MillyFilly",
+     "usd": 1227.1421,
+     "profit": 124862.207145,
+     "month": 5982.973404999997
+    },
+    {
+     "name": "HomeRunHazard",
+     "usd": 575.4878,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ]
+  },
+  {
+   "match": "Detroit Lions v Tennessee Titans",
+   "kick": "2026-12-13T18:00:00+00:00",
+   "pick": "Lions to win",
+   "price": 0.8200000000000001,
+   "cost": 0.8273800000000001,
+   "fair": 0.7976588628762542,
+   "edge": -0.02972113712374591,
+   "tier": null,
+   "for": [
+    {
+     "name": "darkumbreon88",
+     "usd": 6416.9239,
+     "profit": 312733.461883,
+     "month": 63266.147080999974
+    },
+    {
+     "name": "MillyFilly",
+     "usd": 1227.1421,
+     "profit": 124862.207145,
+     "month": 5982.973404999997
+    },
+    {
+     "name": "HomeRunHazard",
+     "usd": 575.4878,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ],
+   "against": [
+    {
+     "name": "venicemike",
+     "usd": 1014.5998,
+     "profit": 41102.201405,
+     "month": 41102.081555
+    },
+    {
+     "name": "dv-pm",
+     "usd": 344.655,
+     "profit": 354125.827594,
+     "month": 41163.09796099999
+    }
+   ]
+  },
+  {
+   "match": "Washington Commanders v Houston Texans",
+   "kick": "2026-12-13T18:00:00+00:00",
+   "pick": "Texans to win",
+   "price": 0.61,
+   "cost": 0.621895,
+   "fair": 0.6024691358024691,
+   "edge": -0.019425864197530895,
+   "tier": null,
+   "for": [
+    {
+     "name": "darkumbreon88",
+     "usd": 6342.2152,
+     "profit": 312733.461883,
+     "month": 63266.147080999974
+    },
+    {
+     "name": "HomeRunHazard",
+     "usd": 1307.0178,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    },
+    {
+     "name": "Giannis2026",
+     "usd": 1210.0,
+     "profit": 85541.687111,
+     "month": 6.8434460000135005
+    }
+   ],
+   "against": [
+    {
+     "name": "scootergene",
+     "usd": 4882.7925,
+     "profit": 145847.141303,
+     "month": 103630.28733300001
+    }
+   ]
+  },
+  {
+   "match": "Washington Commanders v Houston Texans",
+   "kick": "2026-12-13T18:00:00+00:00",
+   "pick": "Commanders to win",
+   "price": 0.4,
+   "cost": 0.41200000000000003,
+   "fair": 0.39753086419753086,
+   "edge": -0.014469135802469169,
+   "tier": null,
+   "for": [
+    {
+     "name": "scootergene",
+     "usd": 4882.7925,
+     "profit": 145847.141303,
+     "month": 103630.28733300001
+    }
+   ],
+   "against": [
+    {
+     "name": "darkumbreon88",
+     "usd": 6342.2152,
+     "profit": 312733.461883,
+     "month": 63266.147080999974
+    },
+    {
+     "name": "HomeRunHazard",
+     "usd": 1307.0178,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    },
+    {
+     "name": "Giannis2026",
+     "usd": 1210.0,
+     "profit": 85541.687111,
+     "month": 6.8434460000135005
+    }
+   ]
+  },
+  {
+   "match": "Philadelphia Eagles v Indianapolis Colts",
+   "kick": "2026-12-13T18:00:00+00:00",
+   "pick": "Colts to win",
+   "price": 0.42,
+   "cost": 0.43218,
+   "fair": 0.4114713216957606,
+   "edge": -0.020708678304239392,
+   "tier": null,
+   "for": [
+    {
+     "name": "monkeymashingkeyboard",
+     "usd": 8417.1358,
+     "profit": 1558157.619063,
+     "month": 158156.07215699996
+    },
+    {
+     "name": "Giannis2026",
+     "usd": 415.0,
+     "profit": 85541.687111,
+     "month": 6.8434460000135005
+    }
+   ],
+   "against": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 10225.7853,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    },
+    {
+     "name": "MillyFilly",
+     "usd": 511.875,
+     "profit": 124862.207145,
+     "month": 5982.973404999997
+    }
+   ]
+  },
+  {
+   "match": "Philadelphia Eagles v Indianapolis Colts",
+   "kick": "2026-12-13T18:00:00+00:00",
+   "pick": "Eagles to win",
+   "price": 0.5900000000000001,
+   "cost": 0.602095,
+   "fair": 0.5885286783042394,
+   "edge": -0.013566321695760664,
+   "tier": null,
+   "for": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 10225.7853,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    },
+    {
+     "name": "MillyFilly",
+     "usd": 511.875,
+     "profit": 124862.207145,
+     "month": 5982.973404999997
+    }
+   ],
+   "against": [
+    {
+     "name": "monkeymashingkeyboard",
+     "usd": 8417.1358,
+     "profit": 1558157.619063,
+     "month": 158156.07215699996
+    },
+    {
+     "name": "Giannis2026",
+     "usd": 415.0,
+     "profit": 85541.687111,
+     "month": 6.8434460000135005
+    }
+   ]
+  },
+  {
+   "match": "Las Vegas Raiders v Los Angeles Chargers",
+   "kick": "2026-12-13T21:05:00+00:00",
+   "pick": "Chargers to win",
+   "price": 0.41,
+   "cost": 0.422095,
+   "fair": 0.39408866995073893,
+   "edge": -0.028006330049261063,
+   "tier": null,
+   "for": [
+    {
+     "name": "MillyFilly",
+     "usd": 422.4257,
+     "profit": 124862.207145,
+     "month": 5982.973404999997
+    }
+   ],
+   "against": [
+    {
+     "name": "monkeymashingkeyboard",
+     "usd": 496.2954,
+     "profit": 1558157.619063,
+     "month": 158156.07215699996
+    }
+   ]
+  },
+  {
+   "match": "Las Vegas Raiders v Los Angeles Chargers",
+   "kick": "2026-12-13T21:05:00+00:00",
+   "pick": "Raiders to win",
+   "price": 0.6,
+   "cost": 0.612,
+   "fair": 0.6059113300492611,
+   "edge": -0.0060886699507388675,
+   "tier": null,
+   "for": [
+    {
+     "name": "monkeymashingkeyboard",
+     "usd": 496.2954,
+     "profit": 1558157.619063,
+     "month": 158156.07215699996
+    }
+   ],
+   "against": [
+    {
+     "name": "MillyFilly",
+     "usd": 422.4257,
+     "profit": 124862.207145,
+     "month": 5982.973404999997
+    }
+   ]
+  },
+  {
+   "match": "San Francisco 49ers v Los Angeles Rams",
+   "kick": "2026-12-13T21:25:00+00:00",
+   "pick": "Rams to win",
+   "price": 0.31,
+   "cost": 0.320695,
+   "fair": 0.3169642857142857,
+   "edge": -0.0037307142857143094,
+   "tier": null,
+   "for": [
+    {
+     "name": "primm",
+     "usd": 2588.9742,
+     "profit": 3902551.646961,
+     "month": 235011.4926529997
+    }
+   ],
+   "against": [
+    {
+     "name": "darkumbreon88",
+     "usd": 9608.2638,
+     "profit": 312733.461883,
+     "month": 63266.147080999974
+    }
+   ]
+  },
+  {
+   "match": "San Francisco 49ers v Los Angeles Rams",
+   "kick": "2026-12-13T21:25:00+00:00",
+   "pick": "49ers to win",
+   "price": 0.7,
+   "cost": 0.7104999999999999,
+   "fair": 0.6830357142857143,
+   "edge": -0.027464285714285608,
+   "tier": null,
+   "for": [
+    {
+     "name": "darkumbreon88",
+     "usd": 9608.2638,
+     "profit": 312733.461883,
+     "month": 63266.147080999974
+    }
+   ],
+   "against": [
+    {
+     "name": "primm",
+     "usd": 2588.9742,
+     "profit": 3902551.646961,
+     "month": 235011.4926529997
+    }
+   ]
+  },
+  {
+   "match": "Green Bay Packers v Buffalo Bills",
+   "kick": "2026-12-14T01:20:00+00:00",
+   "pick": "Bills to win",
+   "price": 0.57,
+   "cost": 0.582255,
+   "fair": 0.5681818181818182,
+   "edge": -0.014073181818181735,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 2106.3048,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ]
+  },
+  {
+   "match": "Green Bay Packers v Buffalo Bills",
+   "kick": "2026-12-14T01:20:00+00:00",
+   "pick": "Packers to win",
+   "price": 0.43999999999999995,
+   "cost": 0.45231999999999994,
+   "fair": 0.4318181818181818,
+   "edge": -0.02050181818181812,
+   "tier": null,
+   "for": [
+    {
+     "name": "HomeRunHazard",
+     "usd": 2106.3048,
+     "profit": 4600494.874689,
+     "month": 78518.7110919999
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Jacksonville Jaguars v Pittsburgh Steelers",
+   "kick": "2026-12-15T01:15:00+00:00",
+   "pick": "Steelers to win",
+   "price": 0.28,
+   "cost": 0.29008,
+   "fair": 0.279749478079332,
+   "edge": -0.010330521920668023,
+   "tier": null,
+   "for": [
+    {
+     "name": "MillyFilly",
+     "usd": 256.5698,
+     "profit": 124862.207145,
+     "month": 5982.973404999997
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Jacksonville Jaguars v Pittsburgh Steelers",
+   "kick": "2026-12-15T01:15:00+00:00",
+   "pick": "Jaguars to win",
+   "price": 0.73,
+   "cost": 0.7398549999999999,
+   "fair": 0.7202505219206681,
+   "edge": -0.019604478079331855,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "MillyFilly",
+     "usd": 256.5698,
+     "profit": 124862.207145,
+     "month": 5982.973404999997
+    }
+   ]
+  }
+ ]
+}

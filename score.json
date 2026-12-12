@@ -1,0 +1,188 @@
+{
+ "updated_utc": "2026-12-12T13:46+00:00",
+ "markets_seen": 1285,
+ "waiting": 0,
+ "not_started": 783,
+ "main": {
+  "n": 106,
+  "brier_poly": 0.21928207547169812,
+  "brier_book": 0.2206011000943396,
+  "by_gap": [
+   {
+    "gap": "under -4",
+    "n": 2,
+    "won": 1,
+    "expected_poly": 0.77,
+    "expected_book": 0.6671,
+    "ret": 0.15692535517608408
+   },
+   {
+    "gap": "-4 to -2",
+    "n": 27,
+    "won": 12,
+    "expected_poly": 14.13,
+    "expected_book": 13.675,
+    "ret": -0.09091926624730765
+   },
+   {
+    "gap": "-2 to 0",
+    "n": 66,
+    "won": 23,
+    "expected_poly": 22.490000000000002,
+    "expected_book": 22.3941,
+    "ret": -0.04094801077219962
+   },
+   {
+    "gap": "0 to +2",
+    "n": 8,
+    "won": 3,
+    "expected_poly": 3.0,
+    "expected_book": 3.1443,
+    "ret": 0.15117774410585602
+   },
+   {
+    "gap": "+2 to +4",
+    "n": 2,
+    "won": 0,
+    "expected_poly": 0.8500000000000001,
+    "expected_book": 0.9283,
+    "ret": -1.0
+   },
+   {
+    "gap": "+4 and up",
+    "n": 1,
+    "won": 0,
+    "expected_poly": 0.37,
+    "expected_book": 0.4311,
+    "ret": -1.0
+   }
+  ],
+  "wallets3": {
+   "n": 26,
+   "won": 11,
+   "expected": 12.29,
+   "ret": -0.057927154492134245
+  }
+ },
+ "longshot": {
+  "n": 396,
+  "brier_poly": 0.08316799747474748,
+  "brier_book": 0.08349660421717173,
+  "by_gap": [
+   {
+    "gap": "under -4",
+    "n": 1,
+    "won": 1,
+    "expected_poly": 0.21,
+    "expected_book": 0.1736,
+    "ret": 3.580956961909343
+   },
+   {
+    "gap": "-4 to -2",
+    "n": 17,
+    "won": 6,
+    "expected_poly": 3.62,
+    "expected_book": 3.3434,
+    "ret": 0.843383578071032
+   },
+   {
+    "gap": "-2 to 0",
+    "n": 350,
+    "won": 31,
+    "expected_poly": 32.663000000000004,
+    "expected_book": 31.0557,
+    "ret": -0.1451554290460615
+   },
+   {
+    "gap": "0 to +2",
+    "n": 28,
+    "won": 2,
+    "expected_poly": 2.06,
+    "expected_book": 2.2056,
+    "ret": 0.16942943167549432
+   }
+  ],
+  "wallets3": {
+   "n": 1,
+   "won": 1,
+   "expected": 0.6,
+   "ret": 0.6339869281045751
+  }
+ },
+ "clv": {
+  "main": [
+   {
+    "gap": "under -4",
+    "n": 22,
+    "markets": 7,
+    "clv": -0.0399031818181818,
+    "book_move": 0.0067636363636363606
+   },
+   {
+    "gap": "-4 to -2",
+    "n": 615,
+    "markets": 65,
+    "clv": -0.025008024390243938,
+    "book_move": 0.0011182113821138254
+   },
+   {
+    "gap": "-2 to 0",
+    "n": 1111,
+    "markets": 99,
+    "clv": -0.013266494149414958,
+    "book_move": -0.0008903690369036912
+   },
+   {
+    "gap": "0 to +2",
+    "n": 98,
+    "markets": 20,
+    "clv": -0.002246836734693872,
+    "book_move": -0.005046938775510206
+   }
+  ],
+  "longshot": [
+   {
+    "gap": "under -4",
+    "n": 7,
+    "markets": 2,
+    "clv": -0.018154999999999956,
+    "book_move": 0.030142857142857186
+   },
+   {
+    "gap": "-4 to -2",
+    "n": 216,
+    "markets": 52,
+    "clv": -0.019361253009259255,
+    "book_move": 0.004596296296296297
+   },
+   {
+    "gap": "-2 to 0",
+    "n": 2637,
+    "markets": 391,
+    "clv": -0.00977678168373158,
+    "book_move": -0.00041638225255972506
+   },
+   {
+    "gap": "0 to +2",
+    "n": 137,
+    "markets": 47,
+    "clv": 0.0015913781021897795,
+    "book_move": -0.0007153284671532849
+   }
+  ],
+  "picks": [
+   {
+    "match": "Anderlecht v TSG Hoffenheim",
+    "pick": "NO on TSG Hoffenheim to win",
+    "tier": "wallets",
+    "clv": 0.030200000000000005
+   },
+   {
+    "match": "Marseille v Celta Vigo",
+    "pick": "Marseille to win",
+    "tier": "price",
+    "clv": 0.0494
+   }
+  ]
+ }
+}
