@@ -21,6 +21,9 @@ r = cb.wallet_results([(1, "a", 1, 0, 100, .4), (2, "a", -1, 0, 50, .6), (3, "b"
 check("bought 100 at 40c, sold 50 at 60c, held 50 to the win", round(r["a"][0], 6), 40.0)
 check("loser loses the stake", round(r["b"][0], 6), -60.0)
 
+raw = {"timestamp": 5, "proxy_wallet": "a", "side": "BUY", "outcome_index": 0, "size": 1, "price": .5}
+check("trades without a valid side are dropped", len(cb.clean([raw, {**raw, "outcome_index": 999}, {**raw, "outcome_index": None}])), 1)
+
 # form: rolls off, needs profit and activity
 f = cb.Form(20)
 for i in range(20):
@@ -68,7 +71,7 @@ prices, sent = iter([.50, .56]), []
 cb.SERIES = {"5m": 300}
 cb.K = 5
 cb.market = lambda s, closed=False: m
-cb.trades = lambda c, pages=15: [buy(int(time.time()) - 1, f"w{i}") for i in range(5)]
+cb.trades = lambda c, pages=15: [buy(int(time.time()), f"w{i}") for i in range(5)]
 cb.ask = lambda m, side: next(prices)
 cb.DELAY = 0
 cb.QUIET = (24, 0)

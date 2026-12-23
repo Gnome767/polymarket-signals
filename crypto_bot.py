@@ -14,7 +14,7 @@ around break-even on 15-minute ones, so it is unproven: the messages carry its l
   python crypto_bot.py --once   one pass, print what it sees, send nothing
   python crypto_bot.py --stats  the paper record
 """
-import collections, csv, datetime as dt, json, math, os, socket, sqlite3, sys, time, urllib.parse
+import collections, csv, datetime as dt, json, math, os, socket, sqlite3, sys, time, traceback, urllib.parse
 
 import bot
 
@@ -115,6 +115,13 @@ def market(slug, closed=False):
     return got[0] if got else None
 
 
+def clean(raw):
+    """Sorted trade tuples. Now and then a trade arrives without a valid side (seen live on 23 Dec 2026): dropped."""
+    rows = [(t["timestamp"], t["proxy_wallet"], 1 if t["side"] == "BUY" else -1, t["outcome_index"], t["size"], t["price"])
+            for t in raw if t.get("outcome_index") in (0, 1)]
+    return sorted(rows, key=lambda x: x[0])
+
+
 def trades(condition, pages=15):
     out, cursor = [], None
     for _ in range(pages):
@@ -124,9 +131,7 @@ def trades(condition, pages=15):
         cursor = (res.get("pagination") or {}).get("next_cursor")
         if not cursor:
             break
-    rows = [(t["timestamp"], t["proxy_wallet"], 1 if t["side"] == "BUY" else -1, t["outcome_index"], t["size"], t["price"])
-            for t in out]
-    return sorted(rows, key=lambda x: x[0])
+    return clean(out)
 
 
 def ask(m, side):
@@ -355,8 +360,9 @@ class Runner:
                 self.enter()
                 self.look(int(time.time()))
                 time.sleep(POLL)
-            except (OSError, TimeoutError, KeyError, ValueError, TypeError) as e:  # network gap or a changed reply
-                print(f"{dt.datetime.now():%m-%d %H:%M:%S} {type(e).__name__}, trying again in 30 s", flush=True)
+            except Exception as e:  # one odd reply or a network gap must not stop the bot; the log says where it was
+                at = traceback.extract_tb(e.__traceback__)[-1]
+                print(f"{dt.datetime.now():%m-%d %H:%M:%S} {type(e).__name__} in {at.name}, trying again in 30 s", flush=True)
                 time.sleep(30)
 
 
