@@ -18,9 +18,11 @@ import collections, csv, datetime as dt, json, math, os, socket, sqlite3, sys, t
 
 import bot
 
-DB = os.path.join(bot.HERE, "crypto.db")
+LOCAL = os.path.join(os.path.expanduser("~"), ".polymarket-signals")  # outside OneDrive: written every few seconds
+os.makedirs(LOCAL, exist_ok=True)
+DB = os.path.join(LOCAL, "crypto.db")
 SIGNALS = os.path.join(bot.HERE, "crypto_signals.csv")
-LOG = os.path.join(bot.HERE, "crypto.log")
+LOG = os.path.join(LOCAL, "crypto.log")
 FIELDS = ["utc", "slug", "series", "side", "wallets_for", "wallets_against", "price_seen", "price", "cost", "alerted",
           "result", "pnl_per_dollar"]
 SERIES = {"5m": 300, "15m": 900}      # Polymarket slugs: btc-updown-5m-<start>, btc-updown-15m-<start>
