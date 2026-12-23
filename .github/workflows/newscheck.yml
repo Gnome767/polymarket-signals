@@ -1,0 +1,18 @@
+name: newscheck
+
+# Tests the Claude news check on the next two games. Sends nothing to Telegram and changes no state.
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: git fetch -q --depth=1 origin state && git show FETCH_HEAD:latest.json > latest.json
+      - run: python3 analyst.py
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}

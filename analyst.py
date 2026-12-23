@@ -47,7 +47,36 @@ def check(r):
                                 "WebSearch", "--max-turns", "10"], input=prompt, capture_output=True, text=True,
                                encoding="utf-8", errors="replace", timeout=300, cwd=d,
                                env={**env, "CLAUDE_CODE_OAUTH_TOKEN": token})
-        return parse(p.stdout)
+        try:
+            return parse(p.stdout)
+        except (ValueError, AttributeError):
+            why = " ".join((p.stdout + " " + p.stderr).split()).replace(token, "***")[-300:]
+            print(f"  news check: no usable reply (exit {p.returncode}): {why}")
+            return NONE
     except (OSError, ValueError, AttributeError, subprocess.SubprocessError) as e:
         print(f"  news check failed: {type(e).__name__}")
         return NONE
+
+
+def test(n=2):
+    """Run the real check on the next upcoming games from the last scan. Sends nothing and logs no picks."""
+    now = dt.datetime.now(dt.timezone.utc)
+    with open("latest.json", encoding="utf-8") as f:
+        rows = json.load(f)["rows"]
+    games = {}
+    for x in sorted(rows, key=lambda x: x["kick"]):
+        if dt.datetime.fromisoformat(x["kick"]) > now:
+            games.setdefault(x["match"], x)
+    failed = not games
+    for x in list(games.values())[:n]:
+        home, away = x["match"].split(" v ", 1)
+        t = dt.datetime.now()
+        got = check({**x, "game": {"home": home, "away": away, "kick": dt.datetime.fromisoformat(x["kick"])}})
+        print(f"{x['match']} ({x['kick'][:16]}), pick: {x['pick']}\n  {got['verdict']}: {got['text']}"
+              f"\n  took {(dt.datetime.now() - t).seconds}s", flush=True)
+        failed = failed or got is NONE
+    return failed
+
+
+if __name__ == "__main__":
+    raise SystemExit(test())
