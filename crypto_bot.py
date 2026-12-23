@@ -7,8 +7,8 @@ How it works
     that is a signal. Every signal is logged as a paper bet; only a few a day go to Telegram.
   - The paper bet pays the price 30 seconds AFTER the signal, plus the fee, because that is what a person can get.
 
-It cannot trade. Replaying a week of real trades (see README) this rule came out around break-even after fees, so it is
-unproven: the messages carry its live record, and alerts pause themselves if that record turns clearly negative.
+It cannot trade. Replaying a week of real trades (see README) this rule lost 2-3% on 5-minute markets and was
+around break-even on 15-minute ones, so it is unproven: the messages carry its live record, and alerts pause themselves if that record turns clearly negative.
 
   python crypto_bot.py          run until stopped (the scheduled task does this)
   python crypto_bot.py --once   one pass, print what it sees, send nothing
@@ -38,7 +38,8 @@ DELAY = 30              # seconds between signal and paper entry
 PRICE = (0.05, 0.95)    # paper bets
 ALERT_PRICE = (0.15, 0.80)
 ALERT_MIN_LEFT = 90     # seconds left in the market
-MAX_ALERTS = 8          # per day
+MAX_ALERTS = {"5m": 3, "15m": 5}  # per day; fewer for 5m, which did worse in the replay
+REPLAY = {"5m": "about -2% to -3% per $1", "15m": "about break-even, too close to call"}  # 16-23 Dec 2026, 30-60 s delay
 ALERT_GAP = 20 * 60
 QUIET = (22, 8)         # local hours without messages
 POLL = 8
@@ -110,15 +111,15 @@ def find_signal(trades, form, start, last):
 
 # ------------------------------------------------------------ Polymarket
 def market(slug, closed=False):
-    got = bot.get(f"{bot.GAMMA}/markets?slug={slug}" + ("&closed=true" if closed else ""), tries=2)
+    got = bot.get(bot.live(f"{bot.GAMMA}/markets?slug={slug}" + ("&closed=true" if closed else "")), tries=2)
     return got[0] if got else None
 
 
 def trades(condition, pages=15):
     out, cursor = [], None
     for _ in range(pages):
-        res = bot.get(f"{bot.DATA_API}/trades?condition={condition}&limit=500"
-                      + ("&cursor=" + urllib.parse.quote(cursor) if cursor else ""), tries=2)
+        res = bot.get(bot.live(f"{bot.DATA_API}/trades?condition={condition}&limit=500"
+                               + ("&cursor=" + urllib.parse.quote(cursor) if cursor else "")), tries=2)
         out += res["data"] or []
         cursor = (res.get("pagination") or {}).get("next_cursor")
         if not cursor:
@@ -131,7 +132,7 @@ def trades(condition, pages=15):
 def ask(m, side):
     """Cheapest price someone is selling this side for right now."""
     token = json.loads(m["clobTokenIds"])[side]
-    asks = bot.get(f"https://clob.polymarket.com/book?token_id={token}", tries=1).get("asks") or []
+    asks = bot.get(bot.live(f"https://clob.polymarket.com/book?token_id={token}"), tries=1).get("asks") or []
     return min((float(a["price"]) for a in asks), default=None)
 
 
@@ -203,6 +204,10 @@ def record(rows):
     return len(r), sum(x > 0 for x in r), mean, se
 
 
+def of(rows, series):
+    return [r for r in rows if r["series"] == series]
+
+
 def paused(rows):
     n, _, mean, se = record(rows)
     return n >= 200 and mean + se < 0
@@ -215,15 +220,16 @@ def record_line(rows):
     return f"Record so far: {n} paper bets, {won} won, {mean * 100:+.1f}% per $1 after fees."
 
 
-def may_alert(rows, now, left, price):
+def may_alert(rows, now, left, price, series):
     t = dt.datetime.fromtimestamp(now)
     if t.hour >= QUIET[0] or t.hour < QUIET[1] or left < ALERT_MIN_LEFT:
         return False
-    if price is None or not ALERT_PRICE[0] <= price <= ALERT_PRICE[1] or paused(rows):
+    if price is None or not ALERT_PRICE[0] <= price <= ALERT_PRICE[1] or paused(of(rows, series)):
         return False
-    sent = [dt.datetime.fromisoformat(r["utc"]).timestamp() for r in rows if r["alerted"] == "1"]
-    today = sum(dt.datetime.fromtimestamp(s).date() == t.date() for s in sent)
-    return today < MAX_ALERTS and (not sent or now - max(sent) >= ALERT_GAP)
+    when = lambda rs: [dt.datetime.fromisoformat(r["utc"]).timestamp() for r in rs if r["alerted"] == "1"]
+    sent = when(rows)
+    today = sum(dt.datetime.fromtimestamp(s).date() == t.date() for s in when(of(rows, series)))
+    return today < MAX_ALERTS[series] and (not sent or now - max(sent) >= ALERT_GAP)
 
 
 def message(series, start, side, n_for, n_against, price, left, rows):
@@ -235,8 +241,8 @@ def message(series, start, side, n_for, n_against, price, left, rows):
         f"Price {price * 100:.0f}c ({c:.0f}c with fee): it has to win {c:.0f} times in 100 just to break even.",
         f"{left // 60}:{left % 60:02d} left when this was sent.",
         "",
-        record_line(rows),
-        "PAPER SIGNAL, not a proven strategy. Copying winners was about break-even on a week of past markets.",
+        record_line(of(rows, series)),
+        f"PAPER SIGNAL, no proven edge. On a week of past {series} markets this rule made {REPLAY[series]} after fees.",
         f"https://polymarket.com/event/btc-updown-{series}-{start}"])
 
 
@@ -291,7 +297,7 @@ class Runner:
             _, side, a, b = found
             price = ask(m, side)
             left = start + step - int(time.time())
-            alert = may_alert(rows, now, left, price) and bot.send(message(s, start, side, a, b, price, left, rows))
+            alert = may_alert(rows, now, left, price, s) and bot.send(message(s, start, side, a, b, price, left, rows))
             self.wait.append({"slug": slug, "skip": price is None, "due": time.time() + DELAY, "m": m, "side": side, "row": {
                 "utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "slug": slug, "series": s,
                 "side": "Up" if side == 0 else "Down", "wallets_for": a, "wallets_against": b, "price_seen": price,
@@ -329,10 +335,12 @@ class Runner:
             changed = True
         if changed:
             write(rows)
-            if paused(rows) and not os.path.exists(LOG + ".paused"):
-                open(LOG + ".paused", "w").close()
-                bot.send("CRYPTO | Alerts paused: over the last paper bets this rule is clearly losing after fees. "
-                         "It keeps tracking on paper.\n" + record_line(rows))
+            for s in SERIES:
+                mark = f"{LOG}.paused-{s}"
+                if paused(of(rows, s)) and not os.path.exists(mark):
+                    open(mark, "w").close()
+                    bot.send(f"CRYPTO | {s} alerts paused: this rule is clearly losing after fees. "
+                             "It keeps tracking on paper.\n" + record_line(of(rows, s)))
 
     def run(self):
         next_learn = 0
@@ -353,7 +361,8 @@ class Runner:
 
 if __name__ == "__main__":
     if "--stats" in sys.argv:
-        print(record_line(read()))
+        for s in SERIES:
+            print(s, record_line(of(read(), s)))
     elif "--once" in sys.argv:
         r = Runner(dry=True)
         r.catch_up(int(time.time()), budget=200)

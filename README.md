@@ -24,10 +24,11 @@ A bet is only graded against odds fetched after it was made and within 3 hours o
 ## Crypto wallet bot (`crypto_bot.py`, laptop, continuous)
 Bitcoin up/down markets, 5 and 15 minutes. It works out every wallet's profit over the last 6 hours, and signals when 5+
 wallets that are winning now are on one side with at least twice as many as on the other. Every signal is a paper bet at
-the price 30 seconds later; at most 8 a day are sent (08:00-22:00, 20 minutes apart). Alerts pause themselves if the
+the price 30 seconds later; at most 8 a day are sent (5 for 15m, 3 for 5m; 08:00-22:00, 20 minutes apart). Alerts pause themselves if the
 record is clearly negative after 200 bets. `python crypto_bot.py --stats` prints the record.
 
-Replay on 992 five-minute markets (20-23 Dec 2026): -0.5% per $1 with a 30-second delay, -1.2% with 60 seconds, i.e. about break-even minus fees. It is unproven, so treat alerts as information only.
+Replay of 16-23 Dec 2026, paying the price 30-60 seconds later: 5-minute markets -1.8% to -3.1% per $1 (about 1,800 bets),
+15-minute markets -0.9% to +3.6% (about 430 bets), neither distinguishable from luck. It is unproven, so treat alerts as information only.
 
 It runs on the laptop because a 5-minute market needs a check every few seconds, which GitHub's scheduler cannot do.
 Windows task `PolymarketCrypto`; stop it with `Unregister-ScheduledTask PolymarketCrypto`.

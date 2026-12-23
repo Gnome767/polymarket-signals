@@ -65,6 +65,11 @@ def get(url, tries=5):
             time.sleep(4 * (i + 1))  # waits up to ~40 s in total; the home LTE link drops often
 
 
+def live(url):
+    """Polymarket caches replies per address, for minutes at a time; a changing dummy parameter gets the current one."""
+    return f"{url}{'&' if '?' in url else '?'}_={time.time_ns()}"
+
+
 # ---------------------------------------------------------------- fixtures and bookmaker prices
 def implied(ml):
     ml = float(ml)
@@ -424,7 +429,7 @@ def confirm(r, held):
         return None
     fx = {**g, "odds": event, "odds_utc": fetched}
     try:
-        markets = [get(f"{GAMMA}/markets?condition_ids={m['conditionId']}")[0] for m in g["markets"]]
+        markets = [get(live(f"{GAMMA}/markets?condition_ids={m['conditionId']}"))[0] for m in g["markets"]]
     except (urllib.error.URLError, TimeoutError, ConnectionError, IndexError, KeyError):
         return None
     if g.get("twoway"):

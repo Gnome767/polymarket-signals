@@ -43,16 +43,19 @@ check("small positions do not count", cb.find_signal([buy(100 + i, f"w{i}", 0, 1
 
 # when a message may go out
 noon = dt.datetime.now().replace(hour=12, minute=0, second=0, microsecond=0).timestamp()
-row = lambda ago, ret="", al="1": {"utc": dt.datetime.fromtimestamp(noon - ago, dt.timezone.utc).isoformat(), "alerted": al, "pnl_per_dollar": ret}
-check("normal case: yes", cb.may_alert([], noon, 200, .5), True)
-check("at night: no", cb.may_alert([], noon + 11 * 3600, 200, .5), False)
-check("too little time left: no", cb.may_alert([], noon, 60, .5), False)
-check("price too high: no", cb.may_alert([], noon, 200, .9), False)
-check("one was sent 5 minutes ago: no", cb.may_alert([row(300)], noon, 200, .5), False)
-check("daily limit reached: no", cb.may_alert([row(3600 + i) for i in range(8)], noon, 200, .5), False)
+row = lambda ago, ret="", al="1": {"utc": dt.datetime.fromtimestamp(noon - ago, dt.timezone.utc).isoformat(), "series": "5m", "alerted": al, "pnl_per_dollar": ret}
+check("normal case: yes", cb.may_alert([], noon, 200, .5, "5m"), True)
+check("at night: no", cb.may_alert([], noon + 11 * 3600, 200, .5, "5m"), False)
+check("too little time left: no", cb.may_alert([], noon, 60, .5, "5m"), False)
+check("price too high: no", cb.may_alert([], noon, 200, .9, "5m"), False)
+check("one was sent 5 minutes ago: no", cb.may_alert([row(300)], noon, 200, .5, "5m"), False)
+check("daily limit reached: no", cb.may_alert([row(3600 + i) for i in range(3)], noon, 200, .5, "5m"), False)
 lose = [row(9e5, "-1", "") for _ in range(150)] + [row(9e5, "0.8", "") for _ in range(60)]
-check("clearly losing record: alerts pause", (cb.paused(lose), cb.may_alert(lose, noon, 200, .5)), (True, False))
+check("clearly losing record: alerts pause", (cb.paused(lose), cb.may_alert(lose, noon, 200, .5, "5m")), (True, False))
 check("short bad run: no pause yet", cb.paused(lose[:100]), False)
+
+check("5m limit reached: 15m may still send", cb.may_alert([row(3600 + i) for i in range(3)], noon, 200, .5, "15m"), True)
+check("every request gets a new address, so no frozen copies", bot.live("http://x?a=1") != bot.live("http://x?a=1"), True)
 
 # a whole cycle against a fake Polymarket: signal, alert, entry at the later price, settlement
 start = int(time.time()) // 300 * 300
