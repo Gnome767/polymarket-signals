@@ -17,19 +17,19 @@ import longshots  # noqa: E402
 import critic  # noqa: E402
 import bankroll  # noqa: E402
 import oddsapi  # noqa: E402
+import analyst  # noqa: E402
 
 CFG = {
     "days_ahead": 6,
     "min_edge": 0.02,           # bookmaker probability minus (price + fee)
-    "min_wallets": 5,           # vetted wallets net on the same side
-    "price_only_edge": 0.04,    # price-gap picks that need no wallet support
+    "strong_edge": 0.03,        # STRONG: this gap against Pinnacle...
+    "strong_second": 0.02,      # ...and this one against the other bookmakers
+    "min_second": 0.01,         # every pick: the other bookmakers must also call it cheap by this much
     "long_min_ratio": 1.30,        # longshots: modelled chance must beat the cost by 30%
     "long_min_fair": 0.04,
     "long_min_price": 0.04,
     "long_max_price": 0.30,
     "long_max_spread": 0.03,
-    "min_agreement": 0.65,      # share of the wallets in a market that are on that side
-    "max_one_wallet": 0.5,      # no single wallet may hold more than this share of the money
     "min_position_usd": 250,    # ignore smaller holdings
     "max_spread": 0.04,
     "min_price": 0.15,
@@ -47,7 +47,7 @@ LOG = os.path.join(HERE, "picks.csv")
 LATEST = os.path.join(HERE, "latest.json")
 SNAP = os.path.join(HERE, "snapshots.csv")
 FIELDS = ["logged_utc", "kickoff_utc", "match", "pick", "condition_id", "outcome_index", "price", "cost",
-          "fair", "edge", "tier", "wallets_for", "wallets_against", "stake", "result", "pnl_per_dollar"]
+          "fair", "edge", "tier", "wallets_for", "wallets_against", "stake", "result", "pnl_per_dollar", "odds_utc"]
 
 
 def get(url, tries=5):
@@ -73,7 +73,7 @@ def implied(ml):
 
 def fixtures():
     if oddsapi.enabled():  # The Odds API (Pinnacle); ESPN only until a key is set
-        return oddsapi.fixtures(list(LEAGUES))
+        return oddsapi.fixtures(list(LEAGUES), closing=open_matches())
     now = dt.datetime.now(dt.timezone.utc)
     out = []
     for league in LEAGUES:
@@ -92,7 +92,7 @@ def fixtures():
 
 def us_fixtures():
     if oddsapi.enabled():
-        return oddsapi.fixtures(list(US_SPORTS))
+        return oddsapi.fixtures(list(US_SPORTS), closing=open_matches())
     now = dt.datetime.now(dt.timezone.utc)
     out = []
     for path in US_SPORTS:
@@ -110,6 +110,11 @@ def us_fixtures():
                 sides_ = {c["homeAway"]: c["team"]["displayName"] for c in comp["competitors"]}
                 out.append({"league": path, "id": e["id"], "kick": kick, "home": sides_["home"], "away": sides_["away"]})
     return out
+
+
+def open_matches():
+    """Games with an unsettled pick; their odds get one more refresh just before kickoff."""
+    return {r["match"] for r in read_log() if not r["result"]}
 
 
 def us_book(fx):
@@ -151,9 +156,19 @@ def us_game(fx, events):
         if len(home_ix) == 1 and len(away_ix) == 1 and home_ix != away_ix:
             book = us_book(fx)
             if book:
-                order = [book[0] if i == home_ix[0] else book[1] for i in (0, 1)]
-                return {**fx, "twoway": True, "markets": [ml[0]], "outs": outs, "book": order}
+                pick = lambda p: [p[0] if i == home_ix[0] else p[1] for i in (0, 1)] if p else None
+                return {**fx, "twoway": True, "home_ix": home_ix[0], "markets": [ml[0]], "outs": outs,
+                        "book": pick(book), "book2": pick(second(fx))}
     return None
+
+
+def second(fx):
+    """Second opinion on a game: the other bookmakers' median, in the order home(, draw), away."""
+    if "odds" not in fx:
+        return None
+    e = fx["odds"]
+    mid = [] if fx["league"] in US_SPORTS else ["Draw"]
+    return oddsapi.second(e, [e["home_team"], *mid, e["away_team"]])
 
 
 def book_probs(fx):
@@ -327,7 +342,9 @@ def candidates(games, held):
                 fair = g["book"][k] if idx == 0 else 1 - g["book"][k]
                 cost = price + rate * price * (1 - price)
                 yes, no = lean(held.get(market["conditionId"], {}), idx)
+                b2 = g.get("book2")
                 rows.append({"game": g, "k": k, "idx": idx, "price": price, "cost": cost, "fair": fair,
+                             "edge2": (b2[k] if idx == 0 else 1 - b2[k]) - cost if b2 else None,
                              "edge": fair - cost, "for": yes, "against": no, "condition": market["conditionId"],
                              "pick": label if idx == 0 else "NO on " + label})
     return rows
@@ -386,10 +403,41 @@ def long_message(r, stake=0.0):
 
 
 def tier(r):
-    """'wallets' = price gap plus vetted wallets, 'price' = a large price gap alone, None = no pick."""
-    if is_wallet_pick(r):
-        return "wallets"
-    return "price" if r["edge"] >= CFG["price_only_edge"] else None
+    """'strong' or 'moderate' by how far under BOTH bookmaker opinions the price is, None = no pick.
+    Wallets no longer count: over 73 paper bets, following them lost 7% and did not beat the closing price."""
+    e2 = r.get("edge2")
+    if r["edge"] < CFG["min_edge"] or (e2 is not None and e2 < CFG["min_second"]):
+        return None
+    if r["edge"] >= CFG["strong_edge"] and e2 is not None and e2 >= CFG["strong_second"]:
+        return "strong"
+    return "moderate"
+
+
+def confirm(r, held):
+    """The same bet priced again with bookmaker odds and a Polymarket quote from this minute, or None if the gap
+    is gone (then nothing is sent)."""
+    g = r["game"]
+    if "odds" not in g:
+        return r  # the ESPN fallback is fetched live already
+    event, fetched = oddsapi.recheck(g["league"], g["id"])
+    if not event:
+        return None
+    fx = {**g, "odds": event, "odds_utc": fetched}
+    try:
+        markets = [get(f"{GAMMA}/markets?condition_ids={m['conditionId']}")[0] for m in g["markets"]]
+    except (urllib.error.URLError, TimeoutError, ConnectionError, IndexError, KeyError):
+        return None
+    if g.get("twoway"):
+        book, b2, h = us_book(fx), second(fx), g["home_ix"]
+        turn = lambda p: ([p[0], p[1]] if h == 0 else [p[1], p[0]]) if p else None
+        book, b2 = turn(book), turn(b2)
+    else:
+        found = book_probs(fx)
+        book, b2 = found[0] if found else None, second(fx)
+    if not book:
+        return None
+    again = candidates([{**fx, "markets": markets, "book": book, "book2": b2}], held)
+    return next((x for x in again if x["condition"] == r["condition"] and x["idx"] == r["idx"] and is_pick(x)), None)
 
 
 def two_way_rows(g, held):
@@ -406,24 +454,13 @@ def two_way_rows(g, held):
         cost = price + rate * price * (1 - price)
         yes, no = lean(held.get(market["conditionId"], {}), idx)
         rows.append({"game": g, "k": None, "idx": idx, "price": price, "cost": cost, "fair": g["book"][idx],
-                     "edge": g["book"][idx] - cost, "for": yes, "against": no, "condition": market["conditionId"],
+                     "edge": g["book"][idx] - cost, "edge2": g["book2"][idx] - cost if g.get("book2") else None, "for": yes, "against": no, "condition": market["conditionId"],
                      "pick": f"{g['outs'][idx]} to win"})
     return rows
 
 
 def is_pick(r):
     return tier(r) is not None
-
-
-def is_wallet_pick(r):
-    if not r["for"]:
-        return False
-    money_for = sum(v for _, v in r["for"])
-    money_against = sum(v for _, v in r["against"])
-    n_for, n_all = len(r["for"]), len(r["for"]) + len(r["against"])
-    return (r["edge"] >= CFG["min_edge"] and n_for >= CFG["min_wallets"]
-            and n_for / n_all >= CFG["min_agreement"] and money_for > money_against
-            and r["for"][0][1] <= CFG["max_one_wallet"] * money_for)
 
 
 def stake_line(stake):
@@ -435,32 +472,30 @@ def stake_line(stake):
 
 def rating_line(r):
     """How many separate checks agree. Not a prediction that it wins, and not advice."""
-    if tier(r) == "wallets":
-        return ("SIGNAL: STRONG. Two separate checks agree (price gap and vetted wallets). "
-                "That raises confidence in the signal, not the chance of winning.")
-    return ("SIGNAL: MODERATE. One check only (price gap). Look at team news before deciding; "
-            "this is information, not advice.")
+    if tier(r) == "strong":
+        return ("SIGNAL: STRONG. Pinnacle and the other bookmakers both say this is clearly too cheap. "
+                "That raises confidence in the price, not the chance of winning.")
+    return "SIGNAL: MODERATE. Cheaper than the bookmakers' fair price, by a smaller margin."
 
 
 def message(r, wallets, stake=0.0):
     g = r["game"]
-    wallet_tier = tier(r) == "wallets"
-    lines = [rating_line(r), "",
-        "PAPER PICK, wallets + price (not a proven strategy)" if wallet_tier
-        else "PAPER PICK, price gap only, no wallet support (not a proven strategy)",
+    lines = ["SPORTS | " + rating_line(r), "",
+        "PAPER PICK (not a proven strategy)",
         f"{g['home']} v {g['away']}, {g['kick']:%a %d %b %H:%M} UTC",
         f"Bet: {r['pick']}",
         f"Polymarket price {r['price'] * 100:.0f}c ({r['cost'] * 100:.1f}c with fee). Skip if it costs more than "
-        f"{(r['fair'] - (CFG['min_edge'] if wallet_tier else CFG['price_only_edge'])) * 100:.1f}c with fee.",
+        f"{(r['fair'] - CFG['min_edge']) * 100:.1f}c with fee.",
         stake_line(stake),
         "",
         "Why:",
         f"- Bookmaker odds with margin removed say {r['fair'] * 100:.1f}%, a gap of {r['edge'] * 100:.1f} points.",
         f"- {len(r['for'])} vetted wallets are on this side, {len(r['against'])} against.",
     ]
-    if not wallet_tier:
-        lines.append("- One bookmaker is the only evidence. The gap may be Polymarket lagging, or the bookmaker "
-                     "being out of date: check team news before acting.")
+    if r.get("edge2") is not None:
+        lines.insert(-1, f"- The other bookmakers together say {(r['edge2'] + r['cost']) * 100:.1f}%.")
+    if g.get("odds_utc"):
+        lines.append(f"- Bookmaker odds fetched at {g['odds_utc'][11:16]} UTC, right before this message.")
     for w, usd in r["for"][:4]:
         info = wallets[w]
         lines.append(f"    {info['name']}: ${usd:,.0f} held; total profit ${info['pnl']:,.0f} all-time, "
@@ -516,6 +551,12 @@ def write_log(rows):
         w.writerows(rows)
 
 
+def fresh(g, hours=1.0):
+    """Gaps against older bookmaker odds are not shown as signals."""
+    t = g.get("odds_utc")
+    return not t or (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(t)).total_seconds() < hours * 3600
+
+
 def save_latest(rows, wallets, n_games, n_holders):
     """What the bot saw on this scan, for the chart and digest."""
     def people(lst):
@@ -528,25 +569,33 @@ def save_latest(rows, wallets, n_games, n_holders):
             g = r["game"]
             out["rows"].append({"match": f"{g['home']} v {g['away']}", "kick": g["kick"].isoformat(),
                                 "pick": r["pick"], "price": r["price"], "cost": r["cost"], "fair": r["fair"],
-                                "edge": r["edge"], "tier": tier(r), "for": people(r["for"]),
+                                "edge": r["edge"], "tier": tier(r) if fresh(g) else None, "for": people(r["for"]),
                                 "against": people(r["against"])})
     json.dump(out, open(LATEST, "w", encoding="utf-8"), indent=1)
 
 
 def snapshot(rows):
     """Keep every market's prices on every scan, so accuracy can be measured later on far more games."""
+    if os.path.exists(SNAP):  # files from before 23 Dec 2026 have no odds_utc column
+        with open(SNAP, encoding="utf-8") as f:
+            head = f.readline().rstrip("\n")
+            rest = f.read() if not head.endswith("odds_utc") else None
+        if rest is not None:
+            with open(SNAP, "w", encoding="utf-8", newline="") as f:
+                f.write(head + ",odds_utc\n" + "".join(x + ",\n" for x in rest.splitlines() if x))
     new = not os.path.exists(SNAP)
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
     with open(SNAP, "a", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         if new:
             w.writerow(["scan_utc", "kickoff_utc", "match", "outcome", "condition_id", "poly_ask_yes", "fair_book_yes",
-                        "wallets_for_yes", "wallets_against_yes"])
+                        "wallets_for_yes", "wallets_against_yes", "odds_utc"])
         for r in rows:
             if r["idx"] == 0:
                 g = r["game"]
                 w.writerow([now, g["kick"].isoformat(), f"{g['home']} v {g['away']}", r["pick"], r["condition"],
-                            f"{r['price']:.3f}", f"{r['fair']:.4f}", len(r["for"]), len(r["against"])])
+                            f"{r['price']:.3f}", f"{r['fair']:.4f}", len(r["for"]), len(r["against"]),
+                            (g.get("odds_utc") or now)[:16]])
 
 
 def settle():
@@ -569,7 +618,7 @@ def settle():
     if not done:
         print(f"{len(rows)} picks logged, none finished yet.")
         return
-    for name in ("wallets", "price", "longshot"):
+    for name in ("strong", "moderate", "wallets", "price", "longshot"):  # wallets/price: rules before 23 Dec 2026
         part = [r for r in done if r.get("tier", "wallets") == name]
         if part:
             profit = sum(float(r["pnl_per_dollar"]) for r in part)
@@ -587,7 +636,7 @@ def scan(dry=False):
             continue
         markets, found = sides(ev), book_probs(fx)
         if markets and found:
-            games.append({**fx, "markets": markets, "book": found[0], "ou": found[1], "slug": ev["slug"],
+            games.append({**fx, "markets": markets, "book": found[0], "book2": second(fx), "ou": found[1], "slug": ev["slug"],
                           "names": ev["title"].split(" vs. ", 1)})
     try:
         by_tag = {tag: us_events(tag) for tag in US_SPORTS.values()}
@@ -608,8 +657,8 @@ def scan(dry=False):
     save_latest(rows, wallets, len(games), len(names))
     snapshot(rows)
     picks = {}
-    # wallet-backed picks first, then the biggest gap; one pick per game
-    for r in sorted(filter(is_pick, rows), key=lambda r: (tier(r) != "wallets", -r["edge"])):
+    # strongest first; one pick per game
+    for r in sorted(filter(is_pick, rows), key=lambda r: (tier(r) != "strong", -r["edge"])):
         picks.setdefault(r["game"]["id"], r)
     log = read_log()
     seen = {(x["match"], x["kickoff_utc"]) for x in log if x.get("tier") != "longshot"}
@@ -621,16 +670,32 @@ def scan(dry=False):
         if key not in seen:
             new.append((r, key))
     print(f"{len(picks)} picks pass the rules, {len(new)} new")
-    for r, key in new:
+    confirmed = []
+    for stale, key in new:
+        if critic.seen_lately(key[0]):
+            continue  # judged and not sent in the last hours; asking again would only burn odds credits
+        r = confirm(stale, held)
+        if r is None:
+            print(f"  {key[0]}: {stale['pick']} had a gap of {stale['edge'] * 100:.1f}, gone on fresh prices")
+            continue
         review = critic.review(r, get)
         critic.record(r, review)
         if review["verdict"] == "veto":
             print(f"  critic vetoed {key[0]}: {r['pick']}")
             continue
+        confirmed.append(r)
         st = bankroll.stake(tier(r), r['fair'], r['cost'], log)
-        if review["verdict"] == "caution":
+        if st <= 0:
+            print(f"  {key[0]}: {r['pick']} passes, but the stake rounds to zero, so no message")
+            continue
+        news = analyst.check(r) if not dry else analyst.NONE
+        if news["verdict"] == "veto":
+            print(f"  analyst vetoed {key[0]}: {r['pick']} ({news['text'][:150]})")
+            continue
+        if "caution" in (review["verdict"], news["verdict"]):
+            review["verdict"] = "caution"
             st = round(st / 2, 2)
-        text = "\n".join([message(r, wallets, st)] + critic.block(r, review, st))
+        text = "\n".join([message(r, wallets, st), "", "News: " + news["text"]] + critic.block(r, review, st))
         if dry:
             print("\n" + text)
             continue
@@ -640,7 +705,8 @@ def scan(dry=False):
                     "kickoff_utc": key[1], "match": key[0], "pick": r["pick"], "condition_id": r["condition"],
                     "outcome_index": r["idx"], "price": f"{r['price']:.3f}", "cost": f"{r['cost']:.4f}",
                     "fair": f"{r['fair']:.4f}", "edge": f"{r['edge']:.4f}", "tier": tier(r), "wallets_for": len(r["for"]),
-                    "wallets_against": len(r["against"]), "stake": st, "result": "", "pnl_per_dollar": ""})
+                    "wallets_against": len(r["against"]), "stake": st, "result": "", "pnl_per_dollar": "",
+                    "odds_utc": r["game"].get("odds_utc", "")[:16]})
     long_rows = []
     for g in games:
         try:
@@ -656,6 +722,8 @@ def scan(dry=False):
             critic.record(best, review)
         if review and review["verdict"] != "veto":
             st = bankroll.stake('longshot', best['fair'], best['cost'], log)
+            if st <= 0:
+                continue
             if review["verdict"] == "caution":
                 st = round(st / 2, 2)
             text = "\n".join([long_message(best, st)] + critic.block(best, review, st))
@@ -672,7 +740,7 @@ def scan(dry=False):
         snapshot(long_rows)
         write_log(log)
         import strategies  # here, not at the top: strategies imports bot
-        strategies.record(rows, long_rows)
+        strategies.record(rows, long_rows, confirmed)
 
     print("\nClosest to passing (information only):")
     near = [r for r in rows if r["for"] and not is_pick(r)]

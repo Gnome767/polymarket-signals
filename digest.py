@@ -83,7 +83,7 @@ def build():
 def verdict(data):
     """One clear line on whether any signal clears the bar. It describes the data and is not advice."""
     live = [r for r in data["rows"] if r["tier"]]
-    live.sort(key=lambda r: (r["tier"] != "wallets", -r["edge"]))
+    live.sort(key=lambda r: (r["tier"] != "strong", -r["edge"]))
     if not live:
         near = sorted((r for r in data["rows"] if len(r["for"]) >= 3), key=lambda r: -r["edge"])
         out = ["VERDICT: no signal clears the bar right now. Nothing to act on."]
@@ -93,12 +93,12 @@ def verdict(data):
                        f"{abs(r['edge']) * 100:.1f} points {'worse' if r['edge'] < 0 else 'better'} than the bookmaker's.")
         return out
     r = live[0]
-    name = "STRONG" if r["tier"] == "wallets" else "MODERATE"
-    checks = "price gap and vetted wallets agree" if r["tier"] == "wallets" else "price gap only, wallets do not back it"
+    name = "STRONG" if r["tier"] == "strong" else "MODERATE"
+    checks = "clearly under Pinnacle and the other bookmakers" if r["tier"] == "strong" else "a small gap under the bookmakers' fair price"
     return [f"VERDICT: {name} signal on {r['pick']} ({r['match']}).",
             f"Why: {checks}. Price {r['price'] * 100:.0f}c, bookmaker says {r['fair'] * 100:.1f}%, "
             f"{len(r['for'])} wallets on it.",
-            "Strong means two checks agree, not that it will win. Paper-tracked only. This is information, not advice."]
+            "Strong means both bookmaker checks agree, not that it will win. Paper-tracked only. This is information, not advice."]
 
 
 def other_section():

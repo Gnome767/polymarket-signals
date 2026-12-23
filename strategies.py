@@ -12,13 +12,18 @@ Rules for reading the results (this is where most strategy testing goes wrong):
 """
 import csv, datetime as dt, hashlib, json, math, os
 
-import bot, score
+import bot, critic, score
 
 LEDGER = os.path.join(bot.HERE, "strat_bets.csv")
 OUT = os.path.join(bot.HERE, "strategies.json")
 STAKE = 0.50
 FIELDS = ["strategy", "logged_utc", "kickoff_utc", "match", "pick", "kind", "condition_id", "outcome_index", "price",
-          "cost", "fair", "edge", "wallets_for", "wallets_against", "stake", "result", "pnl"]
+          "cost", "fair", "edge", "wallets_for", "wallets_against", "stake", "result", "pnl", "odds_utc"]
+MAX_ODDS_AGE_H = 1.5   # a gap against older bookmaker odds is mostly the odds being out of date, so nobody bets it
+CLOSE_WITHIN_H = 3     # the closing price must come from odds fetched this close to kickoff
+
+# 23 Dec 2026: bets without odds_utc are from before the fair-price fix. They were often graded against the very odds
+# that triggered them, so they stay in the ledger but are left out of every number below. The test restarted then.
 
 
 def n_for(r):
@@ -43,10 +48,19 @@ def control(r):
     return int(hashlib.md5(f"{r['condition']}{r['idx']}".encode()).hexdigest(), 16) % 12 == 0
 
 
+def steam(r):
+    h = critic.history(r["condition"], r["idx"], dt.datetime.now(dt.timezone.utc))
+    return len(h) >= 2 and h[-1][2] - h[0][2] >= 0.02 and h[-1][1] - h[0][1] < 0.01
+
+
 # name: (kind, rule, description). kind 'main' = win/draw/win and US moneylines, 'long' = scores/spreads/totals.
 STRATEGIES = {
-    "live_rules": ("main", lambda r: bot.tier(r) is not None,
-                   "The bot's live rules: STRONG or MODERATE (what Telegram gets)."),
+    "live_v2": ("sent", lambda r: True,
+                "The live rules: under Pinnacle and the other bookmakers, still there on fresh prices, critic passed."),
+    "steam": ("main", lambda r: r["edge"] >= 0.01 and steam(r),
+              "Bookmakers moved 2+ pts toward this side in 24 h and Polymarket has not followed."),
+    "sharp_agree": ("main", lambda r: r["edge"] >= 0.01 and (r.get("edge2") or 0) >= 0.01,
+                    "1+ pt under Pinnacle and 1+ pt under the other bookmakers."),
     "edge_1": ("main", lambda r: r["edge"] >= 0.01, "Price at least 1 pt under the bookmaker after fee, nothing else."),
     "edge_2": ("main", lambda r: r["edge"] >= 0.02, "Price at least 2 pts under the bookmaker after fee."),
     "follow_wallets": ("main", lambda r: n_for(r) >= 5 and agree(r) >= 0.65 and money_for(r) > money_against(r)
@@ -82,14 +96,21 @@ def write(rows):
         w.writerows(rows)
 
 
-def record(main_rows, long_rows):
+def age_h(r, now):
+    t = r["game"].get("odds_utc")
+    return (now - dt.datetime.fromisoformat(t)).total_seconds() / 3600 if t else 0
+
+
+def record(main_rows, long_rows, sent_rows=()):
     """Place each strategy's new paper bets from this scan's rows. Returns how many were added."""
     ledger = read()
     have = {(b["strategy"], b["condition_id"], str(b["outcome_index"])) for b in ledger}
     now = dt.datetime.now(dt.timezone.utc)
     added = 0
+    pools = {k: [r for r in v if age_h(r, now) <= MAX_ODDS_AGE_H]
+             for k, v in (("main", main_rows), ("long", long_rows), ("sent", sent_rows))}
     for name, (kind, rule, _) in STRATEGIES.items():
-        for r in (main_rows if kind == "main" else long_rows):
+        for r in pools[kind]:
             g = r["game"]
             key = (name, r["condition"], str(r["idx"]))
             if key in have or g["kick"] <= now:
@@ -107,7 +128,8 @@ def record(main_rows, long_rows):
                            "kind": kind, "condition_id": r["condition"], "outcome_index": r["idx"],
                            "price": f"{r['price']:.4f}", "cost": f"{r['cost']:.4f}", "fair": f"{r['fair']:.4f}",
                            "edge": f"{r['edge']:.4f}", "wallets_for": len(r["for"]), "wallets_against": len(r["against"]),
-                           "stake": STAKE, "result": "", "pnl": ""})
+                           "stake": STAKE, "result": "", "pnl": "",
+                           "odds_utc": (g.get("odds_utc") or now.isoformat())[:16]})
     write(ledger)
     print(f"Strategy lab: {added} new paper bets across {len(STRATEGIES)} strategies")
     return added
@@ -134,8 +156,13 @@ def settle():
     return ledger
 
 
+def hours(a, b):
+    f = lambda s: dt.datetime.fromisoformat(s[:16]).replace(tzinfo=None)
+    return (f(b) - f(a)).total_seconds() / 3600
+
+
 def closing_fair():
-    """Last pre-kickoff bookmaker (or model) chance for each market's YES side, from the snapshots."""
+    """{condition: (odds_utc, YES chance)} from the last snapshot whose odds were fetched close to kickoff."""
     out = {}
     if not os.path.exists(score.SNAP):
         return out
@@ -143,9 +170,11 @@ def closing_fair():
     with open(score.SNAP, encoding="utf-8") as f:
         for r in csv.DictReader(f):
             if r["scan_utc"] < r["kickoff_utc"][:16] and dt.datetime.fromisoformat(r["kickoff_utc"]) < now:
+                if not r.get("odds_utc") or not 0 <= hours(r["odds_utc"], r["kickoff_utc"]) <= CLOSE_WITHIN_H:
+                    continue
                 if r["condition_id"] not in out or r["scan_utc"] > out[r["condition_id"]][0]:
-                    out[r["condition_id"]] = (r["scan_utc"], float(r["fair_book_yes"]))
-    return {c: v[1] for c, v in out.items()}
+                    out[r["condition_id"]] = (r["scan_utc"], r["odds_utc"], float(r["fair_book_yes"]))
+    return {c: v[1:] for c, v in out.items()}
 
 
 def report(ledger=None):
@@ -153,14 +182,14 @@ def report(ledger=None):
     closes = closing_fair()
     out = {"updated_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"), "stake": STAKE, "strategies": []}
     for name, (kind, _, desc) in STRATEGIES.items():
-        bets = [b for b in ledger if b["strategy"] == name]
+        bets = [b for b in ledger if b["strategy"] == name and b.get("odds_utc")]
         done = sorted((b for b in bets if b["result"]), key=lambda b: b["kickoff_utc"])
         rets = [float(b["pnl"]) / float(b["stake"]) for b in done]
         clvs = []
         for b in bets:
             c = closes.get(b["condition_id"])
-            if c is not None:
-                fair_close = c if str(b["outcome_index"]) == "0" else 1 - c
+            if c is not None and c[0] > b["odds_utc"]:  # only odds fetched after the bet can grade it
+                fair_close = c[1] if str(b["outcome_index"]) == "0" else 1 - c[1]
                 clvs.append(fair_close - float(b["cost"]))
         n = len(rets)
         mean = sum(rets) / n if n else None

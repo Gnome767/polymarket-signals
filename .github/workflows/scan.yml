@@ -2,7 +2,9 @@ name: scan
 
 on:
   schedule:
-    - cron: "23 * * * *"   # hourly scan
+    # GitHub drops many scheduled runs (7-12 of 24 a day got through), so ask four times an hour;
+    # the "due" step stops early when the last scan is under 40 minutes old
+    - cron: "8,23,38,53 * * * *"
     - cron: "0 7 * * *"    # 08:00 Vienna winter time: digest (scan + chart + verdict)
   workflow_dispatch:
     inputs:
@@ -37,6 +39,22 @@ jobs:
           fi
           ls -la
 
+      - name: Is a scan due?
+        id: due
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import datetime as dt, json, os
+          go = os.environ["GITHUB_EVENT_NAME"] != "schedule" or os.environ["CRON"] == "0 7 * * *"
+          try:
+              last = dt.datetime.fromisoformat(json.load(open("latest.json"))["scanned_utc"])
+              go = go or (dt.datetime.now(dt.timezone.utc) - last).total_seconds() > 40 * 60
+          except (OSError, ValueError, KeyError):
+              go = True
+          print("go=" + str(go).lower())
+          PY
+        env:
+          CRON: ${{ github.event.schedule }}
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
@@ -45,15 +63,16 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Refresh football data
-        if: inputs.wallet_only != true
+        if: inputs.wallet_only != true && steps.due.outputs.go == 'true'
         run: python refresh_data.py || true
 
       - name: Scan, settle and score
-        if: inputs.wallet_only != true
+        if: inputs.wallet_only != true && steps.due.outputs.go == 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           ME_KEY: ${{ secrets.ME_KEY }}
         run: |
           # the odds cache is The Odds API's raw data: kept encrypted so the public branch never redistributes it

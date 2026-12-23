@@ -41,8 +41,8 @@ def history(condition, idx, now, hours=24):
     cutoff = now - dt.timedelta(hours=hours)
     with open(SNAP, encoding="utf-8") as f:
         for r in csv.DictReader(f):
-            if r["condition_id"] != condition:
-                continue
+            if r["condition_id"] != condition or not r.get("odds_utc"):
+                continue  # rows without odds_utc used the old margin formula, so they are not comparable
             t = dt.datetime.fromisoformat(r["scan_utc"])
             p, fb = _f(r["poly_ask_yes"]), _f(r["fair_book_yes"])
             if t < cutoff or p is None or fb is None:
@@ -53,12 +53,12 @@ def history(condition, idx, now, hours=24):
 
 
 def lab_record(tier):
-    """(settled, clv) for the lab strategy that copies the live rules."""
+    """(settled, clv) for the picks sent under the current rules."""
     try:
         lab = json.load(open(LAB, encoding="utf-8"))
     except (OSError, ValueError):
         return 0, None
-    s = next((s for s in lab.get("strategies", []) if s["name"] == "live_rules"), None)
+    s = next((s for s in lab.get("strategies", []) if s["name"] == "live_v2"), None)
     return (s["settled"], s["clv"]) if s else (0, None)
 
 
@@ -100,7 +100,7 @@ def review(r, get=None, now=None):
     money_for = sum(v for _, v in r["for"])
     money_against = sum(v for _, v in r["against"])
     if money_against > money_for and money_against >= 1000:
-        add("caution", f"Vetted wallets hold more on the other side (${money_against:,.0f} vs ${money_for:,.0f}).")
+        add("note", f"Vetted wallets hold more on the other side (${money_against:,.0f} vs ${money_for:,.0f}).")
     elif r["against"]:
         add("note", f"{len(r['against'])} vetted wallets disagree (${money_against:,.0f}).")
     # 6. how old is the bookmaker price
@@ -167,6 +167,16 @@ def block(r, result, stake):
              "veto": "Not a bet."}[result["verdict"]]
     lines.append(f"6. Conclusion: {concl}")
     return lines
+
+
+def seen_lately(match, hours=4):
+    try:
+        with open(LOG, encoding="utf-8") as f:
+            rows = [json.loads(x) for x in f.readlines()[-300:] if x.strip()]
+    except (OSError, ValueError):
+        return False
+    since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=hours)
+    return any(x["match"] == match and dt.datetime.fromisoformat(x["utc"]) > since for x in rows)
 
 
 def record(r, result):

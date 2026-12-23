@@ -7,7 +7,7 @@ estimate, so the fraction below is applied, plus caps per bet, per day and in to
 import datetime as dt
 
 START = 25.0
-KELLY = {"wallets": 0.25, "price": 0.15, "longshot": 0.05}  # share of full Kelly per tier; weaker evidence, smaller share
+KELLY = {"strong": 0.25, "moderate": 0.15, "longshot": 0.05}  # share of full Kelly per tier; weaker evidence, smaller share
 MAX_BET = 0.08       # of the current balance
 MAX_OPEN = 0.30      # of the current balance, all unsettled bets together
 MIN_STAKE = 0.25     # smaller than this is not worth placing

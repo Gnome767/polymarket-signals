@@ -1,28 +1,36 @@
-# Polymarket soccer signal bot (paper mode)
+# Polymarket signal bots (paper mode)
 
-Reads public data and sends picks to Telegram. It cannot place orders.
+Two bots, one Telegram chat. Both only read public data and send messages; neither can place orders.
 
-## When it sends a pick
-1. Bookmaker odds (DraftKings via ESPN, margin removed) are at least 2 points above the
-   Polymarket price including the taker fee, and
-2. at least 5 vetted wallets hold $250+ net on that side, they are 65% or more of the vetted
-   wallets in that market, more money is for than against, and no one wallet is over half of it.
+## Sports bot (`bot.py`, cloud, about every 40-60 minutes)
+Soccer, NBA, NHL and NFL win markets. A pick is sent only if all of this holds:
+1. Polymarket's price plus fee is 2+ points under Pinnacle's fair chance and 1+ under the median of the other
+   bookmakers (STRONG: 3+ and 2+). Fair chance = odds from The Odds API with the margin removed by the power method.
+2. The gap is still there after fetching the odds and the Polymarket price again, seconds before sending.
+3. The critic (`critic.py`) finds no veto: gap too big to be real, kickoff too close, thin market.
+4. The news analyst (`analyst.py`) finds no important news against it. It needs the GitHub secret
+   `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`); without it the message says the news was not checked.
+5. The paper stake is above zero.
 
-Vetted wallet: every wallet holding a position in a match is checked on its whole public record
-(all categories): $10k+ all-time profit, profit of at least 1% of dollar volume, and profitable
-over the last month. Results are cached in `wallets.json` for 20 hours.
+Longshots (`longshots.py`) need over/under odds, which the free odds plan does not cover, so they rarely appear.
+Vetted wallets are shown as background only: over 73 paper bets, following them lost 7%.
 
-Two further pick types are sent as well:
-- **Price gap only:** a gap of 4+ points against the bookmaker, no wallets needed.
-- **Longshots** (`longshots.py`): exact score, win-by-2+/3+ margin and over 3.5/4.5 goals, priced from a
-  goals model fitted to the bookmaker's win/draw/win and over/under prices. Needs a modelled chance at
-  least 1.3x what you pay, at least 4% chance, and a price of 4c to 30c. One per game, paper-logged.
-  No accumulators or combos: each extra leg adds a fee and a margin.
+### Grading
+The first real evidence is closing-line value: was the price paid better than the bookmaker's last price before kickoff?
+A bet is only graded against odds fetched after it was made and within 3 hours of kickoff. Scoring restarted on
+23 Dec 2026, because before that many bets were graded against the same odds that triggered them. Compare `live_v2` with
+`random_control` in the strategy lab after about 100 graded bets.
 
-Every scan also appends all prices to `snapshots.csv`, so accuracy can be measured later.
+## Crypto wallet bot (`crypto_bot.py`, laptop, continuous)
+Bitcoin up/down markets, 5 and 15 minutes. It works out every wallet's profit over the last 6 hours, and signals when 5+
+wallets that are winning now are on one side with at least twice as many as on the other. Every signal is a paper bet at
+the price 30 seconds later; at most 8 a day are sent (08:00-22:00, 20 minutes apart). Alerts pause themselves if the
+record is clearly negative after 200 bets. `python crypto_bot.py --stats` prints the record.
 
-One pick per match. Win/draw/win markets only. The thresholds are starting guesses and are
-untested. They are in `CFG` at the top of `bot.py`.
+Replay on 992 five-minute markets (20-23 Dec 2026): -0.5% per $1 with a 30-second delay, -1.2% with 60 seconds, i.e. about break-even minus fees. It is unproven, so treat alerts as information only.
+
+It runs on the laptop because a 5-minute market needs a check every few seconds, which GitHub's scheduler cannot do.
+Windows task `PolymarketCrypto`; stop it with `Unregister-ScheduledTask PolymarketCrypto`.
 
 ## Telegram setup
 1. In Telegram, open @BotFather, send `/newbot`, and copy the token.
@@ -33,20 +41,11 @@ untested. They are in `CFG` at the top of `bot.py`.
 
 ## Use
 - `python bot.py --dry`     look without sending or logging
-- `python bot.py`           send new picks and log them to `picks.csv`
-- `python bot.py --settle`  score finished picks
-- The Windows task `PolymarketSignals` runs `run.py` hourly; output is in `run.log`.
-  Remove it with `Unregister-ScheduledTask PolymarketSignals`.
-- A pick is only logged once Telegram has accepted the message.
-
-## Judging it
-Compare wins with the expected wins that `--settle` prints. Do not read anything into fewer
-than about 100 finished picks, and even then a small profit can be luck.
+- `python test_bot.py` and `python test_crypto.py`  offline checks, run before pushing
+- `python sync.py`          copy the cloud state here; `--run` starts a cloud scan first
+- Turn the sports bot off with the repo variable `BOT_ENABLED=false`.
 
 ## Limits
-- Wallet history is not proof of skill: leaderboards show survivors, and a wallet may be
-  hedging a position held elsewhere.
-- The bookmaker price comes from one book and can be older than the Polymarket price.
-- The match database in `data/` does not update itself. It only affects the background notes.
+- Wallet history is not proof of skill: a wallet may be hedging, making markets or just lucky.
+- The match database in `data/` only affects the background notes.
 - Postponed matches whose Polymarket link keeps the old date are missed.
-- No injury or lineup news.

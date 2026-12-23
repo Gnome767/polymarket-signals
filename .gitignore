@@ -36,3 +36,7 @@ lines.json
 odds_api_key.txt
 odds_cache.json
 odds_cache.json.enc
+props_cache.json
+crypto.db*
+crypto_signals.csv*
+crypto.log*

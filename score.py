@@ -92,7 +92,8 @@ def clv(rows, now):
     the closing line, the standard early sign of a real edge. Needs no result, only that kickoff has passed."""
     by = {}
     for r in rows:
-        if r["scan_utc"] < r["kickoff_utc"][:16] and dt.datetime.fromisoformat(r["kickoff_utc"]) < now:
+        if (r.get("odds_utc") and r["scan_utc"] < r["kickoff_utc"][:16]
+                and dt.datetime.fromisoformat(r["kickoff_utc"]) < now):  # older rows cannot be graded fairly
             by.setdefault(r["condition_id"], []).append(r)
     out = {}
     for kind in ("main", "longshot"):
@@ -103,6 +104,8 @@ def clv(rows, now):
             snaps.sort(key=lambda r: r["scan_utc"])
             close = float(snaps[-1]["fair_book_yes"])
             for r in snaps[:-1]:
+                if r["odds_utc"] >= snaps[-1]["odds_utc"]:
+                    continue  # same odds as the close: that would compare a price with itself
                 price, fair = float(r["poly_ask_yes"]), float(r["fair_book_yes"])
                 gap = fair - cost(price)
                 b = next(b for lo, hi, label in BUCKETS if lo <= gap < hi for b in [buckets[label]])
@@ -116,7 +119,7 @@ def clv(rows, now):
     picks = []
     for p in bot.read_log():
         r = closes.get(p["condition_id"])
-        if r and p.get("tier") != "longshot":
+        if r and p.get("tier") != "longshot" and p.get("odds_utc") and r["odds_utc"] > p["odds_utc"]:
             fair_close = float(r["fair_book_yes"]) if p["outcome_index"] in ("0", 0) else 1 - float(r["fair_book_yes"])
             picks.append({"match": p["match"], "pick": p["pick"], "tier": p.get("tier"),
                           "clv": fair_close - float(p["cost"])})

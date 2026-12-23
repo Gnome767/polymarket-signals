@@ -216,13 +216,13 @@ pre.log{background:#07080a;border:1px solid var(--line);border-radius:16px;paddi
     <div class="sub">How the bot decides, sizes and where its data comes from.</div>
     <div class="rule">
       <div class="card"><h3>Signal levels</h3><ul>
-        <li><span class="pill g">STRONG</span> price at least 2 points under the bookmaker's chance after fee, and 5+ vetted wallets agree (65%+, more money for than against, no wallet over half the money).</li>
-        <li style="margin-top:8px"><span class="pill a">MODERATE</span> price at least 4 points under the bookmaker's chance. Wallets not needed.</li>
+        <li><span class="pill g">STRONG</span> 3+ points under Pinnacle's fair chance after fee, and 2+ under the other bookmakers' median.</li>
+        <li style="margin-top:8px"><span class="pill a">MODERATE</span> 2+ points under Pinnacle and 1+ under the others. Every pick is priced again with fresh odds before it is sent.</li>
         <li style="margin-top:8px"><span class="pill b">LONGSHOT</span> a goals model fitted to bookmaker prices gives 1.3x+ the price on an exact score, spread or total priced 4–30¢.</li></ul></div>
       <div class="card"><h3>Staking</h3><p>Kelly fraction <b>f = (chance − cost) / (1 − cost)</b>. Stake = balance × share × f.</p>
         <ul style="margin-top:8px"><li>Shares: STRONG 25%, MODERATE 15%, LONGSHOT 5% of Kelly</li><li>Max 8% of the balance per bet, 30% open at once</li><li>No stake under 0.25. Stakes never grow to chase losses.</li></ul></div>
-      <div class="card"><h3>Data sources</h3><ul><li>Bookmaker odds: ESPN public API (soccer, NBA, NHL, NFL)</li><li>Prices, holders, wallet records: Polymarket Gamma and Data APIs</li><li>Match history: football-data.co.uk, refreshed each morning</li></ul></div>
-      <div class="card"><h3>What a signal means</h3><p>STRONG means two separate checks agree. It does not mean the bet will win, and it is information, not advice. Results are tracked on paper per tier, so the evidence builds over time.</p></div>
+      <div class="card"><h3>Data sources</h3><ul><li>Bookmaker odds: The Odds API (Pinnacle first, margin removed with the power method)</li><li>Prices, holders, wallet records: Polymarket Gamma and Data APIs</li><li>Match history: football-data.co.uk, refreshed each morning</li></ul></div>
+      <div class="card"><h3>What a signal means</h3><p>STRONG means both bookmaker checks agree. It does not mean the bet will win, and it is information, not advice. Results are tracked on paper per tier, so the evidence builds over time.</p></div>
     </div>
     <h2>Live settings</h2>
     <div class="kv" id="kv"><div><div class="l">Loading</div><div class="v">…</div></div></div>
@@ -268,7 +268,7 @@ const av = (name, size) => { const w = String(name).replace(/^(NO on |the )/,'')
   const ini = (w[0]?.[0]||'?') + (w[1]?.[0]||''); let h=0; for (const c of String(name)) h=(h*31+c.charCodeAt(0))%997;
   const hue = HUES[h%HUES.length]; return `<div class="av" style="${size?`width:${size}px;height:${size}px;`:''}background:linear-gradient(135deg,hsl(${hue} 70% 45%),hsl(${hue+40} 70% 35%))">${esc(ini.toUpperCase())}</div>`; };
 const edgePill = e => `<span class="pill ${e>=0.02?'g':e>=0?'a':'r'} num">${e>=0?'+':''}${(e*100).toFixed(1)} pts</span>`;
-const sigPill = t => t==='wallets' ? '<span class="pill g">STRONG</span>' : t==='price' ? '<span class="pill a">MODERATE</span>' : t==='longshot' ? '<span class="pill b">LONGSHOT</span>' : '<span class="pill m">No pick</span>';
+const sigPill = t => t==='strong' ? '<span class="pill g">STRONG</span>' : t==='moderate' ? '<span class="pill a">MODERATE</span>' : (t==='wallets'||t==='price') ? '<span class="pill">OLD RULES</span>' : t==='longshot' ? '<span class="pill b">LONGSHOT</span>' : '<span class="pill m">No pick</span>';
 
 // ---------- chart (SVG, hover tooltip)
 function chart(el, series, o={}) {
@@ -354,14 +354,14 @@ function rHome() {
 }
 
 function rSignals() {
-  const counts = {all:S.signals.length, strong:S.signals.filter(r=>r.tier==='wallets').length, moderate:S.signals.filter(r=>r.tier==='price').length,
+  const counts = {all:S.signals.length, strong:S.signals.filter(r=>r.tier==='strong').length, moderate:S.signals.filter(r=>r.tier==='moderate').length,
                   close:S.signals.filter(r=>r.for.length>=3 && r.edge>-0.02).length};
   $('#sigchips').innerHTML = [['all','All'],['strong','Strong'],['moderate','Moderate'],['close','Close calls']].map(([k,l]) =>
     `<button class="chip ${sigFilter===k?'on':''}" data-f="${k}">${l} <span style="opacity:.6">${counts[k]}</span></button>`).join('');
   document.querySelectorAll('[data-f]').forEach(c => c.onclick = () => { sigFilter = c.dataset.f; rSignals(); });
   const q = $('#sigq').value.toLowerCase(), sort = $('#sigsort').value;
   let rows = S.signals.map((r,i) => ({...r, i})).filter(r =>
-    (sigFilter==='all' || (sigFilter==='strong'&&r.tier==='wallets') || (sigFilter==='moderate'&&r.tier==='price') || (sigFilter==='close'&&r.for.length>=3&&r.edge>-0.02))
+    (sigFilter==='all' || (sigFilter==='strong'&&r.tier==='strong') || (sigFilter==='moderate'&&r.tier==='moderate') || (sigFilter==='close'&&r.for.length>=3&&r.edge>-0.02))
     && (!q || (r.match + ' ' + r.pick).toLowerCase().includes(q)));
   rows.sort({edge:(a,b)=>b.edge-a.edge, wallets:(a,b)=>b.for.length-a.for.length, money:(a,b)=>b.usd_for-a.usd_for, kick:(a,b)=>a.kick.localeCompare(b.kick)}[sort]);
   $('#sigs').innerHTML = rows.length ? rows.map(r => { const tot = r.usd_for + r.usd_against || 1;
@@ -405,7 +405,7 @@ $('#shade').onclick = closeDrawer; $('#dx').onclick = closeDrawer;
 document.addEventListener('keydown', e => { if (e.key==='Escape') closeDrawer(); });
 
 function rBets() {
-  const name = {wallets:['STRONG','g'], price:['MODERATE','a'], longshot:['LONGSHOT','b']};
+  const name = {strong:['STRONG','g'], moderate:['MODERATE','a'], longshot:['LONGSHOT','b'], wallets:['OLD: WALLETS','b'], price:['OLD: PRICE','b']};
   $('#tiers').innerHTML = S.tiers.map(t => `<div class="card stat"><span class="pill ${name[t.tier][1]}">${name[t.tier][0]}</span>
     <div class="v num" style="margin-top:12px">${t.ret==null ? '–' : (t.ret>=0?'+':'') + (t.ret*100).toFixed(1)+'%'}</div>
     <div class="s">${t.n ? `return per $1 · ${t.won} of ${t.n} won (prices implied ${t.expected.toFixed(1)})` : 'no settled bets yet'}</div></div>`).join('');
@@ -596,13 +596,13 @@ async function load() {
 }
 async function loadSettings() {
   const s = await (await fetch('/api/settings')).json();
-  $('#sched').innerHTML = `<span class="dot"></span><b>Running in the cloud</b><br>Scan: hourly at :23<br>Digest: daily 08:00<br>Laptop sync: ${esc(s.sync || 'not scheduled')}`;
+  $('#sched').innerHTML = `<span class="dot"></span><b>Running in the cloud</b><br>Scan: about every 40-60 min<br>Digest: daily 08:00<br>Laptop sync: ${esc(s.sync || 'not scheduled')}`;
   const c = s.settings.scan || {};
-  const items = [['Min edge (STRONG)', (c.min_edge*100)+' pts'], ['Min edge (MODERATE)', (c.price_only_edge*100)+' pts'], ['Min wallets', c.min_wallets],
-    ['Min agreement', (c.min_agreement*100)+'%'], ['Max one wallet', (c.max_one_wallet*100)+'%'], ['Min position', '$'+c.min_position_usd],
+  const items = [['Min edge (STRONG)', (c.strong_edge*100)+' pts'], ['Min edge (MODERATE)', (c.min_edge*100)+' pts'], ['Min gap to other bookmakers', (c.min_second*100)+' pts'],
+    ['Min position', '$'+c.min_position_usd],
     ['Price range', (c.min_price*100)+'–'+(c.max_price*100)+'¢'], ['Max spread', (c.max_spread*100)+'¢'], ['Wallet profit min', '$'+(c.min_alltime_pnl||0).toLocaleString()],
     ['Profit / volume min', (c.min_pnl_per_volume*100)+'%'], ['Days ahead', c.days_ahead], ['Longshot ratio', c.long_min_ratio+'x'],
-    ['Kelly shares', Object.entries(s.settings.kelly||{}).map(([k,v])=>({wallets:'S',price:'M',longshot:'L'}[k]+' '+Math.round(v*100)+'%')).join(' · ')],
+    ['Kelly shares', Object.entries(s.settings.kelly||{}).map(([k,v])=>({strong:'S',moderate:'M',longshot:'L'}[k]+' '+Math.round(v*100)+'%')).join(' · ')],
     ['Max per bet', (s.settings.max_bet*100)+'%'], ['Max open', (s.settings.max_open*100)+'%'], ['Min stake', '$'+s.settings.min_stake]];
   if (c.min_edge != null) $('#kv').innerHTML = items.map(([l,v]) => `<div><div class="l">${l}</div><div class="v num">${esc(v)}</div></div>`).join('');
 }

@@ -110,7 +110,7 @@ def state():
                      "tier": r.get("tier") or "", "price": float(r["price"]), "fair": float(r["fair"]),
                      "edge": float(r["edge"]), "stake": s, "result": r.get("result") or "", "pl": pl})
     tiers = []
-    for name in ("wallets", "price", "longshot"):
+    for name in ("strong", "moderate", "longshot", "wallets", "price"):
         part = [r for r in done if r.get("tier") == name]
         tiers.append({"tier": name, "n": len(part), "won": sum(r["result"] == "won" for r in part),
                       "expected": sum(float(r["cost"]) for r in part),
@@ -126,10 +126,10 @@ def state():
                                                    "month": w["month"], "bets": []})
                 e["usd"] += w["usd"]
                 e["bets"].append({"match": r["match"], "pick": r["pick"], "usd": w["usd"], "side": side})
-    live = sorted((r for r in signals if r.get("tier")), key=lambda r: (r["tier"] != "wallets", -r["edge"]))
+    live = sorted((r for r in signals if r.get("tier")), key=lambda r: (r["tier"] != "strong", -r["edge"]))
     if live:
         r = live[0]
-        verdict = {"level": "strong" if r["tier"] == "wallets" else "moderate", "pick": r["pick"], "match": r["match"],
+        verdict = {"level": r["tier"], "pick": r["pick"], "match": r["match"],
                    "text": f"Price {r['price'] * 100:.0f}¢ against a bookmaker chance of {r['fair'] * 100:.1f}%. "
                            f"{len(r['for'])} vetted wallets on it."}
     else:
