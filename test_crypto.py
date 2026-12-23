@@ -79,6 +79,8 @@ run.form = {"5m": f}
 run.look(int(time.time()))
 run.look(int(time.time()))
 check("one alert per market", (len(sent), "Bitcoin UP" in sent[0]), (1, True))
+pending = [w["row"] for w in run.wait if "row" in w]
+check("an alert sent seconds ago already blocks the next one", cb.may_alert(pending, time.time() + 28, 200, .5, "15m"), False)
 run.enter()
 r = cb.read()
 check("paper bet pays the later price", (len(r), r[0]["price_seen"], r[0]["price"]), (1, "0.5", "0.56"))

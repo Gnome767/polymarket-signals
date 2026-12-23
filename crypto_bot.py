@@ -297,7 +297,8 @@ class Runner:
             _, side, a, b = found
             price = ask(m, side)
             left = start + step - int(time.time())
-            alert = may_alert(rows, now, left, price, s) and bot.send(message(s, start, side, a, b, price, left, rows))
+            pending = [w["row"] for w in self.wait if "row" in w]  # sent, but not in the file for another 30 s
+            alert = may_alert(rows + pending, now, left, price, s) and bot.send(message(s, start, side, a, b, price, left, rows))
             self.wait.append({"slug": slug, "skip": price is None, "due": time.time() + DELAY, "m": m, "side": side, "row": {
                 "utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "slug": slug, "series": s,
                 "side": "Up" if side == 0 else "Down", "wallets_for": a, "wallets_against": b, "price_seen": price,
