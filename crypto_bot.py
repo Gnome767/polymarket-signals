@@ -16,7 +16,7 @@ around break-even on 15-minute ones, so it is unproven: the messages carry its l
 """
 import collections, csv, datetime as dt, json, math, os, socket, sqlite3, sys, time, traceback, urllib.parse
 
-import bot
+import bot, tg
 
 LOCAL = os.path.join(os.path.expanduser("~"), ".polymarket-signals")  # outside OneDrive: written every few seconds
 os.makedirs(LOCAL, exist_ok=True)
@@ -240,15 +240,20 @@ def may_alert(rows, now, left, price, series):
 def message(series, start, side, n_for, n_against, price, left, rows):
     end = dt.datetime.fromtimestamp(start + SERIES[series])
     c = cost(price) * 100
+    n, won, mean, _ = record(of(rows, series))
+    so_far = f"{n} bets, {mean * 100:+.0f}% per $1" if n >= 30 else f"only {n} bets so far"
     return "\n".join([
-        f"CRYPTO | Bitcoin {'UP' if side == 0 else 'DOWN'}, {series} market ending {end:%H:%M}",
-        f"{n_for} wallets that are winning right now are on this side, {n_against} on the other.",
-        f"Price {price * 100:.0f}c ({c:.0f}c with fee): it has to win {c:.0f} times in 100 just to break even.",
-        f"{left // 60}:{left % 60:02d} left when this was sent.",
+        f"{'⬆️' if side == 0 else '⬇️'} <b>Bitcoin {'UP' if side == 0 else 'DOWN'}</b> · {series[:-1]} min",
+        f"🕒 Ends {end:%H:%M} ({left // 60}:{left % 60:02d} left)",
         "",
-        record_line(of(rows, series)),
-        f"PAPER SIGNAL, no proven edge. On a week of past {series} markets this rule made {REPLAY[series]} after fees.",
-        f"https://polymarket.com/event/btc-updown-{series}-{start}"])
+        f"Price: <b>{price * 100:.0f}c</b> ({c:.0f}c with fee)",
+        f"Winning wallets: <b>{n_for}</b> for, <b>{n_against}</b> against",
+        f"Paper record: <b>{so_far}</b>",
+        "",
+        tg.details("Details", [
+            f"It has to win {c:.0f} times in 100 just to break even.",
+            f"On a week of past {series} markets this rule made {REPLAY[series]} after fees."]),
+        "📝 <i>Paper signal, not proven</i>"])
 
 
 # ------------------------------------------------------------ the loop
@@ -303,7 +308,8 @@ class Runner:
             price = ask(m, side)
             left = start + step - int(time.time())
             pending = [w["row"] for w in self.wait if "row" in w]  # sent, but not in the file for another 30 s
-            alert = may_alert(rows + pending, now, left, price, s) and bot.send(message(s, start, side, a, b, price, left, rows))
+            alert = may_alert(rows + pending, now, left, price, s) and bot.send(
+                message(s, start, side, a, b, price, left, rows), tg.event_url(slug))
             self.wait.append({"slug": slug, "skip": price is None, "due": time.time() + DELAY, "m": m, "side": side, "row": {
                 "utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "slug": slug, "series": s,
                 "side": "Up" if side == 0 else "Down", "wallets_for": a, "wallets_against": b, "price_seen": price,
@@ -345,8 +351,8 @@ class Runner:
                 mark = f"{LOG}.paused-{s}"
                 if paused(of(rows, s)) and not os.path.exists(mark):
                     open(mark, "w").close()
-                    bot.send(f"CRYPTO | {s} alerts paused: this rule is clearly losing after fees. "
-                             "It keeps tracking on paper.\n" + record_line(of(rows, s)))
+                    bot.send(f"⏸ <b>Bitcoin {s[:-1]} min alerts paused</b>\nThis rule is clearly losing after fees. "
+                             "It keeps tracking on paper.\n\n" + tg.esc(record_line(of(rows, s))))
 
     def run(self):
         next_learn = 0

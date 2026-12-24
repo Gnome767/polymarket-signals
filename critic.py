@@ -143,29 +143,17 @@ def why_here(r, now=None):
 
 
 def block(r, result, stake):
-    """A short chain of reasoning for the Telegram message: claim, explanation, evidence against, record,
-    what would prove it wrong, conclusion."""
-    order = {"veto": 0, "caution": 1, "note": 2}
-    found = sorted(result["findings"], key=lambda x: order[x[0]])
-    against = [t for w, t in found if w in ("veto", "caution")]
-    notes = [t for w, t in found if w == "note"]
+    """The reasoning for the fold-out part of a message: value, why the gap exists, doubts, record."""
+    doubts = [t for w, t in result["findings"] if w in ("veto", "caution")]
+    notes = [t for w, t in result["findings"] if w == "note"]
     settled, clv = lab_record(None)
-    lines = ["", "Thinking it through:",
-             f"1. Claim: bookmakers say {r['fair'] * 100:.1f}%, Polymarket charges {r['cost'] * 100:.1f}%. "
-             f"If the bookmakers are right, each $1 is worth about ${r['fair'] / r['cost']:.2f}.",
-             f"2. Why is this money still here? {why_here(r)}",
-             "3. Evidence against: " + (" ".join(against) if against else "nothing found in prices, liquidity or wallets.")]
+    lines = [f"Value: if the fair chance is right, each $1 is worth about ${r['fair'] / r['cost']:.2f}.",
+             f"Why the gap exists: {why_here(r)}",
+             "Doubts: " + (" ".join(doubts) if doubts else "none found in prices, liquidity or wallets.")]
     if notes:
-        lines.append("   Also: " + " ".join(notes))
-    lines.append(f"4. Track record: {settled} settled paper bets under these rules"
-                 + (f", closing-line value {clv * 100:+.1f} pts." if clv is not None else ", so the rule is unproven."))
-    lines.append("5. What would prove it wrong: Polymarket's price is the test. If it moves toward the bookmaker "
-                 "before kickoff, the read was right whatever the score. If the bookmaker moves toward Polymarket "
-                 "instead, the gap was the bookmaker lagging.")
-    concl = {"send": f"No red flags. Paper stake {stake:.2f}.",
-             "caution": f"Doubts above are real, so the stake is halved to {stake:.2f}.",
-             "veto": "Not a bet."}[result["verdict"]]
-    lines.append(f"6. Conclusion: {concl}")
+        lines.append("Also: " + " ".join(notes))
+    lines.append(f"Record: {settled} finished paper bets under these rules"
+                 + (f", {clv * 100:+.1f} points against the last price before kickoff." if clv is not None else ", so unproven."))
     return lines
 
 

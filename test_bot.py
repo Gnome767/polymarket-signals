@@ -1,7 +1,7 @@
 """Checks for the rules that decide whether a message is sent and how a bet is graded. No network. Run: python test_bot.py"""
-import csv, datetime as dt, json, os, tempfile
+import csv, datetime as dt, json, os, tempfile, urllib.error, urllib.parse, urllib.request
 
-import analyst, bankroll, bot, critic, oddsapi, score, strategies
+import analyst, bankroll, bot, critic, digest, mywallet, oddsapi, score, strategies, tg
 
 T = tempfile.mkdtemp()
 for mod, names in ((bot, ("LOG", "SNAP", "LATEST")), (critic, ("SNAP", "LAB", "LOG")), (score, ("SNAP", "CACHE", "OUT")),
@@ -117,7 +117,43 @@ except ValueError:
 check("analyst cannot invent a verdict", bad, True)
 os.environ.pop("CLAUDE_CODE_OAUTH_TOKEN", None)
 check("no token: says news was not checked", analyst.check(again)["text"].startswith("NOT checked"), True)
-check("message builds", "SPORTS | SIGNAL: STRONG" in bot.message(again, {}, 0.5), True)
+import html.parser
+
+
+def balanced(text):
+    """Telegram rejects unclosed tags and raw < or &."""
+    stack, ok = [], []
+    p = html.parser.HTMLParser(convert_charrefs=False)
+    p.handle_starttag = lambda t, a: stack.append(t)
+    p.handle_endtag = lambda t: ok.append(bool(stack) and stack.pop() == t)
+    p.feed(text)
+    return all(ok) and not stack and "&" not in tg.plain(text).replace("A&M", "")
+
+
+rev = {"verdict": "caution", "findings": [("caution", "Odds fell <5% today."), ("note", "Small note.")]}
+odd = {**again, "game": {**again["game"], "home": "Texas A&M", "away": "<b>Utah"}}
+m = bot.message(odd, {}, 0.25, {"verdict": "caution", "text": "Star <out>"}, rev)
+check("pick message: clean tags, odd names survive", (balanced(m), "Texas A&M v <b>Utah" in tg.plain(m), "Star <out>" in tg.plain(m)), (True, True, True))
+check("no news check is said out loud", "News not checked" in bot.message(again, {}, 0.5), True)
+long = {**odd, "ratio": 1.4}
+check("longshot message is clean", balanced(bot.long_message(long, 0.1, rev)), True)
+t = {"outcome": "A&M", "title": "X <v> Y", "price": .4, "check": {"stake": 2, "cost": .41, "ref": None, "flags": ["Lottery <5c"], "verdict": "bad"}}
+check("trade check is clean", balanced(mywallet.message(t)) and "X <v> Y" in tg.plain(mywallet.message(t)), True)
+row3 = {"match": "A&M v B", "pick": "A&M to win", "price": .4, "cost": .41, "fair": .45, "edge": .04, "tier": "strong"}
+check("digest lines are clean", balanced("\n".join(digest.verdict({"games": 1, "rows": [row3]}))), True)
+noon = dt.datetime(2026, 12, 23, 11, tzinfo=dt.timezone.utc)
+check("times are Vienna times", [tg.when(noon + dt.timedelta(hours=h), noon) for h in (1, 14, 96)], ["today 13:00", "tomorrow 02:00", "Sun 27 Dec 12:00"])
+posts = []
+class Bad(urllib.error.HTTPError):
+    def __init__(self): super().__init__("", 400, "bad", {}, None)
+def fake_open(url, data=None, timeout=0):
+    posts.append(dict(urllib.parse.parse_qsl(data.decode())))
+    if "parse_mode" in posts[-1]:
+        raise Bad()
+bot.env = lambda: {"TELEGRAM_BOT_TOKEN": "t", "TELEGRAM_CHAT_ID": "c"}
+real, urllib.request.urlopen = urllib.request.urlopen, fake_open
+check("formatting rejected: same words go out plain", (bot.send("<b>a</b> &amp; b", "http://x"), posts[-1]["text"], len(posts)), (True, "a & b", 2))
+urllib.request.urlopen = real
 check("stakes exist for the new levels", bankroll.stake("strong", .65, .58, []) > 0, True)
 
 print("failures:", fails)

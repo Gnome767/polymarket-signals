@@ -11,7 +11,7 @@ the bot has no reference price for. Read-only: it never trades.
 """
 import csv, datetime as dt, json, os, statistics, sys
 
-import bot
+import bot, tg
 
 ADDR_FILE = os.path.join(bot.HERE, "my_wallet.txt")
 SEEN = os.path.join(bot.HERE, "my_seen.json")
@@ -108,20 +108,18 @@ def grade(trades, snaps):
 
 
 def message(t):
-    c = t["check"]
-    head = {"good": "Looks fine", "caution": "Caution", "bad": "Warning", "unknown": "No reference price"}[c["verdict"]]
-    lines = [f"TRADE CHECK: {head}",
-             f"You bought {t['outcome']} on {t['title']}",
-             f"${c['stake']:.2f} at {t['price'] * 100:.1f}c ({c['cost'] * 100:.1f}c with fee)"]
-    if c["ref"]:
-        r = c["ref"]
-        lines.append(f"Bookmaker chance before your bet: {r['fair'] * 100:.1f}% -> edge {r['edge'] * 100:+.1f} pts. "
-                     f"Vetted wallets: {r['wallets_for']} for, {r['wallets_against']} against.")
+    c, r = t["check"], t["check"]["ref"]
+    icon, head = {"good": ("✅", "Looks fine"), "caution": ("⚠️", "Caution"), "bad": ("🛑", "Warning"),
+                  "unknown": ("❔", "No price to compare")}[c["verdict"]]
+    lines = [f"{icon} <b>Your bet: {head}</b>", f"{tg.bold(t['outcome'])} · {tg.esc(t['title'])}", "",
+             f"Stake: <b>${c['stake']:.2f}</b> at {t['price'] * 100:.0f}c ({c['cost'] * 100:.1f}c with fee)"]
+    if r:
+        lines += [f"Fair chance: <b>{r['fair'] * 100:.1f}%</b> (edge {r['edge'] * 100:+.1f})",
+                  f"Good wallets: {r['wallets_for']} for, {r['wallets_against']} against"]
     elif not any(f.startswith("In-play") for f in c["flags"]):
-        lines.append("The bot does not track this market, so there is no independent price to compare.")
-    lines += ["- " + f for f in c["flags"]]
-    if c["verdict"] == "good":
-        lines.append("Fair or better price and no warning signs. It can still lose; a good price is what matters.")
+        lines.append("The bot does not track this market.")
+    if c["flags"]:
+        lines += [""] + ["• " + tg.esc(f) for f in c["flags"]]
     return "\n".join(lines)
 
 
@@ -149,7 +147,7 @@ def check(send=True):
             text = message(t)
             if send and not bot.send(text):
                 continue  # retry next run
-            print(text + "\n")
+            print(tg.plain(text) + "\n")
             sent += 1
         seen.add(k)
     with open(SEEN, "w", encoding="utf-8") as f:
@@ -199,7 +197,7 @@ if __name__ == "__main__":
         elif "--list" in sys.argv:
             for t in grade(fetch(address())[0], snapshots()):
                 if t["side"] == "BUY":
-                    print(t["when"][:16], t["check"]["verdict"].upper(), "|", message(t).split("\n", 1)[1].replace("\n", " | "), "\n")
+                    print(t["when"][:16], t["check"]["verdict"].upper(), "|", tg.plain(message(t)).split("\n", 1)[1].replace("\n", " | "), "\n")
         else:
             check()
     except (OSError, TimeoutError) as e:

@@ -75,7 +75,7 @@ cb.trades = lambda c, pages=15: [buy(int(time.time()), f"w{i}") for i in range(5
 cb.ask = lambda m, side: next(prices)
 cb.DELAY = 0
 cb.QUIET = (24, 0)
-bot.send = lambda t: sent.append(t) or True
+bot.send = lambda t, url=None: sent.append(t) or True
 run = cb.Runner()
 f.missing = 0
 run.form = {"5m": f}

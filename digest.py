@@ -5,7 +5,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-import bot
+import bot, tg
 
 PNG = os.path.join(bot.HERE, "digest.png")
 
@@ -71,34 +71,23 @@ def build():
     fig.savefig(PNG, dpi=130, facecolor=fig.get_facecolor())
     plt.close(fig)
 
-    lines = verdict(data) + ["", f"Wallet digest ({data['scanned_utc'][:16].replace('T', ' ')} UTC)",
-             f"{data['holders']} wallets hold {data['games']} games; {data['vetted']} pass the record check.", ""]
-    for r in top[::-1][:5]:
-        lines.append(f"{r['pick']} ({r['match']}): {len(r['for'])} wallets, ${sum(w['usd'] for w in r['for']):,.0f} "
-                     f"for / ${sum(w['usd'] for w in r['against']):,.0f} against, price gap {r['edge'] * 100:+.1f}pt")
-    lines += other_section()
-    return "\n".join(lines)
+    lines = ["☀️ <b>Morning summary</b>", *verdict(data)]
+    if top:
+        lines += ["", "<b>Where good wallets have money</b>"]
+        for r in top[::-1][:3]:
+            lines.append(f"• {tg.esc(short(r['pick'], 40))}: {len(r['for'])} wallets, ${sum(w['usd'] for w in r['for']):,.0f}")
+    return "\n".join(lines + other_section())
 
 
 def verdict(data):
-    """One clear line on whether any signal clears the bar. It describes the data and is not advice."""
+    """Whether any signal clears the bar. It describes the data and is not advice."""
     live = [r for r in data["rows"] if r["tier"]]
     live.sort(key=lambda r: (r["tier"] != "strong", -r["edge"]))
     if not live:
-        near = sorted((r for r in data["rows"] if len(r["for"]) >= 3), key=lambda r: -r["edge"])
-        out = ["VERDICT: no signal clears the bar right now. Nothing to act on."]
-        if near:
-            r = near[0]
-            out.append(f"Closest: {r['pick']} ({r['match']}) has {len(r['for'])} vetted wallets, but its price is "
-                       f"{abs(r['edge']) * 100:.1f} points {'worse' if r['edge'] < 0 else 'better'} than the bookmaker's.")
-        return out
+        return ["No good bets right now.", f"{data['games']} games checked."]
     r = live[0]
-    name = "STRONG" if r["tier"] == "strong" else "MODERATE"
-    checks = "clearly under Pinnacle and the other bookmakers" if r["tier"] == "strong" else "a small gap under the bookmakers' fair price"
-    return [f"VERDICT: {name} signal on {r['pick']} ({r['match']}).",
-            f"Why: {checks}. Price {r['price'] * 100:.0f}c, bookmaker says {r['fair'] * 100:.1f}%, "
-            f"{len(r['for'])} wallets on it.",
-            "Strong means both bookmaker checks agree, not that it will win. Paper-tracked only. This is information, not advice."]
+    return [f"{'🟢' if r['tier'] == 'strong' else '🟡'} Best value: {tg.bold(r['pick'])}", tg.esc(r["match"]),
+            f"Price {r['price'] * 100:.0f}c, fair chance {r['fair'] * 100:.1f}%", "📝 <i>Paper only, not proven</i>"]
 
 
 def other_section():
@@ -108,10 +97,8 @@ def other_section():
     rows = json.load(open(path, encoding="utf-8"))["rows"][:3]
     if not rows:
         return []
-    out = ["", "Other markets (not sports). Wallets only, no independent price to check, so the weakest signal:"]
-    for e in rows:
-        out.append(f"- {e['title'][:70]}: {e['outcome']} at {e['price'] * 100:.0f}c, {e['n']} vetted wallets, ${e['usd']:,.0f}")
-    return out
+    return ["", "<b>Not sports</b> (weakest signal, wallets only)"] + [
+        f"• {tg.esc(short(e['title'], 60))}: {tg.esc(e['outcome'])} at {e['price'] * 100:.0f}c, {e['n']} wallets" for e in rows]
 
 
 def send_photo(caption):
@@ -122,7 +109,7 @@ def send_photo(caption):
         return False
     boundary = uuid.uuid4().hex
     parts = []
-    for k, v in (("chat_id", chat), ("caption", caption[:1000])):
+    for k, v in (("chat_id", chat), ("caption", caption), ("parse_mode", "HTML")):
         parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
     parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="photo"; filename="digest.png"\r\n'
                  f"Content-Type: image/png\r\n\r\n".encode() + open(PNG, "rb").read() + b"\r\n")
@@ -145,8 +132,8 @@ def run(send=True):
         except Exception as e:
             print("other markets skipped:", type(e).__name__)
     text = build()
-    print(text)
+    print(tg.plain(text))
     if send:
-        ok = send_photo(text.splitlines()[0])  # a photo caption is length-limited; the full text follows
-        ok = bot.send(text) and ok
+        # one message: the chart with the summary under it (captions hold 1,024 characters); text alone if that fails
+        ok = len(tg.plain(text)) <= 1000 and send_photo(text) or bot.send(text)
         print("sent to Telegram" if ok else "NOT sent to Telegram")

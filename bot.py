@@ -18,6 +18,7 @@ import critic  # noqa: E402
 import bankroll  # noqa: E402
 import oddsapi  # noqa: E402
 import analyst  # noqa: E402
+import tg  # noqa: E402
 
 CFG = {
     "days_ahead": 6,
@@ -163,7 +164,7 @@ def us_game(fx, events):
             if book:
                 pick = lambda p: [p[0] if i == home_ix[0] else p[1] for i in (0, 1)] if p else None
                 return {**fx, "twoway": True, "home_ix": home_ix[0], "markets": [ml[0]], "outs": outs,
-                        "book": pick(book), "book2": pick(second(fx))}
+                        "book": pick(book), "book2": pick(second(fx)), "event": e["slug"]}
     return None
 
 
@@ -390,21 +391,26 @@ def long_pick(rows):
     return max(ok, key=lambda r: r["ratio"], default=None)
 
 
-def long_message(r, stake=0.0):
+def long_message(r, stake=0.0, review=None):
     g = r["game"]
     return "\n".join([
-        "PAPER LONGSHOT (high payout, low chance, not a proven strategy)",
-        f"{g['home']} v {g['away']}, {g['kick']:%a %d %b %H:%M} UTC",
-        f"Bet: {r['pick']}",
-        f"Polymarket price {r['price'] * 100:.0f}c ({r['cost'] * 100:.1f}c with fee): pays about {1 / r['cost']:.1f}x the stake if it hits.",
-        stake_line(stake),
+        f"🎯 {tg.bold(r['pick'])}",
+        f"{tg.esc(g['home'])} v {tg.esc(g['away'])}",
+        f"🕒 {tg.when(g['kick'])}",
         "",
-        "Why:",
-        f"- A goals model fitted to the bookmaker's own prices gives it {r['fair'] * 100:.1f}%, against the "
-        f"{r['cost'] * 100:.1f}% you pay: {r['ratio']:.2f}x the price.",
-        f"- It still loses about {100 - r['fair'] * 100:.0f} times in 100. Use a small stake. Exact-score numbers from "
-        "a model are rougher than win/draw/win, so treat a big gap with suspicion and check team news.",
-    ])
+        f"Price: <b>{r['price'] * 100:.0f}c</b> ({r['cost'] * 100:.1f}c with fee)",
+        f"Model's chance: <b>{r['fair'] * 100:.1f}%</b>",
+        f"Pays: <b>{1 / r['cost']:.1f}x</b>",
+        f"Paper stake: <b>{stake:.2f}</b>",
+        "",
+        f"🎲 Longshot: loses about {100 - r['fair'] * 100:.0f} times in 100",
+        *caution_line(review),
+        "",
+        tg.details("Details", [
+            "The chance comes from a goals model fitted to the bookmaker's prices, which is rougher than a real "
+            "bookmaker price. News was not checked.",
+            *(critic.block(r, review, stake) if review else [])]),
+        "📝 <i>Paper pick, not proven</i>"])
 
 
 def tier(r):
@@ -468,48 +474,45 @@ def is_pick(r):
     return tier(r) is not None
 
 
-def stake_line(stake):
-    bal, _ = bankroll.state(read_log())
-    if stake <= 0:
-        return f"Paper stake: none (bankroll {bal:.2f}; no room or no edge left)."
-    return f"Paper stake: {stake:.2f} of a {bal:.2f} bankroll ({100 * stake / bal:.1f}%), fractional Kelly."
+def caution_line(review):
+    """The first real doubt, in the open part of the message; the rest is in the details."""
+    doubts = [t for w, t in (review or {}).get("findings", []) if w == "caution"]
+    return [f"⚠️ {tg.esc(doubts[0])}"] if doubts else []
 
 
-def rating_line(r):
-    """How many separate checks agree. Not a prediction that it wins, and not advice."""
-    if tier(r) == "strong":
-        return ("SIGNAL: STRONG. Pinnacle and the other bookmakers both say this is clearly too cheap. "
-                "That raises confidence in the price, not the chance of winning.")
-    return "SIGNAL: MODERATE. Cheaper than the bookmakers' fair price, by a smaller margin."
-
-
-def message(r, wallets, stake=0.0):
-    g = r["game"]
-    lines = ["SPORTS | " + rating_line(r), "",
-        "PAPER PICK (not a proven strategy)",
-        f"{g['home']} v {g['away']}, {g['kick']:%a %d %b %H:%M} UTC",
-        f"Bet: {r['pick']}",
-        f"Polymarket price {r['price'] * 100:.0f}c ({r['cost'] * 100:.1f}c with fee). Skip if it costs more than "
-        f"{(r['fair'] - CFG['min_edge']) * 100:.1f}c with fee.",
-        stake_line(stake),
-        "",
-        "Why:",
-        f"- Bookmaker odds with margin removed say {r['fair'] * 100:.1f}%, a gap of {r['edge'] * 100:.1f} points.",
-        f"- {len(r['for'])} vetted wallets are on this side, {len(r['against'])} against.",
-    ]
-    if r.get("edge2") is not None:
-        lines.insert(-1, f"- The other bookmakers together say {(r['edge2'] + r['cost']) * 100:.1f}%.")
+def message(r, wallets, stake=0.0, news=None, review=None):
+    g, strong = r["game"], tier(r) == "strong"
+    news = news or analyst.NONE
+    if news is analyst.NONE:
+        news_line = "⚠️ News not checked. Look up injuries and line-ups first."
+    else:
+        news_line = f"{'⚠️' if news['verdict'] == 'caution' else '📰'} {tg.esc(news['text'])}"
+    more = [f"Bookmakers: Pinnacle's fair chance is {r['fair'] * 100:.1f}%"
+            + (f", the others say {(r['edge2'] + r['cost']) * 100:.1f}%." if r.get("edge2") is not None else ".")]
     if g.get("odds_utc"):
-        lines.append(f"- Bookmaker odds fetched at {g['odds_utc'][11:16]} UTC, right before this message.")
-    for w, usd in r["for"][:4]:
-        info = wallets[w]
-        lines.append(f"    {info['name']}: ${usd:,.0f} held; total profit ${info['pnl']:,.0f} all-time, "
-                     f"${info['month']:,.0f} this month")
-    if r["against"]:
-        lines.append(f"- Money for / against: ${sum(v for _, v in r['for']):,.0f} / ${sum(v for _, v in r['against']):,.0f}")
+        more.append(f"Odds from {tg.when(dt.datetime.fromisoformat(g['odds_utc']))}.")
+    more.append(f"Good wallets: {len(r['for'])} on this side (${sum(v for _, v in r['for']):,.0f}), "
+                f"{len(r['against'])} against (${sum(v for _, v in r['against']):,.0f}).")
     if not g.get("twoway"):
-        lines += history.notes(LEAGUES.get(g["league"]), g["home"], g["away"])
-    return "\n".join(lines)
+        more += [x.removeprefix("- ") for x in history.notes(LEAGUES.get(g["league"]), g["home"], g["away"])]
+    if review:
+        more += critic.block(r, review, stake)
+    half = " (halved)" if (review or {}).get("verdict") == "caution" else ""
+    return "\n".join([
+        f"{'🟢' if strong else '🟡'} {tg.bold(r['pick'])}",
+        f"{tg.esc(g['home'])} v {tg.esc(g['away'])}",
+        f"🕒 {tg.when(g['kick'])}",
+        "",
+        f"Price: <b>{r['price'] * 100:.0f}c</b> ({r['cost'] * 100:.1f}c with fee)",
+        f"Fair chance: <b>{r['fair'] * 100:.1f}%</b>",
+        f"Skip above: <b>{(r['fair'] - CFG['min_edge']) * 100:.1f}c</b> with fee",
+        f"Paper stake: <b>{stake:.2f}</b>{half}",
+        "",
+        news_line,
+        *caution_line(review),
+        "",
+        tg.details("Details", more),
+        f"📝 <i>{'Strong' if strong else 'Moderate'} value, paper pick, not proven</i>"])
 
 
 # ---------------------------------------------------------------- Telegram and log
@@ -527,20 +530,27 @@ def env():
     return vals
 
 
-def send(text):
+def send(text, url=None):
+    """text is Telegram HTML (see tg.py). If Telegram rejects the formatting, the same words go out plain."""
     e = env()
     token, chat = e.get("TELEGRAM_BOT_TOKEN"), e.get("TELEGRAM_CHAT_ID")
     if not token or not chat:
-        print("[Telegram not set up, printing instead]\n" + text + "\n")
+        print("[Telegram not set up, printing instead]\n" + tg.plain(text) + "\n")
         return False
-    data = urllib.parse.urlencode({"chat_id": chat, "text": text}).encode()
-    try:
-        urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data=data, timeout=30)
-    except urllib.error.URLError as err:
-        # never print the URL, it contains the token
-        print("Telegram send failed:", getattr(err, "code", err.reason))
-        return False
-    return True
+    form = {"chat_id": chat, "link_preview_options": '{"is_disabled": true}'}
+    if url:
+        form["reply_markup"] = tg.button(url)
+    for body in ({"text": text, "parse_mode": "HTML"}, {"text": tg.plain(text)}):
+        try:
+            data = urllib.parse.urlencode({**form, **body}).encode()
+            urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data=data, timeout=30)
+            return True
+        except urllib.error.URLError as err:
+            # never print the URL, it contains the token
+            print("Telegram send failed:", getattr(err, "code", err.reason))
+            if getattr(err, "code", None) != 400:
+                return False
+    return False
 
 
 def read_log():
@@ -700,11 +710,11 @@ def scan(dry=False):
         if "caution" in (review["verdict"], news["verdict"]):
             review["verdict"] = "caution"
             st = round(st / 2, 2)
-        text = "\n".join([message(r, wallets, st), "", "News: " + news["text"]] + critic.block(r, review, st))
+        text = message(r, wallets, st, news, review)
         if dry:
-            print("\n" + text)
+            print("\n" + tg.plain(text))
             continue
-        if not send(text):
+        if not send(text, tg.event_url(g.get("slug") or g.get("event"))):
             continue  # not logged, so it is tried again on the next run
         log.append({"logged_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                     "kickoff_utc": key[1], "match": key[0], "pick": r["pick"], "condition_id": r["condition"],
@@ -731,10 +741,10 @@ def scan(dry=False):
                 continue
             if review["verdict"] == "caution":
                 st = round(st / 2, 2)
-            text = "\n".join([long_message(best, st)] + critic.block(best, review, st))
+            text = long_message(best, st, review)
             if dry:
-                print("\n" + text)
-            elif send(text):
+                print("\n" + tg.plain(text))
+            elif send(text, tg.event_url(g.get("slug"))):
                 log.append({"logged_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                             "kickoff_utc": key[1], "match": key[0], "pick": best["pick"],
                             "condition_id": best["condition"], "outcome_index": 0, "price": f"{best['price']:.3f}",
@@ -758,7 +768,7 @@ def scan(dry=False):
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     if "--test" in sys.argv:
-        print("sent" if send("Test message from your signal bot.") else "not sent")
+        print("sent" if send("✅ <b>Test message</b>\nYour signal bot can reach you.") else "not sent")
     elif "--digest" in sys.argv:
         import digest
         digest.run(send="--nosend" not in sys.argv)
