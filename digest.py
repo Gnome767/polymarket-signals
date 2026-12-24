@@ -73,7 +73,7 @@ def build():
 
     lines = ["☀️ <b>Morning summary</b>", *verdict(data)]
     if top:
-        lines += ["", "<b>Where good wallets have money</b>"]
+        lines += ["", "<b>Where good wallets have money</b> (info only, not a reason to buy)"]
         for r in top[::-1][:3]:
             lines.append(f"• {tg.esc(short(r['pick'], 40))}: {len(r['for'])} wallets, ${sum(w['usd'] for w in r['for']):,.0f}")
     return "\n".join(lines + other_section())
@@ -84,10 +84,10 @@ def verdict(data):
     live = [r for r in data["rows"] if r["tier"]]
     live.sort(key=lambda r: (r["tier"] != "strong", -r["edge"]))
     if not live:
-        return ["No good bets right now.", f"{data['games']} games checked."]
+        return ["", tg.verdict("no", f"No good price in {data['games']} games").rstrip()]
     r = live[0]
-    return [f"{'🟢' if r['tier'] == 'strong' else '🟡'} Best value: {tg.bold(r['pick'])}", tg.esc(r["match"]),
-            f"Price {r['price'] * 100:.0f}c, fair chance {r['fair'] * 100:.1f}%", "📝 <i>Paper only, not proven</i>"]
+    return ["", tg.verdict("risky", "Best price right now, but news not checked. Wait for the full alert"), tg.bold(r["pick"]), tg.esc(r["match"]),
+            f"Price {r['price'] * 100:.0f}c, fair chance {r['fair'] * 100:.1f}%"]
 
 
 def other_section():
@@ -97,7 +97,7 @@ def other_section():
     rows = json.load(open(path, encoding="utf-8"))["rows"][:3]
     if not rows:
         return []
-    return ["", "<b>Not sports</b> (weakest signal, wallets only)"] + [
+    return ["", "<b>Not sports</b> (info only, not a reason to buy)"] + [
         f"• {tg.esc(short(e['title'], 60))}: {tg.esc(e['outcome'])} at {e['price'] * 100:.0f}c, {e['n']} wallets" for e in rows]
 
 

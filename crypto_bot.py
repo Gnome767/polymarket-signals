@@ -237,12 +237,25 @@ def may_alert(rows, now, left, price, series):
     return today < MAX_ALERTS[series] and (not sent or now - max(sent) >= ALERT_GAP)
 
 
+def call(series, rows):
+    """(level, reason) from this market length's own record; the replay decides until there is one."""
+    n, _, mean, se = record(of(rows, series))
+    if n >= 200 and mean - 2 * se > 0:
+        return "buy", f"This rule has made {mean * 100:+.0f}% per $1 over {n} bets"
+    if n >= 30 and mean + se < 0:
+        return "no", f"This rule is losing: {mean * 100:+.0f}% per $1 over {n} bets"
+    if series == "5m":
+        return "no", "This rule lost money on past 5 min markets"
+    return "risky", "No proven edge, close to a coin flip after fees"
+
+
 def message(series, start, side, n_for, n_against, price, left, rows):
     end = dt.datetime.fromtimestamp(start + SERIES[series])
     c = cost(price) * 100
     n, won, mean, _ = record(of(rows, series))
     so_far = f"{n} bets, {mean * 100:+.0f}% per $1" if n >= 30 else f"only {n} bets so far"
     return "\n".join([
+        tg.verdict(*call(series, rows)),
         f"{'⬆️' if side == 0 else '⬇️'} <b>Bitcoin {'UP' if side == 0 else 'DOWN'}</b> · {series[:-1]} min",
         f"🕒 Ends {end:%H:%M} ({left // 60}:{left % 60:02d} left)",
         "",
@@ -252,8 +265,7 @@ def message(series, start, side, n_for, n_against, price, left, rows):
         "",
         tg.details("Details", [
             f"It has to win {c:.0f} times in 100 just to break even.",
-            f"On a week of past {series} markets this rule made {REPLAY[series]} after fees."]),
-        "📝 <i>Paper signal, not proven</i>"])
+            f"On a week of past {series} markets this rule made {REPLAY[series]} after fees."])])
 
 
 # ------------------------------------------------------------ the loop

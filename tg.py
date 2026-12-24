@@ -22,6 +22,15 @@ def plain(text):
     return html.unescape(re.sub(r"<[^>]+>", "", text))
 
 
+LEVELS = {"buy": "✅ <b>BUY</b>", "paper": "✅ <b>BUY, ON PAPER ONLY</b>", "risky": "⚠️ <b>RISKY</b>", "no": "⛔ <b>DON'T BUY</b>"}
+
+
+def verdict(level, why):
+    """The top of every alert: what to do with it, and why in one line. 'buy' without 'on paper only' is reserved
+    for rules whose own record has shown an edge."""
+    return f"{LEVELS[level]}\n{esc(why)}\n"
+
+
 def when(t, now=None):
     """'today 21:30' / 'tomorrow 02:10' / 'Sun 27 Dec 18:00', Vienna time."""
     t = t.astimezone(HOME_TZ)

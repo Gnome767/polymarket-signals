@@ -57,6 +57,10 @@ lose = [row(9e5, "-1", "") for _ in range(150)] + [row(9e5, "0.8", "") for _ in 
 check("clearly losing record: alerts pause", (cb.paused(lose), cb.may_alert(lose, noon, 200, .5, "5m")), (True, False))
 check("short bad run: no pause yet", cb.paused(lose[:100]), False)
 
+flat = [row(9e5, "1", "") for _ in range(50)] + [row(9e5, "-1", "") for _ in range(50)]
+as15 = lambda rs: [{**r, "series": "15m"} for r in rs]
+check("verdicts follow the record", [cb.call("5m", [])[0], cb.call("15m", [])[0], cb.call("15m", as15(flat))[0], cb.call("15m", as15(lose))[0],
+      cb.call("15m", as15([row(9e5, "1", "")] * 150 + [row(9e5, "-1", "")] * 60))[0]], ["no", "risky", "risky", "no", "buy"])
 check("5m limit reached: 15m may still send", cb.may_alert([row(3600 + i) for i in range(3)], noon, 200, .5, "15m"), True)
 check("every request gets a new address, so no frozen copies", bot.live("http://x?a=1") != bot.live("http://x?a=1"), True)
 

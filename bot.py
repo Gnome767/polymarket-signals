@@ -394,6 +394,7 @@ def long_pick(rows):
 def long_message(r, stake=0.0, review=None):
     g = r["game"]
     return "\n".join([
+        tg.verdict("risky", f"Longshot: loses about {100 - r['fair'] * 100:.0f} times in 100"),
         f"🎯 {tg.bold(r['pick'])}",
         f"{tg.esc(g['home'])} v {tg.esc(g['away'])}",
         f"🕒 {tg.when(g['kick'])}",
@@ -403,14 +404,14 @@ def long_message(r, stake=0.0, review=None):
         f"Pays: <b>{1 / r['cost']:.1f}x</b>",
         f"Paper stake: <b>{stake:.2f}</b>",
         "",
-        f"🎲 Longshot: loses about {100 - r['fair'] * 100:.0f} times in 100",
+        "⚠️ News not checked. Look up injuries and line-ups first.",
         *caution_line(review),
         "",
         tg.details("Details", [
             "The chance comes from a goals model fitted to the bookmaker's prices, which is rougher than a real "
-            "bookmaker price. News was not checked.",
+            "bookmaker price.",
             *(critic.block(r, review, stake) if review else [])]),
-        "📝 <i>Paper pick, not proven</i>"])
+        ])
 
 
 def tier(r):
@@ -474,6 +475,28 @@ def is_pick(r):
     return tier(r) is not None
 
 
+PROVEN_BETS = 100  # finished bets, beating the last price before kickoff, before a pick may say plain BUY
+
+
+def call(r, news, review):
+    """(level, reason) for a sports pick. Bets that should not be bought are never sent, so the choice is buy or risky."""
+    risks = []
+    if tier(r) != "strong":
+        risks.append("only a small price gap")
+    if news is analyst.NONE:
+        risks.append("news not checked")
+    elif news["verdict"] == "caution":
+        risks.append("worrying team news")
+    if (review or {}).get("findings") and any(w == "caution" for w, _ in review["findings"]):
+        risks.append("the price data raises a doubt")
+    if risks:
+        return "risky", ", ".join(risks).capitalize()
+    settled, clv = critic.lab_record(None)
+    if settled >= PROVEN_BETS and clv is not None and clv > 0:
+        return "buy", "Clearly too cheap, news looks fine"
+    return "paper", f"Passes every check, but the bot is unproven ({settled} finished bets)"
+
+
 def caution_line(review):
     """The first real doubt, in the open part of the message; the rest is in the details."""
     doubts = [t for w, t in (review or {}).get("findings", []) if w == "caution"]
@@ -481,7 +504,7 @@ def caution_line(review):
 
 
 def message(r, wallets, stake=0.0, news=None, review=None):
-    g, strong = r["game"], tier(r) == "strong"
+    g = r["game"]
     news = news or analyst.NONE
     if news is analyst.NONE:
         news_line = "⚠️ News not checked. Look up injuries and line-ups first."
@@ -499,7 +522,8 @@ def message(r, wallets, stake=0.0, news=None, review=None):
         more += critic.block(r, review, stake)
     half = " (halved)" if (review or {}).get("verdict") == "caution" else ""
     return "\n".join([
-        f"{'🟢' if strong else '🟡'} {tg.bold(r['pick'])}",
+        tg.verdict(*call(r, news, review)),
+        tg.bold(r["pick"]),
         f"{tg.esc(g['home'])} v {tg.esc(g['away'])}",
         f"🕒 {tg.when(g['kick'])}",
         "",
@@ -511,8 +535,7 @@ def message(r, wallets, stake=0.0, news=None, review=None):
         news_line,
         *caution_line(review),
         "",
-        tg.details("Details", more),
-        f"📝 <i>{'Strong' if strong else 'Moderate'} value, paper pick, not proven</i>"])
+        tg.details("Details", more)])
 
 
 # ---------------------------------------------------------------- Telegram and log

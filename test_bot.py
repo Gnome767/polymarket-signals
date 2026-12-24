@@ -136,6 +136,16 @@ m = bot.message(odd, {}, 0.25, {"verdict": "caution", "text": "Star <out>"}, rev
 check("pick message: clean tags, odd names survive", (balanced(m), "Texas A&M v <b>Utah" in tg.plain(m), "Star <out>" in tg.plain(m)), (True, True, True))
 check("no news check is said out loud", "News not checked" in bot.message(again, {}, 0.5), True)
 long = {**odd, "ratio": 1.4}
+ok_news, quiet = {"verdict": "send", "text": "Nothing."}, {"verdict": "send", "findings": []}
+check("strong and clean, unproven: paper only", bot.call(again, ok_news, quiet)[0], "paper")
+check("any doubt makes it risky", [bot.call(again, analyst.NONE, quiet)[0], bot.call(again, ok_news, rev)[0], bot.call({**again, "edge2": .015}, ok_news, quiet)[0],
+      bot.call(again, {"verdict": "caution", "text": ""}, quiet)[0]], ["risky"] * 4)
+real_record = critic.lab_record
+critic.lab_record = lambda _: (150, .01)
+check("plain BUY only after a good record", bot.call(again, ok_news, quiet)[0], "buy")
+critic.lab_record = lambda _: (150, -.01)
+check("bad record: no plain BUY", bot.call(again, ok_news, quiet)[0], "paper")
+critic.lab_record = real_record
 check("longshot message is clean", balanced(bot.long_message(long, 0.1, rev)), True)
 t = {"outcome": "A&M", "title": "X <v> Y", "price": .4, "check": {"stake": 2, "cost": .41, "ref": None, "flags": ["Lottery <5c"], "verdict": "bad"}}
 check("trade check is clean", balanced(mywallet.message(t)) and "X <v> Y" in tg.plain(mywallet.message(t)), True)
