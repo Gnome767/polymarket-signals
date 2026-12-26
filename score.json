@@ -1,0 +1,182 @@
+{
+ "updated_utc": "2026-12-26T06:51+00:00",
+ "markets_seen": 1647,
+ "waiting": 1,
+ "not_started": 124,
+ "main": {
+  "n": 542,
+  "brier_poly": 0.2125350553505535,
+  "brier_book": 0.21309497861623616,
+  "by_gap": [
+   {
+    "gap": "under -4",
+    "n": 28,
+    "won": 12,
+    "expected_poly": 15.34,
+    "expected_book": 14.0306,
+    "ret": -0.25201615688514517
+   },
+   {
+    "gap": "-4 to -2",
+    "n": 155,
+    "won": 82,
+    "expected_poly": 76.1,
+    "expected_book": 73.7082,
+    "ret": 0.07165868419907641
+   },
+   {
+    "gap": "-2 to 0",
+    "n": 315,
+    "won": 119,
+    "expected_poly": 114.07000000000001,
+    "expected_book": 113.6729,
+    "ret": -0.01893145931860953
+   },
+   {
+    "gap": "0 to +2",
+    "n": 39,
+    "won": 13,
+    "expected_poly": 13.22,
+    "expected_book": 13.8973,
+    "ret": -0.04426540978175058
+   },
+   {
+    "gap": "+2 to +4",
+    "n": 4,
+    "won": 1,
+    "expected_poly": 1.44,
+    "expected_book": 1.5914,
+    "ret": -0.10668024512694085
+   },
+   {
+    "gap": "+4 and up",
+    "n": 1,
+    "won": 0,
+    "expected_poly": 0.37,
+    "expected_book": 0.4311,
+    "ret": -1.0
+   }
+  ],
+  "wallets3": {
+   "n": 137,
+   "won": 67,
+   "expected": 68.71,
+   "ret": -0.05392143808441995
+  }
+ },
+ "longshot": {
+  "n": 980,
+  "brier_poly": 0.08755818571428572,
+  "brier_book": 0.08757367316326531,
+  "by_gap": [
+   {
+    "gap": "under -4",
+    "n": 4,
+    "won": 2,
+    "expected_poly": 0.96,
+    "expected_book": 0.8101,
+    "ret": 0.9503922195433583
+   },
+   {
+    "gap": "-4 to -2",
+    "n": 81,
+    "won": 13,
+    "expected_poly": 13.834,
+    "expected_book": 12.3626,
+    "ret": -0.18814892176257203
+   },
+   {
+    "gap": "-2 to 0",
+    "n": 850,
+    "won": 86,
+    "expected_poly": 82.875,
+    "expected_book": 77.9948,
+    "ret": -0.06764139272017027
+   },
+   {
+    "gap": "0 to +2",
+    "n": 45,
+    "won": 3,
+    "expected_poly": 3.751,
+    "expected_book": 4.0255,
+    "ret": -0.036187081269365366
+   }
+  ],
+  "wallets3": {
+   "n": 2,
+   "won": 2,
+   "expected": 1.17,
+   "ret": 0.6757237454582008
+  }
+ },
+ "clv": {
+  "main": [
+   {
+    "gap": "under -4",
+    "n": 7,
+    "markets": 2,
+    "clv": 0.009472142857142849,
+    "book_move": 0.055857142857142876
+   },
+   {
+    "gap": "-4 to -2",
+    "n": 87,
+    "markets": 15,
+    "clv": 0.005087873563218404,
+    "book_move": 0.03139080459770116
+   },
+   {
+    "gap": "-2 to 0",
+    "n": 139,
+    "markets": 20,
+    "clv": -0.013358057553956816,
+    "book_move": 0.00017985611510791064
+   },
+   {
+    "gap": "0 to +2",
+    "n": 2,
+    "markets": 2,
+    "clv": -0.020387499999999947,
+    "book_move": -0.02560000000000001
+   }
+  ],
+  "longshot": [
+   {
+    "gap": "under -4",
+    "n": 1,
+    "markets": 1,
+    "clv": -0.009420000000000095,
+    "book_move": 0.07219999999999993
+   },
+   {
+    "gap": "-4 to -2",
+    "n": 6,
+    "markets": 2,
+    "clv": 0.0236033333333333,
+    "book_move": 0.0470833333333333
+   },
+   {
+    "gap": "-2 to 0",
+    "n": 20,
+    "markets": 2,
+    "clv": 0.011159499999999989,
+    "book_move": 0.022685
+   },
+   {
+    "gap": "0 to +2",
+    "n": 1,
+    "markets": 1,
+    "clv": 0.01968000000000003,
+    "book_move": 0.010199999999999987
+   }
+  ],
+  "picks": [
+   {
+    "match": "New Orleans Pelicans v Oklahoma City Thunder",
+    "pick": "Pelicans to win",
+    "tier": "strong",
+    "clv": -0.025299999999999934
+   }
+  ]
+ }
+}

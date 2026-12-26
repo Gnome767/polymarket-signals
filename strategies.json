@@ -1,0 +1,369 @@
+{
+ "updated_utc": "2026-12-26T06:51+00:00",
+ "stake": 0.5,
+ "strategies": [
+  {
+   "name": "live_v2",
+   "kind": "sent",
+   "desc": "The live rules: under Pinnacle and the other bookmakers, still there on fresh prices, critic passed.",
+   "bets": 1,
+   "open": 0,
+   "settled": 1,
+   "won": 0,
+   "implied": 0.45,
+   "pnl": -0.5,
+   "ret": -1.0,
+   "t": null,
+   "clv": -0.025299999999999934,
+   "clv_n": 1,
+   "avg_edge": 0.0469,
+   "curve": [
+    {
+     "t": "2026-12-24T01:10:00+00:00",
+     "v": -0.5
+    }
+   ]
+  },
+  {
+   "name": "steam",
+   "kind": "main",
+   "desc": "Bookmakers moved 2+ pts toward this side in 24 h and Polymarket has not followed.",
+   "bets": 0,
+   "open": 0,
+   "settled": 0,
+   "won": 0,
+   "implied": 0,
+   "pnl": 0,
+   "ret": null,
+   "t": null,
+   "clv": null,
+   "clv_n": 0,
+   "avg_edge": null,
+   "curve": []
+  },
+  {
+   "name": "sharp_agree",
+   "kind": "main",
+   "desc": "1+ pt under Pinnacle and 1+ pt under the other bookmakers.",
+   "bets": 2,
+   "open": 0,
+   "settled": 2,
+   "won": 0,
+   "implied": 0.8300000000000001,
+   "pnl": -1.0,
+   "ret": -1.0,
+   "t": null,
+   "clv": -0.03264999999999996,
+   "clv_n": 2,
+   "avg_edge": 0.02855,
+   "curve": [
+    {
+     "t": "2026-12-24T01:10:00+00:00",
+     "v": -0.5
+    },
+    {
+     "t": "2026-12-25T17:00:00+00:00",
+     "v": -1.0
+    }
+   ]
+  },
+  {
+   "name": "edge_1",
+   "kind": "main",
+   "desc": "Price at least 1 pt under the bookmaker after fee, nothing else.",
+   "bets": 2,
+   "open": 0,
+   "settled": 2,
+   "won": 1,
+   "implied": 0.72,
+   "pnl": 0.7864,
+   "ret": 0.7864,
+   "t": 0.4402149574563368,
+   "clv": -0.025299999999999934,
+   "clv_n": 1,
+   "avg_edge": 0.03865,
+   "curve": [
+    {
+     "t": "2026-12-24T00:40:00+00:00",
+     "v": 1.286
+    },
+    {
+     "t": "2026-12-24T01:10:00+00:00",
+     "v": 0.786
+    }
+   ]
+  },
+  {
+   "name": "edge_2",
+   "kind": "main",
+   "desc": "Price at least 2 pts under the bookmaker after fee.",
+   "bets": 2,
+   "open": 0,
+   "settled": 2,
+   "won": 1,
+   "implied": 0.72,
+   "pnl": 0.7864,
+   "ret": 0.7864,
+   "t": 0.4402149574563368,
+   "clv": -0.025299999999999934,
+   "clv_n": 1,
+   "avg_edge": 0.03865,
+   "curve": [
+    {
+     "t": "2026-12-24T00:40:00+00:00",
+     "v": 1.286
+    },
+    {
+     "t": "2026-12-24T01:10:00+00:00",
+     "v": 0.786
+    }
+   ]
+  },
+  {
+   "name": "follow_wallets",
+   "kind": "main",
+   "desc": "Follow 5+ agreeing vetted wallets, even at a slightly worse price.",
+   "bets": 9,
+   "open": 2,
+   "settled": 7,
+   "won": 2,
+   "implied": 4.1899999999999995,
+   "pnl": -2.0703,
+   "ret": -0.5915142857142858,
+   "t": -2.240564457870901,
+   "clv": -0.03311999999999997,
+   "clv_n": 5,
+   "avg_edge": -0.013211111111111111,
+   "curve": [
+    {
+     "t": "2026-12-24T00:10:00+00:00",
+     "v": -0.5
+    },
+    {
+     "t": "2026-12-24T00:40:00+00:00",
+     "v": -1.0
+    },
+    {
+     "t": "2026-12-24T00:40:00+00:00",
+     "v": -0.755
+    },
+    {
+     "t": "2026-12-24T01:10:00+00:00",
+     "v": -1.255
+    },
+    {
+     "t": "2026-12-24T03:10:00+00:00",
+     "v": -1.07
+    },
+    {
+     "t": "2026-12-25T22:00:00+00:00",
+     "v": -1.57
+    },
+    {
+     "t": "2026-12-26T01:00:00+00:00",
+     "v": -2.07
+    }
+   ]
+  },
+  {
+   "name": "whale_heavy",
+   "kind": "main",
+   "desc": "3+ wallets with $50k+ and 3x the money against.",
+   "bets": 1,
+   "open": 0,
+   "settled": 1,
+   "won": 1,
+   "implied": 0.66,
+   "pnl": 0.2449,
+   "ret": 0.4898,
+   "t": null,
+   "clv": null,
+   "clv_n": 0,
+   "avg_edge": -0.0068,
+   "curve": [
+    {
+     "t": "2026-12-24T00:40:00+00:00",
+     "v": 0.245
+    }
+   ]
+  },
+  {
+   "name": "fade_wallets",
+   "kind": "main",
+   "desc": "Bet against a 5+ wallet consensus (tests whether the crowd of wallets is wrong).",
+   "bets": 8,
+   "open": 2,
+   "settled": 6,
+   "won": 5,
+   "implied": 2.52,
+   "pnl": 2.7588999999999997,
+   "ret": 0.9196333333333332,
+   "t": 2.095068207576085,
+   "clv": 0.006799999999999987,
+   "clv_n": 4,
+   "avg_edge": -0.0158875,
+   "curve": [
+    {
+     "t": "2026-12-24T00:10:00+00:00",
+     "v": 0.359
+    },
+    {
+     "t": "2026-12-24T00:40:00+00:00",
+     "v": 1.37
+    },
+    {
+     "t": "2026-12-24T01:10:00+00:00",
+     "v": 1.728
+    },
+    {
+     "t": "2026-12-24T03:10:00+00:00",
+     "v": 1.228
+    },
+    {
+     "t": "2026-12-25T22:00:00+00:00",
+     "v": 1.913
+    },
+    {
+     "t": "2026-12-26T01:00:00+00:00",
+     "v": 2.759
+    }
+   ]
+  },
+  {
+   "name": "favourite_value",
+   "kind": "main",
+   "desc": "Strong favourites (60%+) priced at or under the bookmaker.",
+   "bets": 10,
+   "open": 6,
+   "settled": 4,
+   "won": 3,
+   "implied": 2.93,
+   "pnl": 0.019900000000000015,
+   "ret": 0.009950000000000007,
+   "t": 0.0292686623352679,
+   "clv": -0.07649999999999997,
+   "clv_n": 3,
+   "avg_edge": 0.0029100000000000003,
+   "curve": [
+    {
+     "t": "2026-12-24T00:40:00+00:00",
+     "v": 0.119
+    },
+    {
+     "t": "2026-12-25T01:15:00+00:00",
+     "v": 0.286
+    },
+    {
+     "t": "2026-12-25T19:30:00+00:00",
+     "v": 0.52
+    },
+    {
+     "t": "2026-12-25T22:00:00+00:00",
+     "v": 0.02
+    }
+   ]
+  },
+  {
+   "name": "underdog_value",
+   "kind": "main",
+   "desc": "Underdogs (30% or less) priced at or under the bookmaker.",
+   "bets": 0,
+   "open": 0,
+   "settled": 0,
+   "won": 0,
+   "implied": 0,
+   "pnl": 0,
+   "ret": null,
+   "t": null,
+   "clv": null,
+   "clv_n": 0,
+   "avg_edge": null,
+   "curve": []
+  },
+  {
+   "name": "draw_value",
+   "kind": "main",
+   "desc": "Soccer draws at or under the bookmaker.",
+   "bets": 0,
+   "open": 0,
+   "settled": 0,
+   "won": 0,
+   "implied": 0,
+   "pnl": 0,
+   "ret": null,
+   "t": null,
+   "clv": null,
+   "clv_n": 0,
+   "avg_edge": null,
+   "curve": []
+  },
+  {
+   "name": "random_control",
+   "kind": "main",
+   "desc": "Random 1-in-12 markets, no rule. The benchmark every strategy must beat.",
+   "bets": 4,
+   "open": 4,
+   "settled": 0,
+   "won": 0,
+   "implied": 0,
+   "pnl": 0,
+   "ret": null,
+   "t": null,
+   "clv": null,
+   "clv_n": 0,
+   "avg_edge": -0.014275,
+   "curve": []
+  },
+  {
+   "name": "longshot_model",
+   "kind": "long",
+   "desc": "Goals model says 1.3x+ the price on scores, spreads and totals (live longshot rule).",
+   "bets": 0,
+   "open": 0,
+   "settled": 0,
+   "won": 0,
+   "implied": 0,
+   "pnl": 0,
+   "ret": null,
+   "t": null,
+   "clv": null,
+   "clv_n": 0,
+   "avg_edge": null,
+   "curve": []
+  },
+  {
+   "name": "longshot_loose",
+   "kind": "long",
+   "desc": "Same with a lower bar, 1.15x.",
+   "bets": 0,
+   "open": 0,
+   "settled": 0,
+   "won": 0,
+   "implied": 0,
+   "pnl": 0,
+   "ret": null,
+   "t": null,
+   "clv": null,
+   "clv_n": 0,
+   "avg_edge": null,
+   "curve": []
+  },
+  {
+   "name": "longshot_control",
+   "kind": "long",
+   "desc": "Random 1-in-12 longshot markets. Benchmark for the two above.",
+   "bets": 0,
+   "open": 0,
+   "settled": 0,
+   "won": 0,
+   "implied": 0,
+   "pnl": 0,
+   "ret": null,
+   "t": null,
+   "clv": null,
+   "clv_n": 0,
+   "avg_edge": null,
+   "curve": []
+  }
+ ]
+}
