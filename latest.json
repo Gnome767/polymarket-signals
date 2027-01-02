@@ -1,0 +1,3568 @@
+{
+ "scanned_utc": "2027-01-02T10:14+00:00",
+ "games": 101,
+ "holders": 457,
+ "vetted": 50,
+ "rows": [
+  {
+   "match": "Brighton and Hove Albion v Manchester United",
+   "kick": "2027-01-02T12:30:00+00:00",
+   "pick": "Brighton and Hove Albion to win",
+   "price": 0.55,
+   "cost": 0.5623750000000001,
+   "fair": 0.5367703962238292,
+   "edge": -0.02560460377617091,
+   "tier": null,
+   "for": [
+    {
+     "name": "dsgkjasdfyy365",
+     "usd": 4954.5454,
+     "profit": 85665.316192,
+     "month": 110399.35766
+    },
+    {
+     "name": "MadridTime",
+     "usd": 1299.9259,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 504.6296,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 1816.8149,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "StreamLIVE",
+     "usd": 600.5999,
+     "profit": 106822.486364,
+     "month": 1686.8591729999898
+    },
+    {
+     "name": "sal9999",
+     "usd": 500.4999,
+     "profit": 50369.957075,
+     "month": 18955.815898999997
+    }
+   ]
+  },
+  {
+   "match": "Brighton and Hove Albion v Manchester United",
+   "kick": "2027-01-02T12:30:00+00:00",
+   "pick": "NO on Brighton and Hove Albion to win",
+   "price": 0.45999999999999996,
+   "cost": 0.47241999999999995,
+   "fair": 0.46322960377617084,
+   "edge": -0.009190396223829111,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 1816.8149,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "StreamLIVE",
+     "usd": 600.5999,
+     "profit": 106822.486364,
+     "month": 1686.8591729999898
+    },
+    {
+     "name": "sal9999",
+     "usd": 500.4999,
+     "profit": 50369.957075,
+     "month": 18955.815898999997
+    }
+   ],
+   "against": [
+    {
+     "name": "dsgkjasdfyy365",
+     "usd": 4954.5454,
+     "profit": 85665.316192,
+     "month": 110399.35766
+    },
+    {
+     "name": "MadridTime",
+     "usd": 1299.9259,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 504.6296,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Brighton and Hove Albion v Manchester United",
+   "kick": "2027-01-02T12:30:00+00:00",
+   "pick": "the draw",
+   "price": 0.23,
+   "cost": 0.238855,
+   "fair": 0.23046280549131604,
+   "edge": -0.008392194508683976,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 1549.8729,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "MadridTime",
+     "usd": 446.6818,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    }
+   ]
+  },
+  {
+   "match": "Brighton and Hove Albion v Manchester United",
+   "kick": "2027-01-02T12:30:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.78,
+   "cost": 0.7885800000000001,
+   "fair": 0.769537194508684,
+   "edge": -0.019042805491316095,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 1549.8729,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "MadridTime",
+     "usd": 446.6818,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Brighton and Hove Albion v Manchester United",
+   "kick": "2027-01-02T12:30:00+00:00",
+   "pick": "Manchester United to win",
+   "price": 0.24,
+   "cost": 0.24911999999999998,
+   "fair": 0.2327667982848549,
+   "edge": -0.016353201715145094,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 11752.3524,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "MadridTime",
+     "usd": 3895.4918,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    },
+    {
+     "name": "Venusian",
+     "usd": 3472.0931,
+     "profit": 622759.79809,
+     "month": 558183.429756
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 2405.3052,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    },
+    {
+     "name": "LightParadox",
+     "usd": 2060.36,
+     "profit": 379998.370667,
+     "month": 155483.454777
+    },
+    {
+     "name": "Limousin",
+     "usd": 1946.9555,
+     "profit": 498403.095201,
+     "month": 431174.58485
+    }
+   ]
+  },
+  {
+   "match": "Brighton and Hove Albion v Manchester United",
+   "kick": "2027-01-02T12:30:00+00:00",
+   "pick": "NO on Manchester United to win",
+   "price": 0.77,
+   "cost": 0.778855,
+   "fair": 0.7672332017151451,
+   "edge": -0.011621798284854878,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 11752.3524,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "MadridTime",
+     "usd": 3895.4918,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    },
+    {
+     "name": "Venusian",
+     "usd": 3472.0931,
+     "profit": 622759.79809,
+     "month": 558183.429756
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 2405.3052,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    },
+    {
+     "name": "LightParadox",
+     "usd": 2060.36,
+     "profit": 379998.370667,
+     "month": 155483.454777
+    },
+    {
+     "name": "Limousin",
+     "usd": 1946.9555,
+     "profit": 498403.095201,
+     "month": 431174.58485
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Arsenal v Ipswich Town",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "NO on Arsenal to win",
+   "price": 0.15000000000000002,
+   "cost": 0.15637500000000001,
+   "fair": 0.14674800695871348,
+   "edge": -0.00962699304128653,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 304.2486,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ],
+   "against": [
+    {
+     "name": "rvn017",
+     "usd": 804.7058,
+     "profit": 19213.14169,
+     "month": 1354.1146049999988
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 669.9176,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Brentford v Crystal Palace",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "Brentford to win",
+   "price": 0.63,
+   "cost": 0.641655,
+   "fair": 0.6306897648112483,
+   "edge": -0.010965235188751699,
+   "tier": null,
+   "for": [
+    {
+     "name": "DolphinBaller",
+     "usd": 778.4207,
+     "profit": 69728.77796,
+     "month": 52919.728805000006
+    },
+    {
+     "name": "fyrsken",
+     "usd": 312.4999,
+     "profit": 18923.969015,
+     "month": 1088.298343999999
+    },
+    {
+     "name": "nozarocz",
+     "usd": 250.0,
+     "profit": 17452.213071,
+     "month": 1685.9987489999985
+    }
+   ],
+   "against": [
+    {
+     "name": "Machiavelli-",
+     "usd": 281.25,
+     "profit": 128609.213682,
+     "month": 130140.424613
+    },
+    {
+     "name": "LightParadox",
+     "usd": 260.5065,
+     "profit": 379998.370667,
+     "month": 155483.454777
+    }
+   ]
+  },
+  {
+   "match": "Brentford v Crystal Palace",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "NO on Brentford to win",
+   "price": 0.38,
+   "cost": 0.39178,
+   "fair": 0.3693102351887517,
+   "edge": -0.022469764811248294,
+   "tier": null,
+   "for": [
+    {
+     "name": "Machiavelli-",
+     "usd": 281.25,
+     "profit": 128609.213682,
+     "month": 130140.424613
+    },
+    {
+     "name": "LightParadox",
+     "usd": 260.5065,
+     "profit": 379998.370667,
+     "month": 155483.454777
+    }
+   ],
+   "against": [
+    {
+     "name": "DolphinBaller",
+     "usd": 778.4207,
+     "profit": 69728.77796,
+     "month": 52919.728805000006
+    },
+    {
+     "name": "fyrsken",
+     "usd": 312.4999,
+     "profit": 18923.969015,
+     "month": 1088.298343999999
+    },
+    {
+     "name": "nozarocz",
+     "usd": 250.0,
+     "profit": 17452.213071,
+     "month": 1685.9987489999985
+    }
+   ]
+  },
+  {
+   "match": "Brentford v Crystal Palace",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "Crystal Palace to win",
+   "price": 0.16,
+   "cost": 0.16672,
+   "fair": 0.15502882764571355,
+   "edge": -0.011691172354286461,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "luisbeckert",
+     "usd": 7916.363,
+     "profit": 15591.105317,
+     "month": 19893.266087
+    },
+    {
+     "name": "LightParadox",
+     "usd": 1569.6434,
+     "profit": 379998.370667,
+     "month": 155483.454777
+    }
+   ]
+  },
+  {
+   "match": "Brentford v Crystal Palace",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "NO on Crystal Palace to win",
+   "price": 0.85,
+   "cost": 0.856375,
+   "fair": 0.8449711723542864,
+   "edge": -0.011403827645713571,
+   "tier": null,
+   "for": [
+    {
+     "name": "luisbeckert",
+     "usd": 7916.363,
+     "profit": 15591.105317,
+     "month": 19893.266087
+    },
+    {
+     "name": "LightParadox",
+     "usd": 1569.6434,
+     "profit": 379998.370667,
+     "month": 155483.454777
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Liverpool v Coventry City",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "Liverpool to win",
+   "price": 0.8,
+   "cost": 0.808,
+   "fair": 0.7967021399637775,
+   "edge": -0.011297860036222573,
+   "tier": null,
+   "for": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 298.125,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 285.6568,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ]
+  },
+  {
+   "match": "Liverpool v Coventry City",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "NO on Liverpool to win",
+   "price": 0.20999999999999996,
+   "cost": 0.21829499999999996,
+   "fair": 0.20329786003622252,
+   "edge": -0.01499713996377744,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 285.6568,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ],
+   "against": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 298.125,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Nottingham Forest v Fulham",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "Fulham to win",
+   "price": 0.22,
+   "cost": 0.22858,
+   "fair": 0.2104955696926637,
+   "edge": -0.018084430307336308,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "MadridTime",
+     "usd": 1310.9599,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    }
+   ]
+  },
+  {
+   "match": "Nottingham Forest v Fulham",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "NO on Fulham to win",
+   "price": 0.79,
+   "cost": 0.7982950000000001,
+   "fair": 0.7895044303073363,
+   "edge": -0.008790569692663786,
+   "tier": null,
+   "for": [
+    {
+     "name": "MadridTime",
+     "usd": 1310.9599,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Sunderland v Hull City",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "Sunderland to win",
+   "price": 0.48,
+   "cost": 0.49248,
+   "fair": 0.4688779694219349,
+   "edge": -0.023602030578065092,
+   "tier": null,
+   "for": [
+    {
+     "name": "Siddhartha1",
+     "usd": 9228.8188,
+     "profit": 424042.788504,
+     "month": 86565.52330900001
+    }
+   ],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 2353.401,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 2027.2875,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    },
+    {
+     "name": "Notradecopy",
+     "usd": 605.7591,
+     "profit": 82888.920253,
+     "month": 21151.309949000002
+    },
+    {
+     "name": "GamblingAddict12345",
+     "usd": 605.7591,
+     "profit": 64344.783602,
+     "month": 13789.666641000003
+    }
+   ]
+  },
+  {
+   "match": "Sunderland v Hull City",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "NO on Sunderland to win",
+   "price": 0.53,
+   "cost": 0.542455,
+   "fair": 0.5311220305780651,
+   "edge": -0.011332969421934957,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 2353.401,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 2027.2875,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    },
+    {
+     "name": "Notradecopy",
+     "usd": 605.7591,
+     "profit": 82888.920253,
+     "month": 21151.309949000002
+    },
+    {
+     "name": "GamblingAddict12345",
+     "usd": 605.7591,
+     "profit": 64344.783602,
+     "month": 13789.666641000003
+    }
+   ],
+   "against": [
+    {
+     "name": "Siddhartha1",
+     "usd": 9228.8188,
+     "profit": 424042.788504,
+     "month": 86565.52330900001
+    }
+   ]
+  },
+  {
+   "match": "Sunderland v Hull City",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "the draw",
+   "price": 0.3,
+   "cost": 0.3105,
+   "fair": 0.3011660397706307,
+   "edge": -0.009333960229369276,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "C63AMG",
+     "usd": 1383.2758,
+     "profit": 201811.79868,
+     "month": 19833.05012
+    }
+   ]
+  },
+  {
+   "match": "Sunderland v Hull City",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.71,
+   "cost": 0.720295,
+   "fair": 0.6988339602293693,
+   "edge": -0.02146103977063074,
+   "tier": null,
+   "for": [
+    {
+     "name": "C63AMG",
+     "usd": 1383.2758,
+     "profit": 201811.79868,
+     "month": 19833.05012
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Sunderland v Hull City",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "Hull City to win",
+   "price": 0.23,
+   "cost": 0.238855,
+   "fair": 0.2299559908074343,
+   "edge": -0.008899009192565699,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 1119.981,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 746.55,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    },
+    {
+     "name": "Notradecopy",
+     "usd": 586.9467,
+     "profit": 82888.920253,
+     "month": 21151.309949000002
+    }
+   ],
+   "against": [
+    {
+     "name": "Siddhartha1",
+     "usd": 12055.1249,
+     "profit": 424042.788504,
+     "month": 86565.52330900001
+    },
+    {
+     "name": "Venusian",
+     "usd": 887.6064,
+     "profit": 622759.79809,
+     "month": 558183.429756
+    },
+    {
+     "name": "Limousin",
+     "usd": 694.6012,
+     "profit": 498403.095201,
+     "month": 431174.58485
+    }
+   ]
+  },
+  {
+   "match": "Sunderland v Hull City",
+   "kick": "2027-01-02T15:00:00+00:00",
+   "pick": "NO on Hull City to win",
+   "price": 0.78,
+   "cost": 0.7885800000000001,
+   "fair": 0.7700440091925657,
+   "edge": -0.0185359908074344,
+   "tier": null,
+   "for": [
+    {
+     "name": "Siddhartha1",
+     "usd": 12055.1249,
+     "profit": 424042.788504,
+     "month": 86565.52330900001
+    },
+    {
+     "name": "Venusian",
+     "usd": 887.6064,
+     "profit": 622759.79809,
+     "month": 558183.429756
+    },
+    {
+     "name": "Limousin",
+     "usd": 694.6012,
+     "profit": 498403.095201,
+     "month": 431174.58485
+    }
+   ],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 1119.981,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 746.55,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    },
+    {
+     "name": "Notradecopy",
+     "usd": 586.9467,
+     "profit": 82888.920253,
+     "month": 21151.309949000002
+    }
+   ]
+  },
+  {
+   "match": "Bournemouth v Aston Villa",
+   "kick": "2027-01-02T17:30:00+00:00",
+   "pick": "Bournemouth to win",
+   "price": 0.46,
+   "cost": 0.47242,
+   "fair": 0.45063320026587217,
+   "edge": -0.021786799734127837,
+   "tier": null,
+   "for": [
+    {
+     "name": "LightParadox",
+     "usd": 6837.3018,
+     "profit": 379998.370667,
+     "month": 155483.454777
+    },
+    {
+     "name": "DolphinBaller",
+     "usd": 1637.5449,
+     "profit": 69728.77796,
+     "month": 52919.728805000006
+    },
+    {
+     "name": "Limousin",
+     "usd": 1571.2014,
+     "profit": 498403.095201,
+     "month": 431174.58485
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 504.6632,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    }
+   ],
+   "against": [
+    {
+     "name": "Venusian",
+     "usd": 571.0724,
+     "profit": 622759.79809,
+     "month": 558183.429756
+    },
+    {
+     "name": "Machiavelli-",
+     "usd": 408.75,
+     "profit": 128609.213682,
+     "month": 130140.424613
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 375.5924,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ]
+  },
+  {
+   "match": "Bournemouth v Aston Villa",
+   "kick": "2027-01-02T17:30:00+00:00",
+   "pick": "NO on Bournemouth to win",
+   "price": 0.55,
+   "cost": 0.5623750000000001,
+   "fair": 0.5493667997341278,
+   "edge": -0.013008200265872238,
+   "tier": null,
+   "for": [
+    {
+     "name": "Venusian",
+     "usd": 571.0724,
+     "profit": 622759.79809,
+     "month": 558183.429756
+    },
+    {
+     "name": "Machiavelli-",
+     "usd": 408.75,
+     "profit": 128609.213682,
+     "month": 130140.424613
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 375.5924,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ],
+   "against": [
+    {
+     "name": "LightParadox",
+     "usd": 6837.3018,
+     "profit": 379998.370667,
+     "month": 155483.454777
+    },
+    {
+     "name": "DolphinBaller",
+     "usd": 1637.5449,
+     "profit": 69728.77796,
+     "month": 52919.728805000006
+    },
+    {
+     "name": "Limousin",
+     "usd": 1571.2014,
+     "profit": 498403.095201,
+     "month": 431174.58485
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 504.6632,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    }
+   ]
+  },
+  {
+   "match": "Bournemouth v Aston Villa",
+   "kick": "2027-01-02T17:30:00+00:00",
+   "pick": "the draw",
+   "price": 0.26,
+   "cost": 0.26962,
+   "fair": 0.26674708393477553,
+   "edge": -0.0028729160652244956,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "MadridTime",
+     "usd": 595.6375,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    }
+   ]
+  },
+  {
+   "match": "Bournemouth v Aston Villa",
+   "kick": "2027-01-02T17:30:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.75,
+   "cost": 0.759375,
+   "fair": 0.7332529160652245,
+   "edge": -0.026122083934775553,
+   "tier": null,
+   "for": [
+    {
+     "name": "MadridTime",
+     "usd": 595.6375,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Bournemouth v Aston Villa",
+   "kick": "2027-01-02T17:30:00+00:00",
+   "pick": "Aston Villa to win",
+   "price": 0.3,
+   "cost": 0.3105,
+   "fair": 0.2826197157993523,
+   "edge": -0.027880284200647698,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Limousin",
+     "usd": 4334.4507,
+     "profit": 498403.095201,
+     "month": 431174.58485
+    },
+    {
+     "name": "DolphinBaller",
+     "usd": 1057.4999,
+     "profit": 69728.77796,
+     "month": 52919.728805000006
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 865.2346,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "LightParadox",
+     "usd": 566.8995,
+     "profit": 379998.370667,
+     "month": 155483.454777
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 251.967,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    }
+   ]
+  },
+  {
+   "match": "Bournemouth v Aston Villa",
+   "kick": "2027-01-02T17:30:00+00:00",
+   "pick": "NO on Aston Villa to win",
+   "price": 0.71,
+   "cost": 0.720295,
+   "fair": 0.7173802842006477,
+   "edge": -0.0029147157993523187,
+   "tier": null,
+   "for": [
+    {
+     "name": "Limousin",
+     "usd": 4334.4507,
+     "profit": 498403.095201,
+     "month": 431174.58485
+    },
+    {
+     "name": "DolphinBaller",
+     "usd": 1057.4999,
+     "profit": 69728.77796,
+     "month": 52919.728805000006
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 865.2346,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "LightParadox",
+     "usd": 566.8995,
+     "profit": 379998.370667,
+     "month": 155483.454777
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 251.967,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Chelsea v Newcastle United",
+   "kick": "2027-01-03T14:00:00+00:00",
+   "pick": "Chelsea to win",
+   "price": 0.55,
+   "cost": 0.5623750000000001,
+   "fair": 0.5420446739137255,
+   "edge": -0.020330326086274608,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 313.302,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ]
+  },
+  {
+   "match": "Chelsea v Newcastle United",
+   "kick": "2027-01-03T14:00:00+00:00",
+   "pick": "NO on Chelsea to win",
+   "price": 0.45999999999999996,
+   "cost": 0.47241999999999995,
+   "fair": 0.45795532608627454,
+   "edge": -0.014464673913725412,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 313.302,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Manchester City v Tottenham Hotspur",
+   "kick": "2027-01-03T16:30:00+00:00",
+   "pick": "Manchester City to win",
+   "price": 0.58,
+   "cost": 0.5921799999999999,
+   "fair": 0.56990448233249,
+   "edge": -0.022275517667509903,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 459.7368,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ]
+  },
+  {
+   "match": "Manchester City v Tottenham Hotspur",
+   "kick": "2027-01-03T16:30:00+00:00",
+   "pick": "NO on Manchester City to win",
+   "price": 0.43000000000000005,
+   "cost": 0.44225500000000006,
+   "fair": 0.43009551766751,
+   "edge": -0.01215948233249009,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 459.7368,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Nottingham Forest v Hull City",
+   "kick": "2027-01-05T19:30:00+00:00",
+   "pick": "the draw",
+   "price": 0.24,
+   "cost": 0.24911999999999998,
+   "fair": 0.2219486676109882,
+   "edge": -0.027171332389011787,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 257.4825,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ]
+  },
+  {
+   "match": "Nottingham Forest v Hull City",
+   "kick": "2027-01-05T19:30:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.77,
+   "cost": 0.778855,
+   "fair": 0.7780513323890118,
+   "edge": -0.0008036676109881569,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 257.4825,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Leeds United v Manchester City",
+   "kick": "2027-01-06T20:15:00+00:00",
+   "pick": "Manchester City to win",
+   "price": 0.43,
+   "cost": 0.442255,
+   "fair": 0.4324029078104209,
+   "edge": -0.00985209218957911,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 1026.634,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ]
+  },
+  {
+   "match": "Leeds United v Manchester City",
+   "kick": "2027-01-06T20:15:00+00:00",
+   "pick": "NO on Manchester City to win",
+   "price": 0.5800000000000001,
+   "cost": 0.59218,
+   "fair": 0.5675970921895791,
+   "edge": -0.02458290781042094,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 1026.634,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Rayo Vallecano v Atl\u00e9tico Madrid",
+   "kick": "2027-01-02T13:00:00+00:00",
+   "pick": "Atl\u00e9tico Madrid to win",
+   "price": 0.6,
+   "cost": 0.612,
+   "fair": 0.5857996522007929,
+   "edge": -0.026200347799207102,
+   "tier": null,
+   "for": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 307.7586,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 400.0859,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "toottoot",
+     "usd": 339.6346,
+     "profit": 132253.5537,
+     "month": 116283.82645299999
+    }
+   ]
+  },
+  {
+   "match": "Rayo Vallecano v Atl\u00e9tico Madrid",
+   "kick": "2027-01-02T13:00:00+00:00",
+   "pick": "NO on Atl\u00e9tico Madrid to win",
+   "price": 0.41000000000000003,
+   "cost": 0.42209500000000005,
+   "fair": 0.4142003477992071,
+   "edge": -0.00789465220079294,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 400.0859,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "toottoot",
+     "usd": 339.6346,
+     "profit": 132253.5537,
+     "month": 116283.82645299999
+    }
+   ],
+   "against": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 307.7586,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Levante v Valencia",
+   "kick": "2027-01-02T15:15:00+00:00",
+   "pick": "Valencia to win",
+   "price": 0.36,
+   "cost": 0.37151999999999996,
+   "fair": 0.3589495124109602,
+   "edge": -0.01257048758903978,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 462.929,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ]
+  },
+  {
+   "match": "Levante v Valencia",
+   "kick": "2027-01-02T15:15:00+00:00",
+   "pick": "NO on Valencia to win",
+   "price": 0.65,
+   "cost": 0.661375,
+   "fair": 0.6410504875890398,
+   "edge": -0.020324512410960227,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 462.929,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Real Sociedad v CA Osasuna",
+   "kick": "2027-01-02T17:30:00+00:00",
+   "pick": "Real Sociedad to win",
+   "price": 0.59,
+   "cost": 0.6020949999999999,
+   "fair": 0.5889913956250544,
+   "edge": -0.01310360437494551,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 694.601,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 511.6203,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    }
+   ]
+  },
+  {
+   "match": "Real Sociedad v CA Osasuna",
+   "kick": "2027-01-02T17:30:00+00:00",
+   "pick": "NO on Real Sociedad to win",
+   "price": 0.42000000000000004,
+   "cost": 0.43218000000000006,
+   "fair": 0.4110086043749456,
+   "edge": -0.02117139562505449,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 694.601,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 511.6203,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Espanyol v Barcelona",
+   "kick": "2027-01-02T20:00:00+00:00",
+   "pick": "Barcelona to win",
+   "price": 0.83,
+   "cost": 0.837055,
+   "fair": 0.8309031775084039,
+   "edge": -0.006151822491596071,
+   "tier": null,
+   "for": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 485.2941,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "Venusian",
+     "usd": 5696.5639,
+     "profit": 622759.79809,
+     "month": 558183.429756
+    },
+    {
+     "name": "LightParadox",
+     "usd": 3792.4969,
+     "profit": 379998.370667,
+     "month": 155483.454777
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 1769.785,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "MadridTime",
+     "usd": 834.1703,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    },
+    {
+     "name": "Limousin",
+     "usd": 616.4789,
+     "profit": 498403.095201,
+     "month": 431174.58485
+    }
+   ]
+  },
+  {
+   "match": "Espanyol v Barcelona",
+   "kick": "2027-01-02T20:00:00+00:00",
+   "pick": "NO on Barcelona to win",
+   "price": 0.18000000000000005,
+   "cost": 0.18738000000000005,
+   "fair": 0.16909682249159608,
+   "edge": -0.01828317750840397,
+   "tier": null,
+   "for": [
+    {
+     "name": "Venusian",
+     "usd": 5696.5639,
+     "profit": 622759.79809,
+     "month": 558183.429756
+    },
+    {
+     "name": "LightParadox",
+     "usd": 3792.4969,
+     "profit": 379998.370667,
+     "month": 155483.454777
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 1769.785,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "MadridTime",
+     "usd": 834.1703,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    },
+    {
+     "name": "Limousin",
+     "usd": 616.4789,
+     "profit": 498403.095201,
+     "month": 431174.58485
+    }
+   ],
+   "against": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 485.2941,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Fiorentina v Lazio",
+   "kick": "2027-01-02T14:00:00+00:00",
+   "pick": "Fiorentina to win",
+   "price": 0.27,
+   "cost": 0.279855,
+   "fair": 0.2737203091239706,
+   "edge": -0.006134690876029414,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 372.0968,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ],
+   "against": [
+    {
+     "name": "Limousin",
+     "usd": 942.1752,
+     "profit": 498403.095201,
+     "month": 431174.58485
+    },
+    {
+     "name": "Mysouil",
+     "usd": 297.9729,
+     "profit": 26174.058912,
+     "month": 8885.842107
+    }
+   ]
+  },
+  {
+   "match": "Fiorentina v Lazio",
+   "kick": "2027-01-02T14:00:00+00:00",
+   "pick": "NO on Fiorentina to win",
+   "price": 0.74,
+   "cost": 0.74962,
+   "fair": 0.7262796908760294,
+   "edge": -0.02334030912397056,
+   "tier": null,
+   "for": [
+    {
+     "name": "Limousin",
+     "usd": 942.1752,
+     "profit": 498403.095201,
+     "month": 431174.58485
+    },
+    {
+     "name": "Mysouil",
+     "usd": 297.9729,
+     "profit": 26174.058912,
+     "month": 8885.842107
+    }
+   ],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 372.0968,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ]
+  },
+  {
+   "match": "Fiorentina v Lazio",
+   "kick": "2027-01-02T14:00:00+00:00",
+   "pick": "Lazio to win",
+   "price": 0.49,
+   "cost": 0.502495,
+   "fair": 0.4799768298860099,
+   "edge": -0.0225181701139901,
+   "tier": null,
+   "for": [
+    {
+     "name": "zxcvb1",
+     "usd": 921.4999,
+     "profit": 13660.643479,
+     "month": 2649.2033730000003
+    },
+    {
+     "name": "fauxios",
+     "usd": 298.7648,
+     "profit": 43224.215044,
+     "month": 9968.778445999997
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 291.0,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 7027.6468,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 1287.5,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    },
+    {
+     "name": "Notradecopy",
+     "usd": 605.8722,
+     "profit": 82888.920253,
+     "month": 21151.309949000002
+    },
+    {
+     "name": "GamblingAddict12345",
+     "usd": 605.8722,
+     "profit": 64344.783602,
+     "month": 13789.666641000003
+    }
+   ]
+  },
+  {
+   "match": "Fiorentina v Lazio",
+   "kick": "2027-01-02T14:00:00+00:00",
+   "pick": "NO on Lazio to win",
+   "price": 0.52,
+   "cost": 0.5324800000000001,
+   "fair": 0.5200231701139901,
+   "edge": -0.012456829886009935,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 7027.6468,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 1287.5,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    },
+    {
+     "name": "Notradecopy",
+     "usd": 605.8722,
+     "profit": 82888.920253,
+     "month": 21151.309949000002
+    },
+    {
+     "name": "GamblingAddict12345",
+     "usd": 605.8722,
+     "profit": 64344.783602,
+     "month": 13789.666641000003
+    }
+   ],
+   "against": [
+    {
+     "name": "zxcvb1",
+     "usd": 921.4999,
+     "profit": 13660.643479,
+     "month": 2649.2033730000003
+    },
+    {
+     "name": "fauxios",
+     "usd": 298.7648,
+     "profit": 43224.215044,
+     "month": 9968.778445999997
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 291.0,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Torino v Venezia",
+   "kick": "2027-01-02T14:00:00+00:00",
+   "pick": "Torino to win",
+   "price": 0.42,
+   "cost": 0.43218,
+   "fair": 0.42243580026022065,
+   "edge": -0.009744199739779358,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Venusian",
+     "usd": 793.7844,
+     "profit": 622759.79809,
+     "month": 558183.429756
+    }
+   ]
+  },
+  {
+   "match": "Torino v Venezia",
+   "kick": "2027-01-02T14:00:00+00:00",
+   "pick": "NO on Torino to win",
+   "price": 0.5900000000000001,
+   "cost": 0.602095,
+   "fair": 0.5775641997397793,
+   "edge": -0.024530800260220698,
+   "tier": null,
+   "for": [
+    {
+     "name": "Venusian",
+     "usd": 793.7844,
+     "profit": 622759.79809,
+     "month": 558183.429756
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Torino v Venezia",
+   "kick": "2027-01-02T14:00:00+00:00",
+   "pick": "Venezia to win",
+   "price": 0.29,
+   "cost": 0.300295,
+   "fair": 0.28122946101168644,
+   "edge": -0.019065538988313535,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "0x747Cd6E935a57E25C4590bbFbea308751063443B-1758741425147",
+     "usd": 563.8179,
+     "profit": 12704.617544,
+     "month": 3124.5156690000003
+    }
+   ]
+  },
+  {
+   "match": "Torino v Venezia",
+   "kick": "2027-01-02T14:00:00+00:00",
+   "pick": "NO on Venezia to win",
+   "price": 0.72,
+   "cost": 0.73008,
+   "fair": 0.7187705389883136,
+   "edge": -0.011309461011686395,
+   "tier": null,
+   "for": [
+    {
+     "name": "0x747Cd6E935a57E25C4590bbFbea308751063443B-1758741425147",
+     "usd": 563.8179,
+     "profit": 12704.617544,
+     "month": 3124.5156690000003
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "AS Roma v Frosinone",
+   "kick": "2027-01-02T17:00:00+00:00",
+   "pick": "AS Roma to win",
+   "price": 0.7,
+   "cost": 0.7104999999999999,
+   "fair": 0.6746712341578018,
+   "edge": -0.035828765842198074,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 3280.3386,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 1630.5889,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    },
+    {
+     "name": "LightParadox",
+     "usd": 267.0026,
+     "profit": 379998.370667,
+     "month": 155483.454777
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "AS Roma v Frosinone",
+   "kick": "2027-01-02T17:00:00+00:00",
+   "pick": "NO on AS Roma to win",
+   "price": 0.31000000000000005,
+   "cost": 0.32069500000000006,
+   "fair": 0.32532876584219816,
+   "edge": 0.004633765842198101,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 3280.3386,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 1630.5889,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    },
+    {
+     "name": "LightParadox",
+     "usd": 267.0026,
+     "profit": 379998.370667,
+     "month": 155483.454777
+    }
+   ]
+  },
+  {
+   "match": "AS Roma v Frosinone",
+   "kick": "2027-01-02T17:00:00+00:00",
+   "pick": "Frosinone to win",
+   "price": 0.15,
+   "cost": 0.156375,
+   "fair": 0.16487647368313454,
+   "edge": 0.008501473683134558,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Limousin",
+     "usd": 845.7171,
+     "profit": 498403.095201,
+     "month": 431174.58485
+    }
+   ]
+  },
+  {
+   "match": "Monza v AC Milan",
+   "kick": "2027-01-02T19:45:00+00:00",
+   "pick": "AC Milan to win",
+   "price": 0.52,
+   "cost": 0.5324800000000001,
+   "fair": 0.5293639333077779,
+   "edge": -0.003116066692222197,
+   "tier": null,
+   "for": [
+    {
+     "name": "fauxios",
+     "usd": 290.0634,
+     "profit": 43224.215044,
+     "month": 9968.778445999997
+    }
+   ],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 2001.5993,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "MadridTime",
+     "usd": 807.1511,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    }
+   ]
+  },
+  {
+   "match": "Monza v AC Milan",
+   "kick": "2027-01-02T19:45:00+00:00",
+   "pick": "NO on AC Milan to win",
+   "price": 0.49,
+   "cost": 0.502495,
+   "fair": 0.47063606669222213,
+   "edge": -0.03185893330777789,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 2001.5993,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "MadridTime",
+     "usd": 807.1511,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    }
+   ],
+   "against": [
+    {
+     "name": "fauxios",
+     "usd": 290.0634,
+     "profit": 43224.215044,
+     "month": 9968.778445999997
+    }
+   ]
+  },
+  {
+   "match": "AC Milan v Fiorentina",
+   "kick": "2027-01-05T19:45:00+00:00",
+   "pick": "AC Milan to win",
+   "price": 0.56,
+   "cost": 0.57232,
+   "fair": 0.5547256496513411,
+   "edge": -0.01759435034865897,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 318.308,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ]
+  },
+  {
+   "match": "AC Milan v Fiorentina",
+   "kick": "2027-01-05T19:45:00+00:00",
+   "pick": "NO on AC Milan to win",
+   "price": 0.44999999999999996,
+   "cost": 0.462375,
+   "fair": 0.4452743503486589,
+   "edge": -0.01710064965134106,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 318.308,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "AS Monaco v Nice",
+   "kick": "2027-01-02T20:00:00+00:00",
+   "pick": "AS Monaco to win",
+   "price": 0.48,
+   "cost": 0.49248,
+   "fair": 0.47653005781332647,
+   "edge": -0.015949942186673505,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "toottoot",
+     "usd": 848.9985,
+     "profit": 132253.5537,
+     "month": 116283.82645299999
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 565.6632,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "Venusian",
+     "usd": 290.2624,
+     "profit": 622759.79809,
+     "month": 558183.429756
+    }
+   ]
+  },
+  {
+   "match": "AS Monaco v Nice",
+   "kick": "2027-01-02T20:00:00+00:00",
+   "pick": "NO on AS Monaco to win",
+   "price": 0.53,
+   "cost": 0.542455,
+   "fair": 0.5234699421866735,
+   "edge": -0.01898505781332649,
+   "tier": null,
+   "for": [
+    {
+     "name": "toottoot",
+     "usd": 848.9985,
+     "profit": 132253.5537,
+     "month": 116283.82645299999
+    },
+    {
+     "name": "Flaznorp",
+     "usd": 565.6632,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "Venusian",
+     "usd": 290.2624,
+     "profit": 622759.79809,
+     "month": 558183.429756
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Lorient v Auxerre",
+   "kick": "2027-01-02T20:00:00+00:00",
+   "pick": "Lorient to win",
+   "price": 0.58,
+   "cost": 0.5921799999999999,
+   "fair": 0.5746900037012557,
+   "edge": -0.01748999629874426,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 1171.7797,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "MadridTime",
+     "usd": 550.919,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    }
+   ],
+   "against": [
+    {
+     "name": "Machiavelli-",
+     "usd": 318.75,
+     "profit": 128609.213682,
+     "month": 130140.424613
+    },
+    {
+     "name": "Venusian",
+     "usd": 279.8087,
+     "profit": 622759.79809,
+     "month": 558183.429756
+    }
+   ]
+  },
+  {
+   "match": "Lorient v Auxerre",
+   "kick": "2027-01-02T20:00:00+00:00",
+   "pick": "NO on Lorient to win",
+   "price": 0.43000000000000005,
+   "cost": 0.44225500000000006,
+   "fair": 0.42530999629874433,
+   "edge": -0.016945003701255734,
+   "tier": null,
+   "for": [
+    {
+     "name": "Machiavelli-",
+     "usd": 318.75,
+     "profit": 128609.213682,
+     "month": 130140.424613
+    },
+    {
+     "name": "Venusian",
+     "usd": 279.8087,
+     "profit": 622759.79809,
+     "month": 558183.429756
+    }
+   ],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 1171.7797,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "MadridTime",
+     "usd": 550.919,
+     "profit": 366789.328736,
+     "month": 178545.98599900003
+    }
+   ]
+  },
+  {
+   "match": "Lorient v Auxerre",
+   "kick": "2027-01-02T20:00:00+00:00",
+   "pick": "the draw",
+   "price": 0.26,
+   "cost": 0.26962,
+   "fair": 0.2519873440994798,
+   "edge": -0.01763265590052021,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 317.8787,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Lorient v Auxerre",
+   "kick": "2027-01-02T20:00:00+00:00",
+   "pick": "NO on the draw",
+   "price": 0.75,
+   "cost": 0.759375,
+   "fair": 0.7480126559005202,
+   "edge": -0.011362344099479782,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 317.8787,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ]
+  },
+  {
+   "match": "Lorient v Auxerre",
+   "kick": "2027-01-02T20:00:00+00:00",
+   "pick": "Auxerre to win",
+   "price": 0.17,
+   "cost": 0.17705500000000002,
+   "fair": 0.17332265219926452,
+   "edge": -0.0037323478007355027,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 532.8392,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 377.3468,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    }
+   ]
+  },
+  {
+   "match": "Lorient v Auxerre",
+   "kick": "2027-01-02T20:00:00+00:00",
+   "pick": "NO on Auxerre to win",
+   "price": 0.84,
+   "cost": 0.8467199999999999,
+   "fair": 0.8266773478007354,
+   "edge": -0.020042652199264488,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 532.8392,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    },
+    {
+     "name": "ferdinand2",
+     "usd": 377.3468,
+     "profit": 153137.2107,
+     "month": 183668.458349
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "RC Lens v Paris Saint Germain",
+   "kick": "2027-01-03T19:45:00+00:00",
+   "pick": "Paris Saint Germain to win",
+   "price": 0.62,
+   "cost": 0.63178,
+   "fair": 0.6143440662006789,
+   "edge": -0.01743593379932107,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "Flaznorp",
+     "usd": 385.0557,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ]
+  },
+  {
+   "match": "RC Lens v Paris Saint Germain",
+   "kick": "2027-01-03T19:45:00+00:00",
+   "pick": "NO on Paris Saint Germain to win",
+   "price": 0.39,
+   "cost": 0.401895,
+   "fair": 0.38565593379932106,
+   "edge": -0.016239066200678942,
+   "tier": null,
+   "for": [
+    {
+     "name": "Flaznorp",
+     "usd": 385.0557,
+     "profit": 9613885.531442,
+     "month": 5168490.9212609995
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Charlotte Hornets v Cleveland Cavaliers",
+   "kick": "2027-01-02T18:10:00+00:00",
+   "pick": "Cavaliers to win",
+   "price": 0.57,
+   "cost": 0.582255,
+   "fair": 0.5804807958918111,
+   "edge": -0.0017742041081888482,
+   "tier": null,
+   "for": [
+    {
+     "name": "hi774c",
+     "usd": 565.0,
+     "profit": 451771.715517,
+     "month": 27727.73688099999
+    },
+    {
+     "name": "Fisher115",
+     "usd": 354.3962,
+     "profit": 10911.48811,
+     "month": 11952.865564
+    },
+    {
+     "name": "K00ldr4g0n",
+     "usd": 321.9558,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    }
+   ],
+   "against": [
+    {
+     "name": "AppleTiiime",
+     "usd": 1976.2122,
+     "profit": 186545.308377,
+     "month": 96609.029773
+    },
+    {
+     "name": "Rayaya",
+     "usd": 1546.1466,
+     "profit": 51112.494731,
+     "month": 48404.240899
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 304.4999,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Charlotte Hornets v Cleveland Cavaliers",
+   "kick": "2027-01-02T18:10:00+00:00",
+   "pick": "Hornets to win",
+   "price": 0.43999999999999995,
+   "cost": 0.45231999999999994,
+   "fair": 0.41951920410818877,
+   "edge": -0.032800795891811174,
+   "tier": null,
+   "for": [
+    {
+     "name": "AppleTiiime",
+     "usd": 1976.2122,
+     "profit": 186545.308377,
+     "month": 96609.029773
+    },
+    {
+     "name": "Rayaya",
+     "usd": 1546.1466,
+     "profit": 51112.494731,
+     "month": 48404.240899
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 304.4999,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "hi774c",
+     "usd": 565.0,
+     "profit": 451771.715517,
+     "month": 27727.73688099999
+    },
+    {
+     "name": "Fisher115",
+     "usd": 354.3962,
+     "profit": 10911.48811,
+     "month": 11952.865564
+    },
+    {
+     "name": "K00ldr4g0n",
+     "usd": 321.9558,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    }
+   ]
+  },
+  {
+   "match": "Denver Nuggets v New York Knicks",
+   "kick": "2027-01-02T22:10:00+00:00",
+   "pick": "Knicks to win",
+   "price": 0.37,
+   "cost": 0.38165499999999997,
+   "fair": 0.36787410614670313,
+   "edge": -0.013780893853296838,
+   "tier": null,
+   "for": [
+    {
+     "name": "hi774c",
+     "usd": 365.0,
+     "profit": 451771.715517,
+     "month": 27727.73688099999
+    }
+   ],
+   "against": [
+    {
+     "name": "Rayaya",
+     "usd": 3175.0,
+     "profit": 51112.494731,
+     "month": 48404.240899
+    },
+    {
+     "name": "RocketScientist",
+     "usd": 1746.25,
+     "profit": 49744.304405,
+     "month": 176.31738300000143
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 1081.2181,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Denver Nuggets v New York Knicks",
+   "kick": "2027-01-02T22:10:00+00:00",
+   "pick": "Nuggets to win",
+   "price": 0.64,
+   "cost": 0.65152,
+   "fair": 0.6321258938532968,
+   "edge": -0.019394106146703227,
+   "tier": null,
+   "for": [
+    {
+     "name": "Rayaya",
+     "usd": 3175.0,
+     "profit": 51112.494731,
+     "month": 48404.240899
+    },
+    {
+     "name": "RocketScientist",
+     "usd": 1746.25,
+     "profit": 49744.304405,
+     "month": 176.31738300000143
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 1081.2181,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "hi774c",
+     "usd": 365.0,
+     "profit": 451771.715517,
+     "month": 27727.73688099999
+    }
+   ]
+  },
+  {
+   "match": "Indiana Pacers v Minnesota Timberwolves",
+   "kick": "2027-01-03T00:10:00+00:00",
+   "pick": "Timberwolves to win",
+   "price": 0.58,
+   "cost": 0.5921799999999999,
+   "fair": 0.5664612164839421,
+   "edge": -0.02571878351605783,
+   "tier": null,
+   "for": [
+    {
+     "name": "Rayaya",
+     "usd": 3449.9999,
+     "profit": 51112.494731,
+     "month": 48404.240899
+    },
+    {
+     "name": "Wldntulike2know",
+     "usd": 2545.117,
+     "profit": 80919.952712,
+     "month": 13218.344853000002
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 586.0872,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "K00ldr4g0n",
+     "usd": 338.4995,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    },
+    {
+     "name": "Fisher115",
+     "usd": 274.1462,
+     "profit": 10911.48811,
+     "month": 11952.865564
+    }
+   ]
+  },
+  {
+   "match": "Indiana Pacers v Minnesota Timberwolves",
+   "kick": "2027-01-03T00:10:00+00:00",
+   "pick": "Pacers to win",
+   "price": 0.43000000000000005,
+   "cost": 0.44225500000000006,
+   "fair": 0.4335387835160579,
+   "edge": -0.008716216483942163,
+   "tier": null,
+   "for": [
+    {
+     "name": "K00ldr4g0n",
+     "usd": 338.4995,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    },
+    {
+     "name": "Fisher115",
+     "usd": 274.1462,
+     "profit": 10911.48811,
+     "month": 11952.865564
+    }
+   ],
+   "against": [
+    {
+     "name": "Rayaya",
+     "usd": 3449.9999,
+     "profit": 51112.494731,
+     "month": 48404.240899
+    },
+    {
+     "name": "Wldntulike2know",
+     "usd": 2545.117,
+     "profit": 80919.952712,
+     "month": 13218.344853000002
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 586.0872,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "New Orleans Pelicans v Miami Heat",
+   "kick": "2027-01-03T00:10:00+00:00",
+   "pick": "Heat to win",
+   "price": 0.71,
+   "cost": 0.720295,
+   "fair": 0.6998497916023826,
+   "edge": -0.02044520839761743,
+   "tier": null,
+   "for": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 1937.0986,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "K00ldr4g0n",
+     "usd": 355.0482,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    },
+    {
+     "name": "ic4cream",
+     "usd": 256.7149,
+     "profit": 549455.441928,
+     "month": 24596.637277
+    }
+   ]
+  },
+  {
+   "match": "New Orleans Pelicans v Miami Heat",
+   "kick": "2027-01-03T00:10:00+00:00",
+   "pick": "Pelicans to win",
+   "price": 0.30000000000000004,
+   "cost": 0.31050000000000005,
+   "fair": 0.30015020839761747,
+   "edge": -0.010349791602382585,
+   "tier": null,
+   "for": [
+    {
+     "name": "K00ldr4g0n",
+     "usd": 355.0482,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    },
+    {
+     "name": "ic4cream",
+     "usd": 256.7149,
+     "profit": 549455.441928,
+     "month": 24596.637277
+    }
+   ],
+   "against": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 1937.0986,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Atlanta Hawks v Dallas Mavericks",
+   "kick": "2027-01-03T00:40:00+00:00",
+   "pick": "Mavericks to win",
+   "price": 0.34,
+   "cost": 0.35122000000000003,
+   "fair": 0.3120940475801082,
+   "edge": -0.03912595241989181,
+   "tier": null,
+   "for": [
+    {
+     "name": "Rayaya",
+     "usd": 1518.6589,
+     "profit": 51112.494731,
+     "month": 48404.240899
+    },
+    {
+     "name": "forecastication4",
+     "usd": 538.0913,
+     "profit": 356150.992464,
+     "month": 70641.279515
+    },
+    {
+     "name": "K00ldr4g0n",
+     "usd": 419.174,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    },
+    {
+     "name": "Fisher115",
+     "usd": 329.9214,
+     "profit": 10911.48811,
+     "month": 11952.865564
+    },
+    {
+     "name": "Machiavelli-",
+     "usd": 251.0278,
+     "profit": 128609.213682,
+     "month": 130140.424613
+    }
+   ],
+   "against": [
+    {
+     "name": "AppleTiiime",
+     "usd": 4965.5201,
+     "profit": 186545.308377,
+     "month": 96609.029773
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 1426.7206,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Atlanta Hawks v Dallas Mavericks",
+   "kick": "2027-01-03T00:40:00+00:00",
+   "pick": "Hawks to win",
+   "price": 0.6699999999999999,
+   "cost": 0.681055,
+   "fair": 0.6879059524198917,
+   "edge": 0.006850952419891754,
+   "tier": null,
+   "for": [
+    {
+     "name": "AppleTiiime",
+     "usd": 4965.5201,
+     "profit": 186545.308377,
+     "month": 96609.029773
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 1426.7206,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "Rayaya",
+     "usd": 1518.6589,
+     "profit": 51112.494731,
+     "month": 48404.240899
+    },
+    {
+     "name": "forecastication4",
+     "usd": 538.0913,
+     "profit": 356150.992464,
+     "month": 70641.279515
+    },
+    {
+     "name": "K00ldr4g0n",
+     "usd": 419.174,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    },
+    {
+     "name": "Fisher115",
+     "usd": 329.9214,
+     "profit": 10911.48811,
+     "month": 11952.865564
+    },
+    {
+     "name": "Machiavelli-",
+     "usd": 251.0278,
+     "profit": 128609.213682,
+     "month": 130140.424613
+    }
+   ]
+  },
+  {
+   "match": "Chicago Bulls v Los Angeles Lakers",
+   "kick": "2027-01-03T01:10:00+00:00",
+   "pick": "Lakers to win",
+   "price": 0.73,
+   "cost": 0.7398549999999999,
+   "fair": 0.7106536564409435,
+   "edge": -0.02920134355905646,
+   "tier": null,
+   "for": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 4097.2042,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "pltrkr111",
+     "usd": 982.1405,
+     "profit": 58300.367867,
+     "month": 10918.549729999999
+    },
+    {
+     "name": "K00ldr4g0n",
+     "usd": 370.3424,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    }
+   ]
+  },
+  {
+   "match": "Chicago Bulls v Los Angeles Lakers",
+   "kick": "2027-01-03T01:10:00+00:00",
+   "pick": "Bulls to win",
+   "price": 0.28,
+   "cost": 0.29008,
+   "fair": 0.28934634355905653,
+   "edge": -0.0007336564409434754,
+   "tier": null,
+   "for": [
+    {
+     "name": "pltrkr111",
+     "usd": 982.1405,
+     "profit": 58300.367867,
+     "month": 10918.549729999999
+    },
+    {
+     "name": "K00ldr4g0n",
+     "usd": 370.3424,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    }
+   ],
+   "against": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 4097.2042,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Oklahoma City Thunder v Utah Jazz",
+   "kick": "2027-01-03T01:10:00+00:00",
+   "pick": "Jazz to win",
+   "price": 0.16,
+   "cost": 0.16672,
+   "fair": 0.1501427265271502,
+   "edge": -0.01657727347284982,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 2535.0,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Oklahoma City Thunder v Utah Jazz",
+   "kick": "2027-01-03T01:10:00+00:00",
+   "pick": "Thunder to win",
+   "price": 0.85,
+   "cost": 0.856375,
+   "fair": 0.8498572734728498,
+   "edge": -0.006517726527150214,
+   "tier": null,
+   "for": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 2535.0,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Golden State Warriors v Brooklyn Nets",
+   "kick": "2027-01-03T01:40:00+00:00",
+   "pick": "Nets to win",
+   "price": 0.27,
+   "cost": 0.279855,
+   "fair": 0.2612561084463297,
+   "edge": -0.018598891553670338,
+   "tier": null,
+   "for": [
+    {
+     "name": "Machiavelli-",
+     "usd": 298.92,
+     "profit": 128609.213682,
+     "month": 130140.424613
+    }
+   ],
+   "against": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 1102.4999,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Golden State Warriors v Brooklyn Nets",
+   "kick": "2027-01-03T01:40:00+00:00",
+   "pick": "Warriors to win",
+   "price": 0.74,
+   "cost": 0.74962,
+   "fair": 0.7387438915536703,
+   "edge": -0.010876108446329691,
+   "tier": null,
+   "for": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 1102.4999,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "Machiavelli-",
+     "usd": 298.92,
+     "profit": 128609.213682,
+     "month": 130140.424613
+    }
+   ]
+  },
+  {
+   "match": "Phoenix Suns v Sacramento Kings",
+   "kick": "2027-01-03T02:10:00+00:00",
+   "pick": "Kings to win",
+   "price": 0.15,
+   "cost": 0.156375,
+   "fair": 0.14283400672691968,
+   "edge": -0.01354099327308031,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 2320.537,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    },
+    {
+     "name": "pltrkr111",
+     "usd": 1017.8518,
+     "profit": 58300.367867,
+     "month": 10918.549729999999
+    }
+   ]
+  },
+  {
+   "match": "Portland Trail Blazers v Boston Celtics",
+   "kick": "2027-01-03T03:10:00+00:00",
+   "pick": "Celtics to win",
+   "price": 0.55,
+   "cost": 0.5623750000000001,
+   "fair": 0.5345862274328823,
+   "edge": -0.02778877256711776,
+   "tier": null,
+   "for": [
+    {
+     "name": "Rayaya",
+     "usd": 3815.0,
+     "profit": 51112.494731,
+     "month": 48404.240899
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 2452.4727,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "K00ldr4g0n",
+     "usd": 770.8208,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    }
+   ]
+  },
+  {
+   "match": "Portland Trail Blazers v Boston Celtics",
+   "kick": "2027-01-03T03:10:00+00:00",
+   "pick": "Trail Blazers to win",
+   "price": 0.45999999999999996,
+   "cost": 0.47241999999999995,
+   "fair": 0.4654137725671177,
+   "edge": -0.007006227432882262,
+   "tier": null,
+   "for": [
+    {
+     "name": "K00ldr4g0n",
+     "usd": 770.8208,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    }
+   ],
+   "against": [
+    {
+     "name": "Rayaya",
+     "usd": 3815.0,
+     "profit": 51112.494731,
+     "month": 48404.240899
+    },
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 2452.4727,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Detroit Red Wings v Edmonton Oilers",
+   "kick": "2027-01-02T20:30:00+00:00",
+   "pick": "Edmonton Oilers to win",
+   "price": 0.57,
+   "cost": 0.582255,
+   "fair": 0.5729888330814729,
+   "edge": -0.009266166918527108,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "K00ldr4g0n",
+     "usd": 903.7124,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    },
+    {
+     "name": "fyrsken",
+     "usd": 260.9999,
+     "profit": 18923.969015,
+     "month": 1088.298343999999
+    }
+   ]
+  },
+  {
+   "match": "Detroit Red Wings v Edmonton Oilers",
+   "kick": "2027-01-02T20:30:00+00:00",
+   "pick": "Detroit Red Wings to win",
+   "price": 0.43999999999999995,
+   "cost": 0.45231999999999994,
+   "fair": 0.4270111669185271,
+   "edge": -0.02530883308147286,
+   "tier": null,
+   "for": [
+    {
+     "name": "K00ldr4g0n",
+     "usd": 903.7124,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    },
+    {
+     "name": "fyrsken",
+     "usd": 260.9999,
+     "profit": 18923.969015,
+     "month": 1088.298343999999
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Columbus Blue Jackets v Boston Bruins",
+   "kick": "2027-01-03T00:10:00+00:00",
+   "pick": "Boston Bruins to win",
+   "price": 0.44,
+   "cost": 0.45232,
+   "fair": 0.42423718551841194,
+   "edge": -0.02808281448158806,
+   "tier": null,
+   "for": [
+    {
+     "name": "quirkytapir4758",
+     "usd": 717.837,
+     "profit": 373859.6016,
+     "month": 289393.348006
+    }
+   ],
+   "against": [
+    {
+     "name": "K00ldr4g0n",
+     "usd": 778.457,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    }
+   ]
+  },
+  {
+   "match": "Columbus Blue Jackets v Boston Bruins",
+   "kick": "2027-01-03T00:10:00+00:00",
+   "pick": "Columbus Blue Jackets to win",
+   "price": 0.5700000000000001,
+   "cost": 0.5822550000000001,
+   "fair": 0.5757628144815881,
+   "edge": -0.006492185518412019,
+   "tier": null,
+   "for": [
+    {
+     "name": "K00ldr4g0n",
+     "usd": 778.457,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    }
+   ],
+   "against": [
+    {
+     "name": "quirkytapir4758",
+     "usd": 717.837,
+     "profit": 373859.6016,
+     "month": 289393.348006
+    }
+   ]
+  },
+  {
+   "match": "Tampa Bay Lightning v Buffalo Sabres",
+   "kick": "2027-01-03T00:10:00+00:00",
+   "pick": "Buffalo Sabres to win",
+   "price": 0.47,
+   "cost": 0.48245499999999997,
+   "fair": 0.47211381151169235,
+   "edge": -0.010341188488307618,
+   "tier": null,
+   "for": [
+    {
+     "name": "K00ldr4g0n",
+     "usd": 885.0112,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    }
+   ],
+   "against": [
+    {
+     "name": "sirluca888",
+     "usd": 257.3463,
+     "profit": 14533.694786,
+     "month": 9451.076202
+    }
+   ]
+  },
+  {
+   "match": "Tampa Bay Lightning v Buffalo Sabres",
+   "kick": "2027-01-03T00:10:00+00:00",
+   "pick": "Tampa Bay Lightning to win",
+   "price": 0.54,
+   "cost": 0.55242,
+   "fair": 0.5278861884883077,
+   "edge": -0.024533811511692316,
+   "tier": null,
+   "for": [
+    {
+     "name": "sirluca888",
+     "usd": 257.3463,
+     "profit": 14533.694786,
+     "month": 9451.076202
+    }
+   ],
+   "against": [
+    {
+     "name": "K00ldr4g0n",
+     "usd": 885.0112,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    }
+   ]
+  },
+  {
+   "match": "Carolina Hurricanes v Nashville Predators",
+   "kick": "2027-01-03T00:10:00+00:00",
+   "pick": "Nashville Predators to win",
+   "price": 0.25,
+   "cost": 0.259375,
+   "fair": 0.2285994765809525,
+   "edge": -0.030775523419047518,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "sirluca888",
+     "usd": 700.6098,
+     "profit": 14533.694786,
+     "month": 9451.076202
+    },
+    {
+     "name": "K00ldr4g0n",
+     "usd": 484.9591,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    }
+   ]
+  },
+  {
+   "match": "Carolina Hurricanes v Nashville Predators",
+   "kick": "2027-01-03T00:10:00+00:00",
+   "pick": "Carolina Hurricanes to win",
+   "price": 0.76,
+   "cost": 0.76912,
+   "fair": 0.7714005234190475,
+   "edge": 0.0022805234190474977,
+   "tier": null,
+   "for": [
+    {
+     "name": "sirluca888",
+     "usd": 700.6098,
+     "profit": 14533.694786,
+     "month": 9451.076202
+    },
+    {
+     "name": "K00ldr4g0n",
+     "usd": 484.9591,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Washington Capitals v Ottawa Senators",
+   "kick": "2027-01-03T00:10:00+00:00",
+   "pick": "Ottawa Senators to win",
+   "price": 0.45,
+   "cost": 0.46237500000000004,
+   "fair": 0.440847690010012,
+   "edge": -0.02152730998998803,
+   "tier": null,
+   "for": [
+    {
+     "name": "quirkytapir4758",
+     "usd": 437.88,
+     "profit": 373859.6016,
+     "month": 289393.348006
+    }
+   ],
+   "against": [
+    {
+     "name": "sirluca888",
+     "usd": 740.2966,
+     "profit": 14533.694786,
+     "month": 9451.076202
+    }
+   ]
+  },
+  {
+   "match": "Washington Capitals v Ottawa Senators",
+   "kick": "2027-01-03T00:10:00+00:00",
+   "pick": "Washington Capitals to win",
+   "price": 0.56,
+   "cost": 0.57232,
+   "fair": 0.5591523099899881,
+   "edge": -0.013167690010011945,
+   "tier": null,
+   "for": [
+    {
+     "name": "sirluca888",
+     "usd": 740.2966,
+     "profit": 14533.694786,
+     "month": 9451.076202
+    }
+   ],
+   "against": [
+    {
+     "name": "quirkytapir4758",
+     "usd": 437.88,
+     "profit": 373859.6016,
+     "month": 289393.348006
+    }
+   ]
+  },
+  {
+   "match": "San Jose Sharks v Toronto Maple Leafs",
+   "kick": "2027-01-03T00:10:00+00:00",
+   "pick": "Toronto Maple Leafs to win",
+   "price": 0.58,
+   "cost": 0.5921799999999999,
+   "fair": 0.5794436072080544,
+   "edge": -0.012736392791945494,
+   "tier": null,
+   "for": [
+    {
+     "name": "K00ldr4g0n",
+     "usd": 1041.9894,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "San Jose Sharks v Toronto Maple Leafs",
+   "kick": "2027-01-03T00:10:00+00:00",
+   "pick": "San Jose Sharks to win",
+   "price": 0.43000000000000005,
+   "cost": 0.44225500000000006,
+   "fair": 0.4205563927919455,
+   "edge": -0.021698607208054554,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "K00ldr4g0n",
+     "usd": 1041.9894,
+     "profit": 130220.547404,
+     "month": 3468.9249239999917
+    }
+   ]
+  },
+  {
+   "match": "Vegas Golden Knights v Colorado Avalanche",
+   "kick": "2027-01-03T03:10:00+00:00",
+   "pick": "Colorado Avalanche to win",
+   "price": 0.56,
+   "cost": 0.57232,
+   "fair": 0.5601332057517653,
+   "edge": -0.012186794248234767,
+   "tier": null,
+   "for": [
+    {
+     "name": "sirluca888",
+     "usd": 678.2599,
+     "profit": 14533.694786,
+     "month": 9451.076202
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Vegas Golden Knights v Colorado Avalanche",
+   "kick": "2027-01-03T03:10:00+00:00",
+   "pick": "Vegas Golden Knights to win",
+   "price": 0.44999999999999996,
+   "cost": 0.462375,
+   "fair": 0.43986679424823477,
+   "edge": -0.02250820575176521,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "sirluca888",
+     "usd": 678.2599,
+     "profit": 14533.694786,
+     "month": 9451.076202
+    }
+   ]
+  },
+  {
+   "match": "Los Angeles Chargers v Kansas City Chiefs",
+   "kick": "2027-01-03T01:01:00+00:00",
+   "pick": "Chiefs to win",
+   "price": 0.78,
+   "cost": 0.7885800000000001,
+   "fair": 0.7795853300908197,
+   "edge": -0.008994669909180408,
+   "tier": null,
+   "for": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 1549.9999,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    },
+    {
+     "name": "Giannis2026",
+     "usd": 774.9999,
+     "profit": 85766.27635100001,
+     "month": 1473.0043580000056
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Los Angeles Chargers v Kansas City Chiefs",
+   "kick": "2027-01-03T01:01:00+00:00",
+   "pick": "Chargers to win",
+   "price": 0.22999999999999998,
+   "cost": 0.23885499999999998,
+   "fair": 0.22041466990918043,
+   "edge": -0.01844033009081955,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 1549.9999,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    },
+    {
+     "name": "Giannis2026",
+     "usd": 774.9999,
+     "profit": 85766.27635100001,
+     "month": 1473.0043580000056
+    }
+   ]
+  },
+  {
+   "match": "Atlanta Falcons v New Orleans Saints",
+   "kick": "2027-01-03T18:01:00+00:00",
+   "pick": "Saints to win",
+   "price": 0.55,
+   "cost": 0.5623750000000001,
+   "fair": 0.5451772412187613,
+   "edge": -0.017197758781238748,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "MillyFilly",
+     "usd": 454.7285,
+     "profit": 124334.433814,
+     "month": 3855.5859599999967
+    }
+   ]
+  },
+  {
+   "match": "Atlanta Falcons v New Orleans Saints",
+   "kick": "2027-01-03T18:01:00+00:00",
+   "pick": "Falcons to win",
+   "price": 0.45999999999999996,
+   "cost": 0.47241999999999995,
+   "fair": 0.4548227587812386,
+   "edge": -0.017597241218761328,
+   "tier": null,
+   "for": [
+    {
+     "name": "MillyFilly",
+     "usd": 454.7285,
+     "profit": 124334.433814,
+     "month": 3855.5859599999967
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Carolina Panthers v Seattle Seahawks",
+   "kick": "2027-01-03T18:01:00+00:00",
+   "pick": "Seahawks to win",
+   "price": 0.66,
+   "cost": 0.67122,
+   "fair": 0.658581661435564,
+   "edge": -0.01263833856443608,
+   "tier": null,
+   "for": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 327.5,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Carolina Panthers v Seattle Seahawks",
+   "kick": "2027-01-03T18:01:00+00:00",
+   "pick": "Panthers to win",
+   "price": 0.35,
+   "cost": 0.361375,
+   "fair": 0.34141833856443615,
+   "edge": -0.01995666143556385,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 327.5,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Cleveland Browns v Indianapolis Colts",
+   "kick": "2027-01-03T18:01:00+00:00",
+   "pick": "Colts to win",
+   "price": 0.28,
+   "cost": 0.29008,
+   "fair": 0.273138601410371,
+   "edge": -0.01694139858962901,
+   "tier": null,
+   "for": [
+    {
+     "name": "TimeTraveler",
+     "usd": 274.9999,
+     "profit": 193479.761862,
+     "month": 3720.2051689999935
+    }
+   ],
+   "against": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 724.9999,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Cleveland Browns v Indianapolis Colts",
+   "kick": "2027-01-03T18:01:00+00:00",
+   "pick": "Browns to win",
+   "price": 0.73,
+   "cost": 0.7398549999999999,
+   "fair": 0.726861398589629,
+   "edge": -0.01299360141037098,
+   "tier": null,
+   "for": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 724.9999,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "TimeTraveler",
+     "usd": 274.9999,
+     "profit": 193479.761862,
+     "month": 3720.2051689999935
+    }
+   ]
+  },
+  {
+   "match": "Dallas Cowboys v New York Giants",
+   "kick": "2027-01-03T18:01:00+00:00",
+   "pick": "Giants to win",
+   "price": 0.42,
+   "cost": 0.43218,
+   "fair": 0.4083793266062871,
+   "edge": -0.02380067339371289,
+   "tier": null,
+   "for": [
+    {
+     "name": "0x379150",
+     "usd": 4777.7467,
+     "profit": 21000.674753,
+     "month": 12871.858546
+    }
+   ],
+   "against": [
+    {
+     "name": "pleasent242",
+     "usd": 5849.9999,
+     "profit": 93442.83389,
+     "month": 4910.627015999999
+    }
+   ]
+  },
+  {
+   "match": "Dallas Cowboys v New York Giants",
+   "kick": "2027-01-03T18:01:00+00:00",
+   "pick": "Cowboys to win",
+   "price": 0.5900000000000001,
+   "cost": 0.602095,
+   "fair": 0.5916206733937129,
+   "edge": -0.01047432660628711,
+   "tier": null,
+   "for": [
+    {
+     "name": "pleasent242",
+     "usd": 5849.9999,
+     "profit": 93442.83389,
+     "month": 4910.627015999999
+    }
+   ],
+   "against": [
+    {
+     "name": "0x379150",
+     "usd": 4777.7467,
+     "profit": 21000.674753,
+     "month": 12871.858546
+    }
+   ]
+  },
+  {
+   "match": "Tampa Bay Buccaneers v Los Angeles Rams",
+   "kick": "2027-01-03T18:01:00+00:00",
+   "pick": "Rams to win",
+   "price": 0.65,
+   "cost": 0.661375,
+   "fair": 0.6482378784139627,
+   "edge": -0.013137121586037304,
+   "tier": null,
+   "for": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 322.5,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Tampa Bay Buccaneers v Los Angeles Rams",
+   "kick": "2027-01-03T18:01:00+00:00",
+   "pick": "Buccaneers to win",
+   "price": 0.36,
+   "cost": 0.37151999999999996,
+   "fair": 0.3517621215860372,
+   "edge": -0.01975787841396276,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 322.5,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "New York Jets v Minnesota Vikings",
+   "kick": "2027-01-03T18:01:00+00:00",
+   "pick": "Vikings to win",
+   "price": 0.66,
+   "cost": 0.67122,
+   "fair": 0.6451056140803941,
+   "edge": -0.02611438591960591,
+   "tier": null,
+   "for": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 327.5,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ],
+   "against": [
+    {
+     "name": "pltrkr111",
+     "usd": 1658.5723,
+     "profit": 58300.367867,
+     "month": 10918.549729999999
+    }
+   ]
+  },
+  {
+   "match": "New York Jets v Minnesota Vikings",
+   "kick": "2027-01-03T18:01:00+00:00",
+   "pick": "Jets to win",
+   "price": 0.35,
+   "cost": 0.361375,
+   "fair": 0.354894385919606,
+   "edge": -0.00648061408039402,
+   "tier": null,
+   "for": [
+    {
+     "name": "pltrkr111",
+     "usd": 1658.5723,
+     "profit": 58300.367867,
+     "month": 10918.549729999999
+    }
+   ],
+   "against": [
+    {
+     "name": "fvckjumpjanestreet",
+     "usd": 327.5,
+     "profit": 15954.97572,
+     "month": 7781.263278
+    }
+   ]
+  },
+  {
+   "match": "Tennessee Titans v Pittsburgh Steelers",
+   "kick": "2027-01-03T18:01:00+00:00",
+   "pick": "Steelers to win",
+   "price": 0.58,
+   "cost": 0.5921799999999999,
+   "fair": 0.5767520057301488,
+   "edge": -0.015427994269851086,
+   "tier": null,
+   "for": [
+    {
+     "name": "MillyFilly",
+     "usd": 595.2775,
+     "profit": 124334.433814,
+     "month": 3855.5859599999967
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Tennessee Titans v Pittsburgh Steelers",
+   "kick": "2027-01-03T18:01:00+00:00",
+   "pick": "Titans to win",
+   "price": 0.43000000000000005,
+   "cost": 0.44225500000000006,
+   "fair": 0.4232479942698512,
+   "edge": -0.01900700573014885,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "MillyFilly",
+     "usd": 595.2775,
+     "profit": 124334.433814,
+     "month": 3855.5859599999967
+    }
+   ]
+  },
+  {
+   "match": "Chicago Bears v Detroit Lions",
+   "kick": "2027-01-03T21:26:00+00:00",
+   "pick": "Lions to win",
+   "price": 0.32,
+   "cost": 0.33088,
+   "fair": 0.30015020839761747,
+   "edge": -0.03072979160238254,
+   "tier": null,
+   "for": [
+    {
+     "name": "MillyFilly",
+     "usd": 787.4999,
+     "profit": 124334.433814,
+     "month": 3855.5859599999967
+    },
+    {
+     "name": "Wldntulike2know",
+     "usd": 466.4161,
+     "profit": 80919.952712,
+     "month": 13218.344853000002
+    },
+    {
+     "name": "toottoot",
+     "usd": 302.3338,
+     "profit": 132253.5537,
+     "month": 116283.82645299999
+    }
+   ],
+   "against": []
+  },
+  {
+   "match": "Chicago Bears v Detroit Lions",
+   "kick": "2027-01-03T21:26:00+00:00",
+   "pick": "Bears to win",
+   "price": 0.69,
+   "cost": 0.700695,
+   "fair": 0.6998497916023826,
+   "edge": -0.0008452083976173697,
+   "tier": null,
+   "for": [],
+   "against": [
+    {
+     "name": "MillyFilly",
+     "usd": 787.4999,
+     "profit": 124334.433814,
+     "month": 3855.5859599999967
+    },
+    {
+     "name": "Wldntulike2know",
+     "usd": 466.4161,
+     "profit": 80919.952712,
+     "month": 13218.344853000002
+    },
+    {
+     "name": "toottoot",
+     "usd": 302.3338,
+     "profit": 132253.5537,
+     "month": 116283.82645299999
+    }
+   ]
+  },
+  {
+   "match": "New England Patriots v Denver Broncos",
+   "kick": "2027-01-04T01:21:00+00:00",
+   "pick": "Broncos to win",
+   "price": 0.58,
+   "cost": 0.5921799999999999,
+   "fair": 0.567419013670173,
+   "edge": -0.02476098632982693,
+   "tier": null,
+   "for": [
+    {
+     "name": "MillyFilly",
+     "usd": 921.4595,
+     "profit": 124334.433814,
+     "month": 3855.5859599999967
+    }
+   ],
+   "against": [
+    {
+     "name": "TimeTraveler",
+     "usd": 297.3512,
+     "profit": 193479.761862,
+     "month": 3720.2051689999935
+    }
+   ]
+  },
+  {
+   "match": "New England Patriots v Denver Broncos",
+   "kick": "2027-01-04T01:21:00+00:00",
+   "pick": "Patriots to win",
+   "price": 0.43000000000000005,
+   "cost": 0.44225500000000006,
+   "fair": 0.43258098632982694,
+   "edge": -0.00967401367017312,
+   "tier": null,
+   "for": [
+    {
+     "name": "TimeTraveler",
+     "usd": 297.3512,
+     "profit": 193479.761862,
+     "month": 3720.2051689999935
+    }
+   ],
+   "against": [
+    {
+     "name": "MillyFilly",
+     "usd": 921.4595,
+     "profit": 124334.433814,
+     "month": 3855.5859599999967
+    }
+   ]
+  }
+ ]
+}

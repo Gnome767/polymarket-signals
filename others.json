@@ -1,0 +1,396 @@
+{
+ "scanned_utc": "2026-12-09T08:39+00:00",
+ "vetted": 664,
+ "rows": [
+  {
+   "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+   "outcome": "Yes",
+   "price": 0.3505,
+   "end": "2027-01-01",
+   "wallets": [
+    [
+     "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+     104275.1449
+    ],
+    [
+     "Tokor",
+     61505.221
+    ],
+    [
+     "Berkaja",
+     35049.9975
+    ],
+    [
+     "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+     23030.0679
+    ]
+   ],
+   "n": 22,
+   "usd": 362920.2137
+  },
+  {
+   "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+   "outcome": "Yes",
+   "price": 0.15,
+   "end": "2027-01-01",
+   "wallets": [
+    [
+     "Berkaja",
+     29999.9845
+    ],
+    [
+     "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+     12870.5415
+    ],
+    [
+     "Rhabarberbarbarbar",
+     9827.265
+    ],
+    [
+     "Tokor",
+     8601.8461
+    ]
+   ],
+   "n": 18,
+   "usd": 95283.7816
+  },
+  {
+   "title": "Will Marine Le Pen win the 2027 French presidential election?",
+   "outcome": "Yes",
+   "price": 0.3785,
+   "end": "2027-04-19",
+   "wallets": [
+    [
+     "lastminwin",
+     53386.6646
+    ],
+    [
+     "AzariahJuby",
+     22261.5197
+    ],
+    [
+     "lava-lava",
+     16210.9558
+    ],
+    [
+     "0x66E7ce01C6831B8A2503D09eDD6167152Ee68BcD-1771870353938",
+     5083.929
+    ]
+   ],
+   "n": 12,
+   "usd": 111097.6274
+  },
+  {
+   "title": "Will Jon Ossoff win the 2028 US Presidential Election?",
+   "outcome": "Yes",
+   "price": 0.1775,
+   "end": "2028-11-08",
+   "wallets": [
+    [
+     "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+     1204864.2135
+    ],
+    [
+     "11122",
+     27872.9977
+    ],
+    [
+     "Copezilla",
+     9762.5
+    ],
+    [
+     "fitmk",
+     9676.9407
+    ]
+   ],
+   "n": 10,
+   "usd": 1271906.7577
+  },
+  {
+   "title": "Will David Lisnard win the 2027 French presidential election?",
+   "outcome": "Yes",
+   "price": 0.3705,
+   "end": "2027-04-19",
+   "wallets": [
+    [
+     "saberbere",
+     73628.2988
+    ],
+    [
+     "Sieghart14",
+     72216.9075
+    ],
+    [
+     "agent.p",
+     52694.9345
+    ],
+    [
+     "LaMecheMoon",
+     37051.8523
+    ]
+   ],
+   "n": 10,
+   "usd": 306498.5213
+  },
+  {
+   "title": "Pete Hegseth out as Secretary of Defense by December 31?",
+   "outcome": "No",
+   "price": 0.925,
+   "end": "2027-01-01",
+   "wallets": [
+    [
+     "WongKimArk",
+     18499.884
+    ],
+    [
+     "0xff1e352d5310eab17d1e9fd7e00ec33f16c05e2",
+     15973.64
+    ],
+    [
+     "carlos484",
+     10407.0311
+    ],
+    [
+     "Votei14Voude22",
+     8232.4441
+    ]
+   ],
+   "n": 9,
+   "usd": 68166.8164
+  },
+  {
+   "title": "AI lab announces Riemann Hypothesis solution in 2026?",
+   "outcome": "No",
+   "price": 0.765,
+   "end": "2027-01-01",
+   "wallets": [
+    [
+     "feeder-or-predator",
+     7964.7693
+    ],
+    [
+     "RutionM",
+     7719.2686
+    ],
+    [
+     "fitmk",
+     5390.296
+    ],
+    [
+     "Rumpelstiltskin",
+     4559.9649
+    ]
+   ],
+   "n": 9,
+   "usd": 35306.5241
+  },
+  {
+   "title": "Will J.D. Vance win the 2028 Republican presidential nomination?",
+   "outcome": "Yes",
+   "price": 0.3565,
+   "end": "2028-11-08",
+   "wallets": [
+    [
+     "0xcf19c420814435ffb1c459588208ed23a7ee6402",
+     75892.8442
+    ],
+    [
+     "AgricultureSecretary",
+     59776.7435
+    ],
+    [
+     "sts22",
+     32768.4105
+    ],
+    [
+     "GollumGekko",
+     23308.9682
+    ]
+   ],
+   "n": 8,
+   "usd": 214608.2152
+  },
+  {
+   "title": "Israel x Iran ceasefire continues through December 31?",
+   "outcome": "Yes",
+   "price": 0.855,
+   "end": "2027-01-01",
+   "wallets": [
+    [
+     "MEPP",
+     35057.5503
+    ],
+    [
+     "0xEC1Fe51724FeFc0b238514E88837dbcaA07Bd325-1772737525030",
+     26726.2686
+    ],
+    [
+     "M2sx92kljs42",
+     17259.105
+    ],
+    [
+     "Votei14Voude22",
+     11419.0314
+    ]
+   ],
+   "n": 8,
+   "usd": 103329.7626
+  },
+  {
+   "title": "Will Pete Buttigieg win the 2028 Democratic presidential nomination?",
+   "outcome": "Yes",
+   "price": 0.0835,
+   "end": "2028-11-08",
+   "wallets": [
+    [
+     "0xcf19c420814435ffb1c459588208ed23a7ee6402",
+     25334.5873
+    ],
+    [
+     "mombil",
+     24586.392
+    ],
+    [
+     "lastminwin",
+     14298.6279
+    ],
+    [
+     "BearKingdom",
+     13584.3295
+    ]
+   ],
+   "n": 8,
+   "usd": 88220.3362
+  },
+  {
+   "title": "Will Marco Rubio win the 2028 Republican presidential nomination?",
+   "outcome": "Yes",
+   "price": 0.1975,
+   "end": "2028-11-08",
+   "wallets": [
+    [
+     "lastminwin",
+     29549.4449
+    ],
+    [
+     "mombil",
+     22111.1875
+    ],
+    [
+     "11122",
+     12298.1516
+    ],
+    [
+     "Vilgefortz",
+     9282.5
+    ]
+   ],
+   "n": 8,
+   "usd": 80985.2237
+  },
+  {
+   "title": "Will Bitcoin dip to $30,000 by December 31, 2026?",
+   "outcome": "Yes",
+   "price": 0.074,
+   "end": "2027-01-01",
+   "wallets": [
+    [
+     "Berkaja",
+     7399.9982
+    ],
+    [
+     "ponzisniper",
+     4818.2353
+    ],
+    [
+     "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+     3197.9443
+    ],
+    [
+     "Nik2025",
+     2673.431
+    ]
+   ],
+   "n": 8,
+   "usd": 22084.4136
+  },
+  {
+   "title": "Will Bitcoin dip to $40,000 by December 31, 2026?",
+   "outcome": "No",
+   "price": 0.6495,
+   "end": "2027-01-01",
+   "wallets": [
+    [
+     "cosmicxbt",
+     194850.0
+    ],
+    [
+     "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+     118885.8644
+    ],
+    [
+     "AnibalAugustoSardinha",
+     35677.7656
+    ],
+    [
+     "StupidMonkeyyy",
+     8635.4727
+    ]
+   ],
+   "n": 7,
+   "usd": 363540.22740000003
+  },
+  {
+   "title": "US announces end of Iranian blockade by December 31, 2026?",
+   "outcome": "No",
+   "price": 0.936,
+   "end": "2027-01-01",
+   "wallets": [
+    [
+     "0xcf19c420814435ffb1c459588208ed23a7ee6402",
+     155480.1987
+    ],
+    [
+     "0x6bAB66c4BB24c96Ed14dccA0f0979B38a6830FE5-1760703674960",
+     21663.6355
+    ],
+    [
+     "M2sx92kljs42",
+     14015.4427
+    ],
+    [
+     "MEPP",
+     9421.1885
+    ]
+   ],
+   "n": 7,
+   "usd": 213334.0443
+  },
+  {
+   "title": "Will Bitcoin dip to $35,000 by December 31, 2026?",
+   "outcome": "No",
+   "price": 0.85,
+   "end": "2027-01-01",
+   "wallets": [
+    [
+     "ETHhedge",
+     63446.635
+    ],
+    [
+     "0x2c335066FE58fe9237c3d3Dc7b275C2a034a0563-1759935795465",
+     16996.3705
+    ],
+    [
+     "3246545234532523",
+     11957.0611
+    ],
+    [
+     "AnibalAugustoSardinha",
+     7623.5279
+    ]
+   ],
+   "n": 7,
+   "usd": 103908.52560000001
+  }
+ ]
+}
